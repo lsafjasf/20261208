@@ -1,0 +1,631 @@
+{
+  "workId": "work-city-walk",
+  "title": "城市步行与公共交通衔接",
+  "currentVersion": 2,
+  "anonymized": true,
+  "anchorChanges": [
+    {
+      "anchorId": "p-analysis",
+      "kind": "modified",
+      "oldHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+      "newHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+      "oldText": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+      "newText": "调查显示，换乘点早晚高峰的步行距离平均为 420 米，遮阴覆盖率不足三成。"
+    },
+    {
+      "anchorId": "p-case",
+      "kind": "added",
+      "newHash": "c4fb269ed206acc505d20bc0125dd74aea301af9898fd965bf8908ce450cca33",
+      "newText": "以滨河站为例，增设连续遮阴和 180 秒换乘信号后，步行换乘人数上升了 18%。"
+    },
+    {
+      "anchorId": "p-conclusion",
+      "kind": "removed",
+      "oldHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+      "oldText": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。"
+    },
+    {
+      "anchorId": "p-intro",
+      "kind": "unchanged",
+      "oldHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "newHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "oldText": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+      "newText": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "status": "active",
+      "createdVersion": 1,
+      "currentVersion": 2,
+      "anchors": [
+        {
+          "anchorId": "p-intro",
+          "index": 1,
+          "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+          "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-analysis",
+          "index": 2,
+          "contentHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+          "text": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-conclusion",
+          "index": 3,
+          "contentHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+          "text": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。",
+          "version": 1
+        }
+      ],
+      "staleAnchorIds": [
+        "p-analysis",
+        "p-conclusion"
+      ]
+    },
+    {
+      "id": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "status": "transferred",
+      "createdVersion": 1,
+      "currentVersion": 2,
+      "anchors": [
+        {
+          "anchorId": "p-intro",
+          "index": 1,
+          "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+          "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-analysis",
+          "index": 2,
+          "contentHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+          "text": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-conclusion",
+          "index": 3,
+          "contentHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+          "text": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。",
+          "version": 1
+        }
+      ],
+      "staleAnchorIds": [
+        "p-analysis",
+        "p-conclusion"
+      ]
+    },
+    {
+      "id": "A-46bd670a6c",
+      "anonymousAs": "评审者C",
+      "status": "active",
+      "createdVersion": 2,
+      "currentVersion": 2,
+      "anchors": [
+        {
+          "anchorId": "p-intro",
+          "index": 1,
+          "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+          "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+          "version": 2
+        },
+        {
+          "anchorId": "p-analysis",
+          "index": 2,
+          "contentHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+          "text": "调查显示，换乘点早晚高峰的步行距离平均为 420 米，遮阴覆盖率不足三成。",
+          "version": 2
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "R-eefaca0d3c",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "anchor": {
+        "anchorId": "p-intro",
+        "index": 1,
+        "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+        "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+        "version": 1
+      },
+      "body": "开头交代了研究背景，观点清楚；如果能补一张现状数据表会更有说服力。",
+      "score": 5,
+      "status": "valid",
+      "lastCheckedVersion": 2,
+      "replies": [
+        {
+          "id": "RP-a0583e9c96",
+          "anonymousAs": "评审者B",
+          "body": "开头确实清楚，我关注的是换乘点的遮阴问题。",
+          "createdAt": "2026-12-08T00:00:33Z"
+        }
+      ]
+    },
+    {
+      "id": "R-da9f959d88",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "anchor": {
+        "anchorId": "p-analysis",
+        "index": 2,
+        "contentHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+        "text": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+        "version": 1
+      },
+      "body": "第 2 段提出了换乘建议，但论据主要停留在描述，缺少高峰时段的数据支撑。",
+      "score": 3,
+      "status": "expired",
+      "lastCheckedVersion": 2,
+      "expiry": {
+        "reason": "content_changed",
+        "atVersion": 2,
+        "checkedAt": "2026-12-08T00:00:37Z"
+      },
+      "replies": [
+        {
+          "id": "RP-39c4987983",
+          "anonymousAs": "评审者A",
+          "body": "该段已更新，此评论仅保留为历史。",
+          "createdAt": "2026-12-08T00:00:54Z"
+        }
+      ],
+      "flags": [
+        {
+          "id": "F-8988ce0e45",
+          "anonymousAs": "评审者B",
+          "kind": "needs_citation",
+          "note": "需要高峰时段数据支撑",
+          "createdAt": "2026-12-08T00:00:35Z"
+        }
+      ]
+    },
+    {
+      "id": "R-62b051ff50",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "anchor": {
+        "anchorId": "p-conclusion",
+        "index": 3,
+        "contentHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+        "text": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。",
+        "version": 1
+      },
+      "body": "结论把步行与公交衔接起来了，与上文呼应；建议补充实施优先级。",
+      "score": 4,
+      "status": "expired",
+      "lastCheckedVersion": 2,
+      "expiry": {
+        "reason": "paragraph_removed",
+        "atVersion": 2,
+        "checkedAt": "2026-12-08T00:00:37Z"
+      }
+    },
+    {
+      "id": "R-c137e01956",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "anchor": {
+        "anchorId": "p-intro",
+        "index": 1,
+        "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+        "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+        "version": 1
+      },
+      "body": "开头背景交代清楚，观点明确；若能补一张现状数据表，说服力会更强。",
+      "score": 4,
+      "status": "valid",
+      "lastCheckedVersion": 2
+    },
+    {
+      "id": "R-51250ade40",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "anchor": {
+        "anchorId": "p-analysis",
+        "index": 2,
+        "contentHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+        "text": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+        "version": 1
+      },
+      "body": "第 2 段的换乘建议方向正确，不过论据偏描述，最好补充高峰时段数据。",
+      "score": 5,
+      "status": "expired",
+      "lastCheckedVersion": 2,
+      "expiry": {
+        "reason": "content_changed",
+        "atVersion": 2,
+        "checkedAt": "2026-12-08T00:00:37Z"
+      }
+    },
+    {
+      "id": "R-744c2bc5e5",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "anchor": {
+        "anchorId": "p-conclusion",
+        "index": 3,
+        "contentHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+        "text": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。",
+        "version": 1
+      },
+      "body": "结论将步行和公交衔接起来，与上文一致；建议再写明实施优先级。",
+      "score": 4,
+      "status": "expired",
+      "lastCheckedVersion": 2,
+      "expiry": {
+        "reason": "paragraph_removed",
+        "atVersion": 2,
+        "checkedAt": "2026-12-08T00:00:37Z"
+      }
+    },
+    {
+      "id": "R-64103b0c7e",
+      "assignmentId": "A-46bd670a6c",
+      "anonymousAs": "评审者C",
+      "anchor": {
+        "anchorId": "p-intro",
+        "index": 1,
+        "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+        "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+        "version": 2
+      },
+      "body": "开头背景交代清楚，观点明确；若能补一张现状数据表，说服力会更强。",
+      "score": 4,
+      "status": "valid",
+      "lastCheckedVersion": 2
+    }
+  ],
+  "score": {
+    "workScore": 4.33,
+    "countedAssignments": 3,
+    "assignments": [
+      {
+        "assignmentId": "A-a69e78bb96",
+        "anonymousAs": "评审者A",
+        "status": "active",
+        "workVersion": 2,
+        "score": 5,
+        "countedReviewIds": [
+          "R-eefaca0d3c"
+        ],
+        "expiredReviewIds": [
+          "R-62b051ff50",
+          "R-da9f959d88"
+        ],
+        "counted": true,
+        "reason": "work_revision"
+      },
+      {
+        "assignmentId": "A-562c7cb888",
+        "anonymousAs": "评审者B",
+        "status": "transferred",
+        "workVersion": 2,
+        "score": 4,
+        "countedReviewIds": [
+          "R-c137e01956"
+        ],
+        "expiredReviewIds": [
+          "R-51250ade40",
+          "R-744c2bc5e5"
+        ],
+        "counted": true,
+        "reason": "work_revision"
+      },
+      {
+        "assignmentId": "A-46bd670a6c",
+        "anonymousAs": "评审者C",
+        "status": "active",
+        "workVersion": 2,
+        "score": 4,
+        "countedReviewIds": [
+          "R-64103b0c7e"
+        ],
+        "expiredReviewIds": [],
+        "counted": true,
+        "reason": "review_submitted"
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "id": "T-1073f33fd2",
+      "status": "rejected",
+      "reason": "confirmed v1, current v2",
+      "fromAnonymousAs": "评审者B",
+      "toAnonymousAs": "",
+      "confirmedVersion": 1,
+      "currentVersion": 2,
+      "anchors": [
+        {
+          "anchorId": "p-intro",
+          "index": 1,
+          "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+          "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-analysis",
+          "index": 2,
+          "contentHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+          "text": "现有换乘点主要服务早晚高峰，步行距离和遮阴条件却很少被纳入规划。",
+          "version": 1
+        },
+        {
+          "anchorId": "p-conclusion",
+          "index": 3,
+          "contentHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+          "text": "建议把步行连续性、换乘时间和候车环境放在同一张评估表中。",
+          "version": 1
+        }
+      ],
+      "createdAt": "2026-12-08T00:00:47Z"
+    },
+    {
+      "id": "T-28dfdb6d1f",
+      "status": "confirmed",
+      "reason": "confirmed current version",
+      "fromAnonymousAs": "评审者B",
+      "toAnonymousAs": "评审者C",
+      "confirmedVersion": 2,
+      "currentVersion": 2,
+      "anchors": [
+        {
+          "anchorId": "p-intro",
+          "index": 1,
+          "contentHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+          "text": "城市步行与公共交通的衔接，决定了通勤者是否愿意放弃短途驾车。",
+          "version": 2
+        },
+        {
+          "anchorId": "p-analysis",
+          "index": 2,
+          "contentHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+          "text": "调查显示，换乘点早晚高峰的步行距离平均为 420 米，遮阴覆盖率不足三成。",
+          "version": 2
+        }
+      ],
+      "droppedAnchorIds": [
+        "p-conclusion"
+      ],
+      "reanchoredAnchorIds": [
+        "p-analysis"
+      ],
+      "detachedReviewIds": [
+        "R-c137e01956",
+        "R-51250ade40",
+        "R-744c2bc5e5"
+      ],
+      "createdAt": "2026-12-08T00:00:52Z"
+    }
+  ],
+  "expiryDecisions": [
+    {
+      "reviewId": "R-eefaca0d3c",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-intro",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "valid",
+      "reason": "anchor_unchanged",
+      "oldHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "newHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-da9f959d88",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-analysis",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "content_changed",
+      "oldHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+      "newHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-62b051ff50",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-conclusion",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "paragraph_removed",
+      "oldHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-c137e01956",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-intro",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "valid",
+      "reason": "anchor_unchanged",
+      "oldHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "newHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-51250ade40",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-analysis",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "content_changed",
+      "oldHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+      "newHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-744c2bc5e5",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-conclusion",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "paragraph_removed",
+      "oldHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    }
+  ],
+  "scoreHistory": [
+    {
+      "id": "S-9f95ad9f55",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 1,
+      "score": 5,
+      "countedReviewIds": [
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-985c025814",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 2,
+      "score": 4,
+      "countedReviewIds": [
+        "R-da9f959d88",
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-6bab320ffb",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 3,
+      "score": 4,
+      "countedReviewIds": [
+        "R-62b051ff50",
+        "R-da9f959d88",
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-e3eeeeaf75",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 1,
+      "score": 4,
+      "countedReviewIds": [
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-8d91d31976",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 2,
+      "score": 4.5,
+      "countedReviewIds": [
+        "R-51250ade40",
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-a7c1c3616f",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 3,
+      "score": 4.33,
+      "countedReviewIds": [
+        "R-51250ade40",
+        "R-744c2bc5e5",
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    },
+    {
+      "id": "S-69c4f475d6",
+      "assignmentId": "A-a69e78bb96",
+      "anonymousAs": "评审者A",
+      "workVersion": 2,
+      "revision": 4,
+      "score": 5,
+      "countedReviewIds": [
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [
+        "R-62b051ff50",
+        "R-da9f959d88"
+      ],
+      "counted": true,
+      "reason": "work_revision"
+    },
+    {
+      "id": "S-bc660eeeb2",
+      "assignmentId": "A-562c7cb888",
+      "anonymousAs": "评审者B",
+      "workVersion": 2,
+      "revision": 4,
+      "score": 4,
+      "countedReviewIds": [
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [
+        "R-51250ade40",
+        "R-744c2bc5e5"
+      ],
+      "counted": true,
+      "reason": "work_revision"
+    },
+    {
+      "id": "S-f512922ad3",
+      "assignmentId": "A-46bd670a6c",
+      "anonymousAs": "评审者C",
+      "workVersion": 2,
+      "revision": 1,
+      "score": 4,
+      "countedReviewIds": [
+        "R-64103b0c7e"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted"
+    }
+  ],
+  "expiredReviewsRetained": 4,
+  "generatedAt": "2026-12-08T00:01:00Z"
+}

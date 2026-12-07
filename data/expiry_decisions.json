@@ -1,0 +1,80 @@
+{
+  "decisions": [
+    {
+      "reviewId": "R-eefaca0d3c",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-intro",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "valid",
+      "reason": "anchor_unchanged",
+      "oldHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "newHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-da9f959d88",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-analysis",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "content_changed",
+      "oldHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+      "newHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-62b051ff50",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "anchorId": "p-conclusion",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "paragraph_removed",
+      "oldHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-c137e01956",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-intro",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "valid",
+      "reason": "anchor_unchanged",
+      "oldHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "newHash": "ff24afc04202d8daf8cc85f35a6072397d19663129f8c98b98c0aa56cfdfe357",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-51250ade40",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-analysis",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "content_changed",
+      "oldHash": "590a9aa934c65f7453478db883ba186506e900d55bc8a672eddf8d7159c00e0b",
+      "newHash": "62f3952e2c77c87b4c5da61663e9ac20ea16a4769ef400eeb77cbf753a2508d6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    },
+    {
+      "reviewId": "R-744c2bc5e5",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "anchorId": "p-conclusion",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "decision": "expired",
+      "reason": "paragraph_removed",
+      "oldHash": "032a3dc055560f225968c57d27f2a939dc362826caa06b5e6d2a0895077db5c6",
+      "checkedAt": "2026-12-08T00:00:37Z"
+    }
+  ]
+}

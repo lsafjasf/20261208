@@ -1,0 +1,169 @@
+{
+  "records": [
+    {
+      "id": "S-9f95ad9f55",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-lin",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 1,
+      "score": 5,
+      "countedReviewIds": [
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:11Z"
+    },
+    {
+      "id": "S-985c025814",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-lin",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 2,
+      "score": 4,
+      "countedReviewIds": [
+        "R-da9f959d88",
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:15Z"
+    },
+    {
+      "id": "S-6bab320ffb",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-lin",
+      "anonymousAs": "评审者A",
+      "workVersion": 1,
+      "revision": 3,
+      "score": 4,
+      "countedReviewIds": [
+        "R-62b051ff50",
+        "R-da9f959d88",
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:19Z"
+    },
+    {
+      "id": "S-e3eeeeaf75",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-bao",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 1,
+      "score": 4,
+      "countedReviewIds": [
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:23Z"
+    },
+    {
+      "id": "S-8d91d31976",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-bao",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 2,
+      "score": 4.5,
+      "countedReviewIds": [
+        "R-51250ade40",
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:27Z"
+    },
+    {
+      "id": "S-a7c1c3616f",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-bao",
+      "anonymousAs": "评审者B",
+      "workVersion": 1,
+      "revision": 3,
+      "score": 4.33,
+      "countedReviewIds": [
+        "R-51250ade40",
+        "R-744c2bc5e5",
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:31Z"
+    },
+    {
+      "id": "S-69c4f475d6",
+      "assignmentId": "A-a69e78bb96",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-lin",
+      "anonymousAs": "评审者A",
+      "workVersion": 2,
+      "revision": 4,
+      "score": 5,
+      "countedReviewIds": [
+        "R-eefaca0d3c"
+      ],
+      "expiredReviewIds": [
+        "R-62b051ff50",
+        "R-da9f959d88"
+      ],
+      "counted": true,
+      "reason": "work_revision",
+      "at": "2026-12-08T00:00:43Z"
+    },
+    {
+      "id": "S-bc660eeeb2",
+      "assignmentId": "A-562c7cb888",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-bao",
+      "anonymousAs": "评审者B",
+      "workVersion": 2,
+      "revision": 4,
+      "score": 4,
+      "countedReviewIds": [
+        "R-c137e01956"
+      ],
+      "expiredReviewIds": [
+        "R-51250ade40",
+        "R-744c2bc5e5"
+      ],
+      "counted": true,
+      "reason": "work_revision",
+      "at": "2026-12-08T00:00:45Z"
+    },
+    {
+      "id": "S-f512922ad3",
+      "assignmentId": "A-46bd670a6c",
+      "workId": "work-city-walk",
+      "reviewerId": "reviewer-wu",
+      "anonymousAs": "评审者C",
+      "workVersion": 2,
+      "revision": 1,
+      "score": 4,
+      "countedReviewIds": [
+        "R-64103b0c7e"
+      ],
+      "expiredReviewIds": [],
+      "counted": true,
+      "reason": "review_submitted",
+      "at": "2026-12-08T00:00:58Z"
+    }
+  ]
+}
