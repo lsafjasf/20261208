@@ -1,0 +1,52 @@
+[
+  {
+    "id": "L-01",
+    "occurred_at": "2026-12-08T06:05:00Z",
+    "device_id": "DEV-A",
+    "batch_id": "B1",
+    "shift": "S1",
+    "fault_code": "F42",
+    "severity": "warning",
+    "source": "line"
+  },
+  {
+    "id": "L-02",
+    "occurred_at": "2026-12-08T06:20:00Z",
+    "device_id": "DEV-A",
+    "batch_id": "B1",
+    "shift": "S1",
+    "fault_code": "F42",
+    "severity": "warning",
+    "source": "line"
+  },
+  {
+    "id": "L-03",
+    "occurred_at": "2026-12-08T07:05:00Z",
+    "device_id": "DEV-A",
+    "batch_id": "B1",
+    "shift": "S1",
+    "fault_code": "F42",
+    "severity": "critical",
+    "source": "line"
+  },
+  {
+    "id": "L-04",
+    "occurred_at": "2026-12-08T06:40:00Z",
+    "device_id": "DEV-B",
+    "batch_id": "B2",
+    "shift": "S2",
+    "fault_code": "F42",
+    "severity": "warning",
+    "source": "line"
+  },
+  {
+    "id": "L-05",
+    "occurred_at": "2026-12-08T06:55:00Z",
+    "device_id": "DEV-C",
+    "batch_id": "B3",
+    "shift": "S1",
+    "fault_code": "F77",
+    "severity": "info",
+    "source": "line"
+  }
+]
