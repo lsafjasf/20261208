@@ -1,0 +1,262 @@
+{
+  "questionBank": {
+    "questions": [
+      {
+        "id": "q-binary-dec",
+        "stem": "在二进制下，1+1 等于多少？",
+        "answer": "10",
+        "knowledgePoint": "二进制运算",
+        "courses": [
+          "计算机基础",
+          "计算机科学导论"
+        ],
+        "distractors": [
+          "与题干条件无关",
+          "混淆了相邻知识点",
+          "结果需要取反",
+          "缺少题干中的限制条件"
+        ],
+        "sourceIds": [
+          "q-binary-dec",
+          "q-binary-duplicate"
+        ]
+      },
+      {
+        "id": "q-binary-math",
+        "stem": "在二进制下，1+1 等于多少？",
+        "answer": "2",
+        "knowledgePoint": "二进制运算",
+        "courses": [
+          "基础数学"
+        ],
+        "options": [
+          "2",
+          "混淆了相邻知识点",
+          "与题干条件无关",
+          "缺少题干中的限制条件"
+        ],
+        "distractors": [
+          "仅适用于旧版教材",
+          "缺少题干中的限制条件",
+          "与题干条件无关"
+        ],
+        "sourceIds": [
+          "q-binary-math"
+        ],
+        "variant": {
+          "groupId": "cluster-b75e14c357c4",
+          "referenceId": "q-binary-dec",
+          "answerDifference": {
+            "reference": "10",
+            "variant": "2",
+            "note": "题干相同但答案口径不同"
+          },
+          "applicableCourses": [
+            "基础数学"
+          ]
+        }
+      },
+      {
+        "id": "q-http-request-error",
+        "stem": "HTTP 状态码 404 表示什么？",
+        "answer": "请求语法错误",
+        "knowledgePoint": "HTTP 状态码",
+        "courses": [
+          "Web 开发"
+        ],
+        "options": [
+          "请求语法错误",
+          "结果需要取反",
+          "与题干条件无关",
+          "单位换算错误"
+        ],
+        "distractors": [
+          "与题干条件无关",
+          "属于另一门课程的口径",
+          "结果需要取反"
+        ],
+        "sourceIds": [
+          "q-http-request-error"
+        ],
+        "variant": {
+          "groupId": "cluster-158f17cb16c5",
+          "referenceId": "q-http-404",
+          "answerDifference": {
+            "reference": "资源未找到",
+            "variant": "请求语法错误",
+            "note": "题干相同但答案口径不同"
+          },
+          "applicableCourses": [
+            "Web 开发"
+          ]
+        }
+      },
+      {
+        "id": "q-tcp-handshake",
+        "stem": "TCP 三次握手的主要作用是什么？",
+        "answer": "建立可靠连接",
+        "knowledgePoint": "TCP 连接管理",
+        "courses": [
+          "计算机网络"
+        ],
+        "distractors": [
+          "缺少题干中的限制条件",
+          "与题干条件无关",
+          "属于另一门课程的口径"
+        ],
+        "sourceIds": [
+          "q-tcp-handshake"
+        ]
+      }
+    ]
+  },
+  "examPapers": [
+    {
+      "id": "paper-2024-final",
+      "title": "2024 期末试卷",
+      "course": "计算机网络",
+      "questions": [
+        {
+          "questionId": "q-http-404",
+          "position": 1,
+          "points": 10
+        },
+        {
+          "questionId": "q-tcp-handshake",
+          "position": 2,
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "paper-2025-makeup",
+      "title": "2025 补考试卷",
+      "course": "Web 开发",
+      "questions": [
+        {
+          "questionId": "q-http-request-error",
+          "position": 1,
+          "points": 10
+        },
+        {
+          "questionId": "q-http-404-copy",
+          "position": 2,
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "paper-math-quiz",
+      "title": "基础数学小测",
+      "course": "基础数学",
+      "questions": [
+        {
+          "questionId": "q-binary-math",
+          "position": 1,
+          "points": 5
+        }
+      ]
+    }
+  ],
+  "mergeReport": {
+    "inputQuestions": 7,
+    "outputQuestions": 5,
+    "duplicatesMerged": 2,
+    "clusters": [
+      {
+        "clusterId": "cluster-b75e14c357c4",
+        "questionIds": [
+          "q-binary-dec",
+          "q-binary-math"
+        ],
+        "variantQuestionIds": [
+          "q-binary-math"
+        ]
+      },
+      {
+        "clusterId": "cluster-158f17cb16c5",
+        "questionIds": [
+          "q-http-404",
+          "q-http-request-error"
+        ],
+        "variantQuestionIds": [
+          "q-http-request-error"
+        ]
+      },
+      {
+        "clusterId": "cluster-fc7bfbf6ece9",
+        "questionIds": [
+          "q-tcp-handshake"
+        ]
+      }
+    ]
+  },
+  "deletionImpact": {
+    "questionId": "q-http-404",
+    "removedFromBank": true,
+    "questionSnapshot": {
+      "id": "q-http-404",
+      "stem": "HTTP 状态码 404 表示什么？",
+      "answer": "资源未找到",
+      "knowledgePoint": "HTTP 状态码",
+      "courses": [
+        "计算机网络",
+        "软件工程"
+      ],
+      "distractors": [
+        "与题干条件无关",
+        "仅适用于旧版教材",
+        "混淆了相邻知识点",
+        "缺少题干中的限制条件"
+      ],
+      "sourceIds": [
+        "q-http-404",
+        "q-http-404-copy"
+      ]
+    },
+    "bankCountBefore": 5,
+    "bankCountAfter": 4,
+    "affectedPaperIds": [
+      "paper-2024-final",
+      "paper-2025-makeup"
+    ],
+    "recheckedPapers": [
+      {
+        "paperId": "paper-2024-final",
+        "paperTitle": "2024 期末试卷",
+        "status": "needs-revision",
+        "missingQuestionIds": [
+          "q-http-404"
+        ],
+        "historicalReferenceCount": 2
+      },
+      {
+        "paperId": "paper-2025-makeup",
+        "paperTitle": "2025 补考试卷",
+        "status": "needs-revision",
+        "missingQuestionIds": [
+          "q-http-404-copy"
+        ],
+        "historicalReferenceCount": 2
+      }
+    ]
+  },
+  "oldExamReferences": [
+    {
+      "paperId": "paper-2024-final",
+      "paperTitle": "2024 期末试卷",
+      "questionId": "q-http-404",
+      "position": 1,
+      "preserved": true,
+      "questionGone": true
+    },
+    {
+      "paperId": "paper-2025-makeup",
+      "paperTitle": "2025 补考试卷",
+      "questionId": "q-http-404-copy",
+      "position": 2,
+      "preserved": true,
+      "questionGone": true
+    }
+  ]
+}
