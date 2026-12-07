@@ -1,0 +1,44 @@
+{
+  "admin": {
+    "role": "admin",
+    "sources": {
+      "left_orders": {
+        "access": "full"
+      },
+      "right_customers": {
+        "access": "full"
+      }
+    }
+  },
+  "analyst": {
+    "role": "analyst",
+    "sources": {
+      "left_orders": {
+        "access": "full"
+      },
+      "right_customers": {
+        "access": "redact",
+        "redact_fields": [
+          "contact_email"
+        ]
+      }
+    }
+  },
+  "guest": {
+    "role": "guest",
+    "sources": {
+      "left_orders": {
+        "access": "redact",
+        "redact_fields": [
+          "amount"
+        ]
+      },
+      "right_customers": {
+        "access": "redact",
+        "redact_fields": [
+          "contact_email"
+        ]
+      }
+    }
+  }
+}

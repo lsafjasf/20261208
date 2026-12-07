@@ -1,0 +1,79 @@
+[
+  {
+    "amount": 120,
+    "cust_key": "K-001",
+    "owner": "alice",
+    "record_id": "O-1001",
+    "region": "east"
+  },
+  {
+    "amount": 80.5,
+    "cust_key": "K-002",
+    "owner": "bob",
+    "record_id": "O-1002",
+    "region": "north"
+  },
+  {
+    "amount": 64,
+    "cust_key": "K-002",
+    "owner": "carol",
+    "record_id": "O-1003",
+    "region": "north"
+  },
+  {
+    "amount": 210,
+    "cust_key": "K-003",
+    "owner": "dave",
+    "record_id": "O-1004",
+    "region": "south"
+  },
+  {
+    "amount": 99.9,
+    "cust_key": "K-003",
+    "owner": "erin",
+    "record_id": "O-1005",
+    "region": "south"
+  },
+  {
+    "amount": 15,
+    "cust_key": "K-004",
+    "owner": "frank",
+    "record_id": "O-1006",
+    "region": "west"
+  },
+  {
+    "amount": 42,
+    "cust_key": "K-005",
+    "owner": "grace",
+    "record_id": "O-1007",
+    "region": "east"
+  },
+  {
+    "amount": 7.5,
+    "cust_key": "",
+    "owner": "heidi",
+    "record_id": "O-1008",
+    "region": "west"
+  },
+  {
+    "amount": 3,
+    "cust_key": "",
+    "owner": "ivan",
+    "record_id": "O-1009",
+    "region": "west"
+  },
+  {
+    "amount": 500,
+    "cust_key": "K-009",
+    "owner": "judy",
+    "record_id": "O-1010",
+    "region": "north"
+  },
+  {
+    "amount": 33.2,
+    "cust_key": "K-001",
+    "owner": "alice",
+    "record_id": "O-1011",
+    "region": "east"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "contact_email": "acme@example.test",
+    "cust_key": "K-001",
+    "name": "Acme Co",
+    "record_id": "C-001",
+    "tier": "gold"
+  },
+  {
+    "contact_email": "beta@example.test",
+    "cust_key": "K-002",
+    "name": "Beta LLC",
+    "record_id": "C-002",
+    "tier": "silver"
+  },
+  {
+    "contact_email": "cyan@example.test",
+    "cust_key": "K-003",
+    "name": "Cyan Inc",
+    "record_id": "C-003",
+    "tier": "bronze"
+  },
+  {
+    "contact_email": "cyan2@example.test",
+    "cust_key": "K-003",
+    "name": "Cyan Branch",
+    "record_id": "C-004",
+    "tier": "bronze"
+  },
+  {
+    "contact_email": "delta@example.test",
+    "cust_key": "K-004",
+    "name": "Delta Gmbh",
+    "record_id": "C-005",
+    "tier": "gold"
+  },
+  {
+    "contact_email": "u1@example.test",
+    "cust_key": "",
+    "name": "Unknown One",
+    "record_id": "C-006",
+    "tier": "none"
+  },
+  {
+    "contact_email": "u2@example.test",
+    "cust_key": "",
+    "name": "Unknown Two",
+    "record_id": "C-007",
+    "tier": "none"
+  },
+  {
+    "contact_email": "echo@example.test",
+    "cust_key": "K-006",
+    "name": "Echo Sarl",
+    "record_id": "C-008",
+    "tier": "silver"
+  },
+  {
+    "contact_email": "beta-sub@example.test",
+    "cust_key": "K-002",
+    "name": "Beta Sub",
+    "record_id": "C-009",
+    "tier": "silver"
+  }
+]

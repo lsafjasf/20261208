@@ -1,0 +1,16 @@
+{
+  "left_orders": {
+    "id": "left_orders",
+    "name": "Orders (mock)",
+    "path": "data/left_orders.json",
+    "key_field": "cust_key",
+    "side": "left"
+  },
+  "right_customers": {
+    "id": "right_customers",
+    "name": "Customers (mock)",
+    "path": "data/right_customers.json",
+    "key_field": "cust_key",
+    "side": "right"
+  }
+}

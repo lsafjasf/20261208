@@ -1,0 +1,8 @@
+{
+  "K-002": {
+    "join_key": "K-002",
+    "action": "flag",
+    "reason": "known 2x2 fanout for Beta LLC orders, tolerated by data governance",
+    "created_by": "data-steward"
+  }
+}
