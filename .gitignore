@@ -1,0 +1,8 @@
+# Go build outputs
+/bin/
+/decisionchain
+*.test
+
+# Local temporary outputs
+*.tmp
+.tmp/
