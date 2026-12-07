@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "summaryrank.locks/v1",
+  "updatedAt": "2026-12-07T20:15:00+08:00",
+  "locks": [
+    {
+      "paragraphId": "p_strategy",
+      "title": "管理层结论：增长质量优先",
+      "conclusion": "【人工锁定结论】本周管理层判断：增长质量优先于短期幅度。DAU 与退款率的回刷数据即使改变段落排序，也不改变“留存与履约质量为本周主线”的结论；本段落措辞以锁定版本为准，回刷不得改写，位置固定。",
+      "lockedBy": "值班管理层 林岚",
+      "lockedAt": "2026-12-07T20:15:00+08:00",
+      "reason": "周报最终战略结论，人工定稿；回刷只允许重排受影响段落，不得覆盖本结论，并固定其槽位。",
+      "metricIds": [
+        "m_dau",
+        "m_refund"
+      ],
+      "pinPosition": true
+    },
+    {
+      "paragraphId": "p_refund",
+      "title": "退款与售后归因",
+      "conclusion": "【人工锁定结论】退款率上行主要由退款规则调整与华东仓延迟发货共同导致，专项治理已覆盖 82% 的相关工单；数据回刷仅更新指标数值与段落位次，本归因措辞保持不变。",
+      "lockedBy": "售后负责人 周屿",
+      "lockedAt": "2026-12-07T19:40:00+08:00",
+      "reason": "人工归因已经业务确认；锁定文案防止自动草稿覆盖，段落仍可在受影响槽位内按新得分重排。",
+      "metricIds": [
+        "m_refund"
+      ],
+      "pinPosition": false
+    }
+  ]
+}

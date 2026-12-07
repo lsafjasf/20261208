@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "summaryrank.weights/v1",
+  "profileId": "mgmt-weekly-balanced-20261208",
+  "name": "管理层周报摘要排序权重（本地 mock 演练后分步定稿）",
+  "basis": "排序不能让变化最大的指标自动居首。先在 testdata/mock/mock_metrics.json 上演练三种候选原因（报告见 artifacts/mock_rehearsal.json，测试见 internal/rehearse/rehearse_test.go）：朴素幅度权重 8/1/1 下，+150% 的灰度小样本指标(n=48)与 +80% 的已废止口径指标虽幅度最大，但被样本/证据闸门排除；纳入集合中退款率(+81%, n=620, 证据 v2)凭幅度冲到第一，噪声风险高。分步调整后定稿原始权重 4/3/3，归一化为 变化幅度 0.40 / 样本量 0.30 / 证据版本 0.30：样本量按 log10 饱和进入置信度，证据按版本序数与状态打分，另设最小样本 500、最低证据版本 v2 两道纳入闸门。每次调整只动一个因子并记录依据，加载时回放步骤链校验落盘权重。",
+  "initialRawWeights": {
+    "change": 8,
+    "sample": 1,
+    "evidence": 1
+  },
+  "steps": [
+    {
+      "seq": 1,
+      "factor": "change",
+      "delta": -4,
+      "reason": "mock 演练 cand_change_first(8/1/1)：幅度独大会让 +81% 但样本仅 620 的退款尖峰登顶，而 +150%/n=48 的灰度陷阱与 +80%/deprecated 的旧口径被闸门拦下，说明幅度权重过高会放大噪声；将变化幅度原始权重 8 下调到 4。",
+      "candidateRef": "cand_change_first",
+      "appliedBy": "摘要排序负责人",
+      "appliedAt": "2026-12-08T08:20:00+08:00",
+      "rawBefore": {
+        "change": 8,
+        "sample": 1,
+        "evidence": 1
+      },
+      "rawAfter": {
+        "change": 4,
+        "sample": 1,
+        "evidence": 1
+      }
+    },
+    {
+      "seq": 2,
+      "factor": "sample",
+      "delta": 2,
+      "reason": "候选 cand_balanced 演练：样本量因子以 log 饱和后，n=120000 的客服响应时长改善(-35%)与 n=2400000 的 DAU 增长(+18%)名次稳定靠前，而 n=620 的退款尖峰回落到第二梯队；样本原始权重 1 上调到 3。",
+      "candidateRef": "cand_balanced",
+      "appliedBy": "摘要排序负责人",
+      "appliedAt": "2026-12-08T08:35:00+08:00",
+      "rawBefore": {
+        "change": 4,
+        "sample": 1,
+        "evidence": 1
+      },
+      "rawAfter": {
+        "change": 4,
+        "sample": 3,
+        "evidence": 1
+      }
+    },
+    {
+      "seq": 3,
+      "factor": "evidence",
+      "delta": 2,
+      "reason": "证据版本同时进入排序：v4/v5 已核验证据（客服、支付）应与 v2 初版（退款）拉开差距，deprecated 证据直接排除；证据原始权重 1 上调到 3，定稿归一化 0.40/0.30/0.30。",
+      "candidateRef": "cand_balanced",
+      "appliedBy": "摘要排序负责人",
+      "appliedAt": "2026-12-08T08:50:00+08:00",
+      "rawBefore": {
+        "change": 4,
+        "sample": 3,
+        "evidence": 1
+      },
+      "rawAfter": {
+        "change": 4,
+        "sample": 3,
+        "evidence": 3
+      }
+    }
+  ],
+  "rawWeights": {
+    "change": 4,
+    "sample": 3,
+    "evidence": 3
+  },
+  "weights": {
+    "change": 0.4,
+    "sample": 0.3,
+    "evidence": 0.3
+  },
+  "scales": {
+    "changeRef": 0.5,
+    "sampleRef": 100000,
+    "evidenceVersionRef": 4,
+    "minSampleSize": 500,
+    "minEvidenceVersion": 2
+  },
+  "updatedAt": "2026-12-08T08:50:00+08:00"
+}

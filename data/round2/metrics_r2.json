@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "summaryrank.metrics/v1",
+  "roundId": "r2",
+  "note": "r2 新轮次：纳入 r1 冻结后到达的 m_live 与回刷修正值",
+  "metrics": [
+    {
+      "id": "m_dau",
+      "name": "日活跃用户",
+      "domain": "增长",
+      "baseline": 800000,
+      "value": 888000,
+      "unit": "人",
+      "higherBetter": true,
+      "sampleSize": 3200000,
+      "evidence": {
+        "version": 4,
+        "status": "verified",
+        "source": "数仓 dws_dau_di",
+        "collectedAt": "2026-12-07T08:30:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T08:35:00+08:00"
+    },
+    {
+      "id": "m_conv",
+      "name": "首页转化率",
+      "domain": "转化",
+      "baseline": 0.021,
+      "value": 0.0278,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 210000,
+      "evidence": {
+        "version": 4,
+        "status": "verified",
+        "source": "埋点 wide_event 复核+口径升级",
+        "collectedAt": "2026-12-08T02:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-08T02:10:00+08:00"
+    },
+    {
+      "id": "m_refund",
+      "name": "退款率",
+      "domain": "售后",
+      "baseline": 0.032,
+      "value": 0.0486,
+      "unit": "%",
+      "higherBetter": false,
+      "sampleSize": 142000,
+      "evidence": {
+        "version": 3,
+        "status": "verified",
+        "source": "售后工单补齐+支付流水核对",
+        "collectedAt": "2026-12-08T01:30:00+08:00"
+      },
+      "arrivedAt": "2026-12-08T01:40:00+08:00"
+    },
+    {
+      "id": "m_cs",
+      "name": "客服首次响应时长",
+      "domain": "客服",
+      "baseline": 18,
+      "value": 15.2,
+      "unit": "分钟",
+      "higherBetter": false,
+      "sampleSize": 240000,
+      "evidence": {
+        "version": 4,
+        "status": "verified",
+        "source": "客服系统全量会话",
+        "collectedAt": "2026-12-07T09:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T09:10:00+08:00"
+    },
+    {
+      "id": "m_retain",
+      "name": "新用户次日留存",
+      "domain": "增长",
+      "baseline": 0.31,
+      "value": 0.322,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 520000,
+      "evidence": {
+        "version": 3,
+        "status": "verified",
+        "source": "增长实验平台",
+        "collectedAt": "2026-12-06T20:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-06T20:15:00+08:00"
+    },
+    {
+      "id": "m_pay",
+      "name": "支付成功率",
+      "domain": "交易",
+      "baseline": 0.972,
+      "value": 0.981,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 4800000,
+      "evidence": {
+        "version": 5,
+        "status": "verified",
+        "source": "支付网关全量日志",
+        "collectedAt": "2026-12-07T07:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T07:05:00+08:00"
+    },
+    {
+      "id": "m_live",
+      "name": "直播电商GMV",
+      "domain": "交易",
+      "baseline": 500000,
+      "value": 830000,
+      "unit": "元",
+      "higherBetter": true,
+      "sampleSize": 12000,
+      "evidence": {
+        "version": 2,
+        "status": "verified",
+        "source": "直播中台结算流水",
+        "collectedAt": "2026-12-08T09:20:00+08:00"
+      },
+      "arrivedAt": "2026-12-08T09:25:00+08:00"
+    }
+  ]
+}

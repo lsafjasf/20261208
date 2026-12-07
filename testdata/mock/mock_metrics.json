@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "summaryrank.metrics/v1",
+  "roundId": "mock",
+  "note": "本地 mock 演练集：含 mock_big_tiny（小样本+临时证据）与 mock_huge_deprecated（废止口径）两个陷阱指标，用于验证纳入/排除闸门与候选权重。",
+  "metrics": [
+    {
+      "id": "mock_dau_growth",
+      "name": "日活跃用户",
+      "domain": "增长",
+      "baseline": 2000000,
+      "value": 2200000,
+      "unit": "人",
+      "higherBetter": true,
+      "sampleSize": 2400000,
+      "evidence": {
+        "version": 4,
+        "status": "verified",
+        "source": "mock 数仓",
+        "collectedAt": "2026-12-07T08:30:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T08:35:00+08:00"
+    },
+    {
+      "id": "mock_conv_strong",
+      "name": "首页转化率",
+      "domain": "转化",
+      "baseline": 0.021,
+      "value": 0.0256,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 186000,
+      "evidence": {
+        "version": 3,
+        "status": "verified",
+        "source": "mock 埋点",
+        "collectedAt": "2026-12-07T10:30:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T10:40:00+08:00"
+    },
+    {
+      "id": "mock_refund_spike",
+      "name": "退款率",
+      "domain": "售后",
+      "baseline": 0.032,
+      "value": 0.05792,
+      "unit": "%",
+      "higherBetter": false,
+      "sampleSize": 620,
+      "evidence": {
+        "version": 2,
+        "status": "verified",
+        "source": "mock 售后工单",
+        "collectedAt": "2026-12-06T18:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-06T18:10:00+08:00"
+    },
+    {
+      "id": "mock_cs_fast",
+      "name": "客服首次响应时长",
+      "domain": "客服",
+      "baseline": 18,
+      "value": 11.7,
+      "unit": "分钟",
+      "higherBetter": false,
+      "sampleSize": 120000,
+      "evidence": {
+        "version": 4,
+        "status": "verified",
+        "source": "mock 客服系统",
+        "collectedAt": "2026-12-07T09:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T09:10:00+08:00"
+    },
+    {
+      "id": "mock_retention",
+      "name": "新用户次日留存",
+      "domain": "增长",
+      "baseline": 0.31,
+      "value": 0.322,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 520000,
+      "evidence": {
+        "version": 3,
+        "status": "verified",
+        "source": "mock 实验平台",
+        "collectedAt": "2026-12-06T20:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-06T20:15:00+08:00"
+    },
+    {
+      "id": "mock_pay_stable",
+      "name": "支付成功率",
+      "domain": "交易",
+      "baseline": 0.972,
+      "value": 0.981,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 4800000,
+      "evidence": {
+        "version": 5,
+        "status": "verified",
+        "source": "mock 支付网关",
+        "collectedAt": "2026-12-07T07:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T07:05:00+08:00"
+    },
+    {
+      "id": "mock_big_tiny",
+      "name": "灰度按钮点击率",
+      "domain": "转化",
+      "baseline": 0.04,
+      "value": 0.1,
+      "unit": "%",
+      "higherBetter": true,
+      "sampleSize": 48,
+      "evidence": {
+        "version": 1,
+        "status": "draft",
+        "source": "mock 灰度临时埋点",
+        "collectedAt": "2026-12-07T12:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-07T12:05:00+08:00"
+    },
+    {
+      "id": "mock_huge_deprecated",
+      "name": "旧版GMV口径",
+      "domain": "交易",
+      "baseline": 1000000,
+      "value": 1800000,
+      "unit": "元",
+      "higherBetter": true,
+      "sampleSize": 300000,
+      "evidence": {
+        "version": 1,
+        "status": "deprecated",
+        "source": "mock 已废止统计口径",
+        "collectedAt": "2026-12-05T12:00:00+08:00"
+      },
+      "arrivedAt": "2026-12-05T12:10:00+08:00"
+    }
+  ]
+}
