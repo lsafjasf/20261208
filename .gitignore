@@ -1,0 +1,11 @@
+# local build output
+/attribution
+/attrib
+*.test
+
+# temporary JSON writes
+*.tmp
+
+# OS/editor
+.DS_Store
+*.swp
