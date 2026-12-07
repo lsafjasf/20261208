@@ -1,0 +1,23 @@
+{
+  "service": "demo-api",
+  "version": "v1.0.0",
+  "release_id": "release-v1.0.0",
+  "probes": [
+    {
+      "name": "health",
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/healthz",
+      "timeout_ms": 1000,
+      "expect_status": 200,
+      "expect_body_contains": "\"status\":\"ok\""
+    },
+    {
+      "name": "orders",
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/api/orders",
+      "timeout_ms": 1000,
+      "expect_status": 200,
+      "expect_body_contains": "\"code\":0"
+    }
+  ]
+}

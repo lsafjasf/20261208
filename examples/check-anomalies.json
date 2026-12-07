@@ -1,0 +1,26 @@
+{
+  "service": "demo-api",
+  "version": "v2.0.0",
+  "release_id": "release-anomaly",
+  "probes": [
+    {
+      "name": "slow",
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/api/slow",
+      "timeout_ms": 150
+    },
+    {
+      "name": "business",
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/api/business-error",
+      "timeout_ms": 1000,
+      "fail_on_body_contains": ["\"code\":40901"]
+    },
+    {
+      "name": "server-error",
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/api/error-500",
+      "timeout_ms": 1000
+    }
+  ]
+}
