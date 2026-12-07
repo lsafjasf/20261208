@@ -1,0 +1,5 @@
+# 本地运行产生的 JSON 数据目录与二进制
+altdata/
+altdata-demo/
+altctl
+*.tmp
