@@ -1,0 +1,5 @@
+/handover-data/
+/handover-demo-data/
+/bin/
+*.test
+*.tmp
