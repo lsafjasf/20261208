@@ -1,0 +1,9 @@
+/archive
+/bin/
+coverage/
+*.out
+*.tmp
+*.lock
+artifacts/archive.json
+artifacts/archive.json.bak
+artifacts/demo/

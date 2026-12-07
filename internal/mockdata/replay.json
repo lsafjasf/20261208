@@ -1,0 +1,191 @@
+{
+  "batch": {
+    "id": "mock-1900-1985",
+    "title": "跨年代同名人物与简写地名重放"
+  },
+  "sources": [
+    {
+      "id": "src-shuntian-edu",
+      "archive": "北京市档案馆",
+      "collection": "顺天府学堂档案",
+      "item": "教员与学生名册",
+      "citation": "顺天府高等学堂名册，1912-1915，档号 J1-03-012",
+      "accessionNo": "J1-03-012"
+    },
+    {
+      "id": "src-li-family",
+      "archive": "民间家书征集项目",
+      "collection": "李氏家书",
+      "item": "第三函",
+      "citation": "李氏家书第三函，1913年，征集编号 MJ-0087"
+    },
+    {
+      "id": "src-shanghai-factory",
+      "archive": "上海市档案馆",
+      "collection": "上海第三机械厂",
+      "item": "人事档案",
+      "citation": "上海第三机械厂职工登记表，1982-1985，档号 B-17-441"
+    },
+    {
+      "id": "src-beiping-chamber",
+      "archive": "北京市档案馆",
+      "collection": "北平总商会",
+      "item": "职员录",
+      "citation": "北平总商会职员录，1930年，档号 J2-08-104"
+    },
+    {
+      "id": "src-tianjin-mill",
+      "archive": "天津市档案馆",
+      "collection": "裕华纱厂",
+      "item": "工人名册",
+      "citation": "裕华纱厂工人名册，1931年，档号 T-06-220"
+    },
+    {
+      "id": "src-liaoning-gazetteer",
+      "archive": "辽宁省图书馆",
+      "collection": "奉天通志",
+      "item": "地理志",
+      "citation": "奉天通志·地理志，朝阳县条，1930年代抄本"
+    },
+    {
+      "id": "src-beijing-place",
+      "archive": "北京市地方志办公室",
+      "collection": "北京市行政区划沿革",
+      "item": "朝阳区",
+      "citation": "北京市行政区划沿革资料，1965年，档号 DF-1965-031"
+    },
+    {
+      "id": "src-zhili-gazetteer",
+      "archive": "国家图书馆",
+      "collection": "畿辅通志",
+      "item": "舆地志",
+      "citation": "畿辅通志·舆地志，赵州条，光绪刻本"
+    },
+    {
+      "id": "src-yunnan-gazetteer",
+      "archive": "云南省图书馆",
+      "collection": "云南通志",
+      "item": "地理志",
+      "citation": "云南通志·地理志，赵州县条，1952年稿本"
+    }
+  ],
+  "records": [
+    {
+      "id": "r-liwei-1912-teacher",
+      "kind": "person",
+      "name": "李伟",
+      "sourceId": "src-shuntian-edu",
+      "context": "顺天府高等学堂 国文教员",
+      "place": "大兴县",
+      "time": {"text": "1912-1915年", "startYear": 1912, "endYear": 1915}
+    },
+    {
+      "id": "r-liwei-1914-roster",
+      "kind": "person",
+      "name": "李 伟",
+      "sourceId": "src-shuntian-edu",
+      "context": "顺天府高等学堂 国文教员",
+      "place": "大兴县",
+      "time": {"text": "1914年", "startYear": 1914, "endYear": 1914}
+    },
+    {
+      "id": "r-liwei-1913-letter",
+      "kind": "person",
+      "name": "李伟",
+      "sourceId": "src-li-family",
+      "context": "顺天府高等学堂 国文教员",
+      "place": "大兴县",
+      "time": {"text": "1913年", "startYear": 1913, "endYear": 1913}
+    },
+    {
+      "id": "r-liwei-1982-engineer",
+      "kind": "person",
+      "name": "李伟",
+      "sourceId": "src-shanghai-factory",
+      "context": "上海第三机械厂 工程师",
+      "place": "上海市",
+      "time": {"text": "1982-1985年", "startYear": 1982, "endYear": 1985}
+    },
+    {
+      "id": "r-liwei-1930-clerk",
+      "kind": "person",
+      "name": "李伟",
+      "sourceId": "src-beiping-chamber",
+      "context": "北平总商会 文书",
+      "place": "北平市",
+      "time": {"text": "1930年", "startYear": 1930, "endYear": 1930}
+    },
+    {
+      "id": "r-wangxiuying-1930-student",
+      "kind": "person",
+      "name": "王秀英",
+      "sourceId": "src-shuntian-edu",
+      "context": "北平女子师范学校 学生",
+      "place": "北平市",
+      "time": {"text": "1930年", "startYear": 1930, "endYear": 1930}
+    },
+    {
+      "id": "r-wangxiuying-1931-worker",
+      "kind": "person",
+      "name": "王秀英",
+      "sourceId": "src-tianjin-mill",
+      "context": "天津裕华纱厂 女工",
+      "place": "天津市",
+      "time": {"text": "1931年", "startYear": 1931, "endYear": 1931}
+    },
+    {
+      "id": "r-zhouming-1954-technician",
+      "kind": "person",
+      "name": "周明",
+      "sourceId": "src-shanghai-factory",
+      "context": "上海第三机械厂 技术员",
+      "place": "上海市",
+      "time": {"text": "1954年", "startYear": 1954, "endYear": 1954}
+    },
+    {
+      "id": "r-chaoyang-1930-county",
+      "kind": "place",
+      "name": "朝阳",
+      "sourceId": "src-liaoning-gazetteer",
+      "context": "热河省朝阳县",
+      "place": "热河省",
+      "time": {"text": "1930-1935年", "startYear": 1930, "endYear": 1935}
+    },
+    {
+      "id": "r-chaoyang-1935-temple",
+      "kind": "place",
+      "name": "朝阳",
+      "sourceId": "src-liaoning-gazetteer",
+      "context": "热河省朝阳县 朝阳寺",
+      "place": "热河省",
+      "time": {"text": "1935年", "startYear": 1935, "endYear": 1935}
+    },
+    {
+      "id": "r-chaoyang-1965-district",
+      "kind": "place",
+      "name": "朝阳",
+      "sourceId": "src-beijing-place",
+      "context": "北京市朝阳区",
+      "place": "北京市",
+      "time": {"text": "1965年", "startYear": 1965, "endYear": 1965}
+    },
+    {
+      "id": "r-zhaozhou-1900-zhili",
+      "kind": "place",
+      "name": "赵州",
+      "sourceId": "src-zhili-gazetteer",
+      "context": "直隶省赵州",
+      "place": "直隶省",
+      "time": {"text": "光绪年间，约1900年", "startYear": 1900, "endYear": 1900}
+    },
+    {
+      "id": "r-zhaozhou-1952-yunnan",
+      "kind": "place",
+      "name": "赵州",
+      "sourceId": "src-yunnan-gazetteer",
+      "context": "云南省赵州县",
+      "place": "云南省",
+      "time": {"text": "1952年", "startYear": 1952, "endYear": 1952}
+    }
+  ]
+}
