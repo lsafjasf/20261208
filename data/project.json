@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "id": "class-20261208",
+  "createdAt": "2026-12-08T10:00:00+08:00",
+  "updatedAt": "2026-12-08T10:05:00+08:00",
+  "audio": {
+    "name": "class-recording.wav",
+    "durationMs": 260000
+  },
+  "timeline": {
+    "locked": true,
+    "at": "2026-12-08T10:00:00+08:00",
+    "ranges": [
+      {
+        "id": "s1",
+        "startMs": 0,
+        "endMs": 30000
+      },
+      {
+        "id": "s2",
+        "startMs": 30000,
+        "endMs": 65000,
+        "note": "提问",
+        "overlap": true,
+        "overlapOf": "s3"
+      },
+      {
+        "id": "s3",
+        "startMs": 60000,
+        "endMs": 95000,
+        "note": "与 s2 重叠",
+        "overlap": true,
+        "overlapOf": "s2"
+      },
+      {
+        "id": "s4",
+        "startMs": 95000,
+        "endMs": 130000,
+        "note": "概念切换"
+      },
+      {
+        "id": "s5",
+        "startMs": 130000,
+        "endMs": 175000,
+        "note": "提问"
+      },
+      {
+        "id": "s6",
+        "startMs": 220000,
+        "endMs": 248000
+      }
+    ]
+  },
+  "transcript": {
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "讲师",
+        "startMs": 0,
+        "endMs": 30000,
+        "text": "上节课我们讲了函数的定义，今天先复习一下。",
+        "revision": 1,
+        "editedAt": "0001-01-01T00:00:00Z"
+      },
+      {
+        "id": "s2",
+        "speaker": "讲师",
+        "startMs": 30000,
+        "endMs": 65000,
+        "text": "那函数和过程到底有什么区别？谁来说一下。",
+        "revision": 1,
+        "editedAt": "0001-01-01T00:00:00Z"
+      },
+      {
+        "id": "s3",
+        "speaker": "讲师",
+        "startMs": 60000,
+        "endMs": 95000,
+        "text": "区别在于函数有返回值，过程没有返回值。",
+        "overlap": true,
+        "overlapOf": "s2",
+        "revision": 1,
+        "editedAt": "0001-01-01T00:00:00Z"
+      },
+      {
+        "id": "s4",
+        "speaker": "讲师",
+        "startMs": 95000,
+        "endMs": 130000,
+        "text": "好，接下来我们切换到递归这个新概念。",
+        "revision": 2,
+        "editedAt": "2026-12-08T10:04:00+08:00"
+      },
+      {
+        "id": "s5",
+        "speaker": "讲师",
+        "startMs": 130000,
+        "endMs": 175000,
+        "text": "递归就是函数直接或间接调用自身，谁能举个例子？",
+        "revision": 2,
+        "editedAt": "2026-12-08T10:04:00+08:00"
+      },
+      {
+        "id": "s6",
+        "speaker": "讲师",
+        "startMs": 220000,
+        "endMs": 248000,
+        "text": "比如阶乘 n 的阶乘可以写成 n 乘以 n 减一的阶乘。",
+        "revision": 1,
+        "editedAt": "2026-12-08T10:03:00+08:00"
+      }
+    ],
+    "adjustments": [
+      {
+        "segmentId": "s6",
+        "oldStartMs": 175000,
+        "oldEndMs": 220000,
+        "newStartMs": 220000,
+        "newEndMs": 248000,
+        "at": "2026-12-08T10:03:00+08:00",
+        "reason": "讲师补了一句结尾"
+      }
+    ]
+  },
+  "summary": {
+    "current": {
+      "revision": 2,
+      "generatedAt": "2026-12-08T10:05:00+08:00",
+      "source": "mock_auto_summary",
+      "paragraphs": [
+        {
+          "id": "p_s1",
+          "text": "上节课我们讲了函数的定义，今天先复习…",
+          "segmentIds": [
+            "s1"
+          ],
+          "status": "pending_manual_review",
+          "note": "提问起点可能位于相邻语句，需人工确认"
+        },
+        {
+          "id": "p_s2",
+          "text": "那函数和过程到底有什么区别？谁来说一…",
+          "segmentIds": [
+            "s2"
+          ],
+          "status": "pending_manual_review",
+          "note": "提问起点可能位于相邻语句，需人工确认"
+        },
+        {
+          "id": "p_s3",
+          "text": "区别在于函数有返回值，过程没有返回值…",
+          "segmentIds": [
+            "s3"
+          ],
+          "status": "needs_manual_choice",
+          "note": "相邻发言边界发生变化，退回人工选择，禁止整段自动替换"
+        },
+        {
+          "id": "p_s4",
+          "text": "好，接下来我们切换到递归这个新概念。",
+          "segmentIds": [
+            "s4"
+          ],
+          "status": "pending_manual_review",
+          "note": "检测到概念切换，需人工确认边界"
+        },
+        {
+          "id": "p_s5",
+          "text": "递归就是函数直接或间接调用自身，谁能…",
+          "segmentIds": [
+            "s5"
+          ],
+          "status": "pending_manual_review",
+          "note": "提问起点可能位于相邻语句，需人工确认"
+        },
+        {
+          "id": "p_s6",
+          "text": "比如阶乘 n 的阶乘可以写成 n 乘…",
+          "segmentIds": [
+            "s6"
+          ],
+          "status": "pending_manual_review"
+        }
+      ]
+    },
+    "history": [
+      {
+        "revision": 1,
+        "generatedAt": "2026-12-08T10:01:00+08:00",
+        "source": "mock_auto_summary",
+        "paragraphs": [
+          {
+            "id": "p_s1",
+            "text": "上节课我们讲了函数的定义，今天先复习…",
+            "segmentIds": [
+              "s1"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          },
+          {
+            "id": "p_s2",
+            "text": "那函数和过程到底有什么区别？谁来说一…",
+            "segmentIds": [
+              "s2"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          },
+          {
+            "id": "p_s3",
+            "text": "区别在于函数有返回值，过程没有返回值…",
+            "segmentIds": [
+              "s3"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          },
+          {
+            "id": "p_s4",
+            "text": "好，接下来我们切换到递归这个新概念。",
+            "segmentIds": [
+              "s4"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          },
+          {
+            "id": "p_s5",
+            "text": "递归就是函数直接或间接调用自身，谁能…",
+            "segmentIds": [
+              "s5"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          },
+          {
+            "id": "p_s6",
+            "text": "比如阶乘 n 的阶乘可以写成 n 乘…",
+            "segmentIds": [
+              "s6"
+            ],
+            "status": "accepted",
+            "note": "人工确认"
+          }
+        ]
+      }
+    ],
+    "approved": false
+  },
+  "events": [
+    {
+      "at": "2026-12-08T10:00:00+08:00",
+      "kind": "timeline.locked",
+      "detail": "锁定 6 个时间坐标"
+    },
+    {
+      "at": "2026-12-08T10:01:00+08:00",
+      "kind": "summary.regenerated",
+      "detail": "生成摘要修订版 r1，6 段待人工处理"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s1"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s2"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s3"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s4"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s5"
+    },
+    {
+      "at": "2026-12-08T10:02:00+08:00",
+      "kind": "summary.resolved",
+      "detail": "p_s6"
+    },
+    {
+      "at": "2026-12-08T10:03:00+08:00",
+      "kind": "segment.adjusted",
+      "detail": "s6"
+    },
+    {
+      "at": "2026-12-08T10:04:00+08:00",
+      "kind": "retranscribe.blocked",
+      "detail": "1 段边界变化，退回人工选择",
+      "payload": [
+        {
+          "SegmentID": "s3",
+          "LockedStartMS": 60000,
+          "LockedEndMS": 95000,
+          "CandidateStartMS": 60000,
+          "CandidateEndMS": 95800
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T10:05:00+08:00",
+      "kind": "summary.regenerated",
+      "detail": "生成摘要修订版 r2，6 段待人工处理"
+    }
+  ]
+}
