@@ -1,0 +1,85 @@
+{
+  "version": "2026-12-08",
+  "description": "本地 mock：仅用键盘与读屏完成测验的标准操作步骤，供测验回放验证",
+  "steps": [
+    {
+      "id": "read-stem",
+      "action": "announce",
+      "mustAnnounce": "stem",
+      "appliesTo": "all"
+    },
+    {
+      "id": "read-instruction",
+      "action": "announce",
+      "mustAnnounce": "instruction",
+      "appliesTo": "all"
+    },
+    {
+      "id": "read-alternative",
+      "action": "announce",
+      "mustAnnounce": "alternative",
+      "appliesTo": "all"
+    },
+    {
+      "id": "read-time-limit",
+      "action": "announce",
+      "mustAnnounce": "timeLimit",
+      "appliesTo": "all"
+    },
+    {
+      "id": "read-hint",
+      "action": "announce",
+      "mustAnnounce": "hint",
+      "appliesTo": "all"
+    },
+    {
+      "id": "read-image-description",
+      "action": "announce",
+      "mustAnnounce": "alt",
+      "appliesTo": "image"
+    },
+    {
+      "id": "move-to-options",
+      "action": "focus_next",
+      "key": "Tab",
+      "targetRole": "option",
+      "appliesTo": "choice"
+    },
+    {
+      "id": "choose-each-correct-option",
+      "action": "select_correct_answer",
+      "key": "Space",
+      "targetRole": "option",
+      "perAnswer": true,
+      "appliesTo": "choice"
+    },
+    {
+      "id": "move-to-text-field",
+      "action": "focus_next",
+      "key": "Tab",
+      "targetRole": "textfield",
+      "appliesTo": "fill"
+    },
+    {
+      "id": "type-answer",
+      "action": "enter_text",
+      "key": "Text",
+      "targetRole": "textfield",
+      "appliesTo": "fill"
+    },
+    {
+      "id": "move-to-submit",
+      "action": "focus_next",
+      "key": "Tab",
+      "targetRole": "submit",
+      "appliesTo": "all"
+    },
+    {
+      "id": "submit",
+      "action": "submit",
+      "key": "Enter",
+      "targetRole": "submit",
+      "appliesTo": "all"
+    }
+  ]
+}

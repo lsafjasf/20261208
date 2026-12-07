@@ -1,0 +1,68 @@
+{
+  "id": "quiz-new-accessible",
+  "version": 2,
+  "legacy": false,
+  "runSettings": {
+    "timeLimitSeconds": 600,
+    "hint": "可使用 Tab 在题目间移动，空格键选择，回车提交。",
+    "shuffle": false,
+    "maxAttempts": 2,
+    "interaction": "keyboard-screen-reader"
+  },
+  "questions": [
+    {
+      "id": "q1-single",
+      "type": "single_choice",
+      "stem": "Go 语言中用于声明模块的文件是哪一个？",
+      "instruction": "单选题：四个选项中只有一个正确，按 Tab 移动到选项，按空格选中。",
+      "alternativeInteraction": "读屏朗读题干与全部选项，键盘 Tab/方向键浏览，空格选择，回车提交。",
+      "options": [
+        { "id": "a", "label": "go.mod", "correct": true },
+        { "id": "b", "label": "main.txt", "correct": false },
+        { "id": "c", "label": "module.yaml", "correct": false },
+        { "id": "d", "label": "package.ini", "correct": false }
+      ],
+      "answer": ["a"],
+      "hint": "文件名以 go 开头。"
+    },
+    {
+      "id": "q2-multiple",
+      "type": "multiple_choice",
+      "stem": "以下哪些属于 Go 1.24 的标准库？",
+      "instruction": "多选题：至少选择两个正确选项，每个正确选项按一次空格。",
+      "alternativeInteraction": "读屏逐项朗读选项与选中状态，键盘空格可反复切换选择。",
+      "options": [
+        { "id": "a", "label": "encoding/json", "correct": true },
+        { "id": "b", "label": "net/http", "correct": true },
+        { "id": "c", "label": "github.com/third/party", "correct": false }
+      ],
+      "answer": ["a", "b"],
+      "hint": "只选标准库路径。"
+    },
+    {
+      "id": "q3-image",
+      "type": "image",
+      "stem": "根据图片中的流程图，第一步操作是什么？",
+      "instruction": "图片题：先听图片文字描述，再从选项中选择。",
+      "alternativeInteraction": "图片配有完整文字描述并由读屏朗读，无需鼠标即可选择答案。",
+      "imageUrl": "mock/flowchart.png",
+      "imageAlt": "流程图从上到下依次为：开始、读取配置、校验输入、提交结果。",
+      "options": [
+        { "id": "a", "label": "读取配置", "correct": true },
+        { "id": "b", "label": "提交结果", "correct": false },
+        { "id": "c", "label": "结束进程", "correct": false }
+      ],
+      "answer": ["a"]
+    },
+    {
+      "id": "q4-fill",
+      "type": "fill_blank",
+      "stem": "Go 中格式化字符串并返回结果的标准库函数名是？",
+      "instruction": "填空题：用键盘在文本输入框中输入函数名，无需填写括号。",
+      "alternativeInteraction": "读屏朗读输入框用途，键盘直接输入文本并回车提交。",
+      "answer": ["Sprintf", "fmt.Sprintf"],
+      "timeLimitSeconds": 120,
+      "hint": "位于 fmt 包，开头字母 S。"
+    }
+  ]
+}

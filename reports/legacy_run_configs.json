@@ -1,0 +1,14 @@
+[
+  {
+    "quizId": "quiz-legacy-2025",
+    "version": 7,
+    "runSettings": {
+      "timeLimitSeconds": 900,
+      "hint": "旧版提示：点击选项后按“下一页”。",
+      "shuffle": true,
+      "maxAttempts": 1,
+      "interaction": "mouse-click"
+    },
+    "preserved": true
+  }
+]

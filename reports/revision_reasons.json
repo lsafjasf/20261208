@@ -1,0 +1,55 @@
+[
+  {
+    "code": "INTERACTION_REPLACED",
+    "quizId": "quiz-new-accessible",
+    "reason": "测验改用键盘与读屏操作，保留同一答案并要求题型说明、替代交互、时间限制与提示均可读",
+    "blocksPublish": false
+  },
+  {
+    "code": "INTERACTION_REPLACED",
+    "quizId": "quiz-new-blocked",
+    "reason": "测验改用键盘与读屏操作，保留同一答案并要求题型说明、替代交互、时间限制与提示均可读",
+    "blocksPublish": false
+  },
+  {
+    "code": "A11Y_IMAGE_WITHOUT_DESCRIPTION",
+    "quizId": "quiz-new-blocked",
+    "questionId": "q1-image-no-alt",
+    "reason": "image question without a text description cannot be published",
+    "blocksPublish": true
+  },
+  {
+    "code": "A11Y_MISSING_INSTRUCTION",
+    "quizId": "quiz-new-blocked",
+    "questionId": "q2-stem-only",
+    "reason": "question type instruction must be announced, not only the stem",
+    "blocksPublish": true
+  },
+  {
+    "code": "A11Y_MISSING_ALTERNATIVE",
+    "quizId": "quiz-new-blocked",
+    "questionId": "q2-stem-only",
+    "reason": "keyboard/screen-reader alternative interaction must be described",
+    "blocksPublish": true
+  },
+  {
+    "code": "A11Y_INCOMPLETE_ANNOUNCEMENT",
+    "quizId": "quiz-new-blocked",
+    "questionId": "q1-image-no-alt",
+    "reason": "screen reader does not announce: alt",
+    "blocksPublish": true
+  },
+  {
+    "code": "A11Y_INCOMPLETE_ANNOUNCEMENT",
+    "quizId": "quiz-new-blocked",
+    "questionId": "q2-stem-only",
+    "reason": "screen reader does not announce: alternative, instruction",
+    "blocksPublish": true
+  },
+  {
+    "code": "INTERACTION_REPLACED",
+    "quizId": "quiz-legacy-2025",
+    "reason": "测验改用键盘与读屏操作，保留同一答案并要求题型说明、替代交互、时间限制与提示均可读",
+    "blocksPublish": false
+  }
+]

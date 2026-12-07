@@ -1,0 +1,770 @@
+[
+  {
+    "quizId": "quiz-new-accessible",
+    "version": 2,
+    "legacy": false,
+    "consistencyOk": true,
+    "mouseCompletable": true,
+    "keyboardCompletable": true,
+    "screenReaderAnnouncesEverything": true,
+    "publishAllowed": true,
+    "simulations": [
+      {
+        "questionId": "q1-single",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a"
+        ],
+        "announcements": [
+          "Go 语言中用于声明模块的文件是哪一个？",
+          "单选题：四个选项中只有一个正确，按 Tab 移动到选项，按空格选中。",
+          "读屏朗读题干与全部选项，键盘 Tab/方向键浏览，空格选择，回车提交。",
+          "时间限制：600 秒",
+          "提示：文件名以 go 开头。",
+          "go.mod",
+          "go.mod",
+          "提交"
+        ],
+        "missingAnnouncements": [],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "Go 语言中用于声明模块的文件是哪一个？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction",
+            "announced": "单选题：四个选项中只有一个正确，按 Tab 移动到选项，按空格选中。"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative",
+            "announced": "读屏朗读题干与全部选项，键盘 Tab/方向键浏览，空格选择，回车提交。"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：600 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：文件名以 go 开头。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "go.mod"
+          },
+          {
+            "sequence": 7,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "go.mod",
+            "selected": true
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 9,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      },
+      {
+        "questionId": "q2-multiple",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a",
+          "b"
+        ],
+        "announcements": [
+          "以下哪些属于 Go 1.24 的标准库？",
+          "多选题：至少选择两个正确选项，每个正确选项按一次空格。",
+          "读屏逐项朗读选项与选中状态，键盘空格可反复切换选择。",
+          "时间限制：600 秒",
+          "提示：只选标准库路径。",
+          "encoding/json",
+          "encoding/json",
+          "net/http",
+          "net/http",
+          "提交"
+        ],
+        "missingAnnouncements": [],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "以下哪些属于 Go 1.24 的标准库？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction",
+            "announced": "多选题：至少选择两个正确选项，每个正确选项按一次空格。"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative",
+            "announced": "读屏逐项朗读选项与选中状态，键盘空格可反复切换选择。"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：600 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：只选标准库路径。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "encoding/json"
+          },
+          {
+            "sequence": 7,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "encoding/json",
+            "selected": true
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "ArrowDown",
+            "role": "option",
+            "announced": "net/http"
+          },
+          {
+            "sequence": 9,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "net/http",
+            "selected": true
+          },
+          {
+            "sequence": 10,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 11,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      },
+      {
+        "questionId": "q3-image",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a"
+        ],
+        "announcements": [
+          "根据图片中的流程图，第一步操作是什么？",
+          "图片题：先听图片文字描述，再从选项中选择。",
+          "图片配有完整文字描述并由读屏朗读，无需鼠标即可选择答案。",
+          "时间限制：600 秒",
+          "提示：可使用 Tab 在题目间移动，空格键选择，回车提交。",
+          "流程图从上到下依次为：开始、读取配置、校验输入、提交结果。",
+          "读取配置",
+          "读取配置",
+          "提交"
+        ],
+        "missingAnnouncements": [],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "根据图片中的流程图，第一步操作是什么？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction",
+            "announced": "图片题：先听图片文字描述，再从选项中选择。"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative",
+            "announced": "图片配有完整文字描述并由读屏朗读，无需鼠标即可选择答案。"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：600 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：可使用 Tab 在题目间移动，空格键选择，回车提交。"
+          },
+          {
+            "sequence": 6,
+            "action": "announce",
+            "role": "alt",
+            "announced": "流程图从上到下依次为：开始、读取配置、校验输入、提交结果。"
+          },
+          {
+            "sequence": 7,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "读取配置"
+          },
+          {
+            "sequence": 8,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "读取配置",
+            "selected": true
+          },
+          {
+            "sequence": 9,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 10,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      },
+      {
+        "questionId": "q4-fill",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "Sprintf"
+        ],
+        "announcements": [
+          "Go 中格式化字符串并返回结果的标准库函数名是？",
+          "填空题：用键盘在文本输入框中输入函数名，无需填写括号。",
+          "读屏朗读输入框用途，键盘直接输入文本并回车提交。",
+          "时间限制：120 秒",
+          "提示：位于 fmt 包，开头字母 S。",
+          "文本输入框",
+          "Sprintf",
+          "提交"
+        ],
+        "missingAnnouncements": [],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "Go 中格式化字符串并返回结果的标准库函数名是？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction",
+            "announced": "填空题：用键盘在文本输入框中输入函数名，无需填写括号。"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative",
+            "announced": "读屏朗读输入框用途，键盘直接输入文本并回车提交。"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：120 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：位于 fmt 包，开头字母 S。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "textfield",
+            "announced": "文本输入框"
+          },
+          {
+            "sequence": 7,
+            "action": "enter_text",
+            "key": "Text",
+            "role": "textfield",
+            "announced": "Sprintf"
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 9,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      }
+    ],
+    "issues": []
+  },
+  {
+    "quizId": "quiz-new-blocked",
+    "version": 1,
+    "legacy": false,
+    "consistencyOk": true,
+    "mouseCompletable": true,
+    "keyboardCompletable": true,
+    "screenReaderAnnouncesEverything": false,
+    "publishAllowed": false,
+    "simulations": [
+      {
+        "questionId": "q1-image-no-alt",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a"
+        ],
+        "announcements": [
+          "这张图里显示的安全色是什么？",
+          "图片题：观察图片后选择。",
+          "期望通过读屏理解图片，但当前没有文字描述。",
+          "时间限制：300 秒",
+          "提示：仔细审题后再作答。",
+          "",
+          "红色",
+          "红色",
+          "提交"
+        ],
+        "missingAnnouncements": [
+          "alt"
+        ],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "这张图里显示的安全色是什么？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction",
+            "announced": "图片题：观察图片后选择。"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative",
+            "announced": "期望通过读屏理解图片，但当前没有文字描述。"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：300 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：仔细审题后再作答。"
+          },
+          {
+            "sequence": 6,
+            "action": "announce",
+            "role": "alt"
+          },
+          {
+            "sequence": 7,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "红色"
+          },
+          {
+            "sequence": 8,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "红色",
+            "selected": true
+          },
+          {
+            "sequence": 9,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 10,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      },
+      {
+        "questionId": "q2-stem-only",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a"
+        ],
+        "announcements": [
+          "下列哪个键用于提交表单？",
+          "",
+          "",
+          "时间限制：300 秒",
+          "提示：仔细审题后再作答。",
+          "Enter",
+          "Enter",
+          "提交"
+        ],
+        "missingAnnouncements": [
+          "instruction",
+          "alternative"
+        ],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "下列哪个键用于提交表单？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：300 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：仔细审题后再作答。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "Enter"
+          },
+          {
+            "sequence": 7,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "Enter",
+            "selected": true
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 9,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "code": "A11Y_IMAGE_WITHOUT_DESCRIPTION",
+        "severity": "blocker",
+        "quizId": "quiz-new-blocked",
+        "questionId": "q1-image-no-alt",
+        "message": "image question without a text description cannot be published"
+      },
+      {
+        "code": "A11Y_MISSING_INSTRUCTION",
+        "severity": "blocker",
+        "quizId": "quiz-new-blocked",
+        "questionId": "q2-stem-only",
+        "message": "question type instruction must be announced, not only the stem"
+      },
+      {
+        "code": "A11Y_MISSING_ALTERNATIVE",
+        "severity": "blocker",
+        "quizId": "quiz-new-blocked",
+        "questionId": "q2-stem-only",
+        "message": "keyboard/screen-reader alternative interaction must be described"
+      },
+      {
+        "code": "A11Y_INCOMPLETE_ANNOUNCEMENT",
+        "severity": "blocker",
+        "quizId": "quiz-new-blocked",
+        "questionId": "q1-image-no-alt",
+        "message": "screen reader does not announce: alt"
+      },
+      {
+        "code": "A11Y_INCOMPLETE_ANNOUNCEMENT",
+        "severity": "blocker",
+        "quizId": "quiz-new-blocked",
+        "questionId": "q2-stem-only",
+        "message": "screen reader does not announce: alternative, instruction"
+      }
+    ]
+  },
+  {
+    "quizId": "quiz-legacy-2025",
+    "version": 7,
+    "legacy": true,
+    "consistencyOk": true,
+    "mouseCompletable": true,
+    "keyboardCompletable": true,
+    "screenReaderAnnouncesEverything": false,
+    "publishAllowed": true,
+    "simulations": [
+      {
+        "questionId": "legacy-q1",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a"
+        ],
+        "announcements": [
+          "HTTP 状态码 404 表示什么？",
+          "",
+          "",
+          "时间限制：900 秒",
+          "提示：旧版提示：点击选项后按“下一页”。",
+          "资源未找到",
+          "资源未找到",
+          "提交"
+        ],
+        "missingAnnouncements": [
+          "instruction",
+          "alternative"
+        ],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "HTTP 状态码 404 表示什么？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：900 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：旧版提示：点击选项后按“下一页”。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "资源未找到"
+          },
+          {
+            "sequence": 7,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "资源未找到",
+            "selected": true
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 9,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      },
+      {
+        "questionId": "legacy-q2",
+        "keyboardOnly": true,
+        "reachedSubmit": true,
+        "answerReproduced": true,
+        "selectedAnswer": [
+          "a",
+          "b"
+        ],
+        "announcements": [
+          "以下哪些是合法的 HTTP 方法？",
+          "",
+          "",
+          "时间限制：900 秒",
+          "提示：旧版提示：点击选项后按“下一页”。",
+          "GET",
+          "GET",
+          "POST",
+          "POST",
+          "提交"
+        ],
+        "missingAnnouncements": [
+          "instruction",
+          "alternative"
+        ],
+        "trace": [
+          {
+            "sequence": 1,
+            "action": "announce",
+            "role": "stem",
+            "announced": "以下哪些是合法的 HTTP 方法？"
+          },
+          {
+            "sequence": 2,
+            "action": "announce",
+            "role": "instruction"
+          },
+          {
+            "sequence": 3,
+            "action": "announce",
+            "role": "alternative"
+          },
+          {
+            "sequence": 4,
+            "action": "announce",
+            "role": "timeLimit",
+            "announced": "时间限制：900 秒"
+          },
+          {
+            "sequence": 5,
+            "action": "announce",
+            "role": "hint",
+            "announced": "提示：旧版提示：点击选项后按“下一页”。"
+          },
+          {
+            "sequence": 6,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "option",
+            "announced": "GET"
+          },
+          {
+            "sequence": 7,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "GET",
+            "selected": true
+          },
+          {
+            "sequence": 8,
+            "action": "focus_next",
+            "key": "ArrowDown",
+            "role": "option",
+            "announced": "POST"
+          },
+          {
+            "sequence": 9,
+            "action": "select_correct_answer",
+            "key": "Space",
+            "role": "option",
+            "announced": "POST",
+            "selected": true
+          },
+          {
+            "sequence": 10,
+            "action": "focus_next",
+            "key": "Tab",
+            "role": "submit",
+            "announced": "提交"
+          },
+          {
+            "sequence": 11,
+            "action": "submit",
+            "key": "Enter",
+            "role": "submit"
+          }
+        ]
+      }
+    ],
+    "issues": []
+  }
+]
