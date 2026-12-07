@@ -1,0 +1,540 @@
+{
+  "schema_version": "dst-day-ledger/v1",
+  "version": 3,
+  "version_id": "summary-v3",
+  "trigger": "append_only_backfill_and_manual_revision",
+  "created_at": "2026-12-08T01:02:00Z",
+  "immutable": true,
+  "calendar": {
+    "calendar_id": "regional-mock-dst",
+    "timezone": "Mock/Coast_DST_2026",
+    "canonical_timezone": "UTC",
+    "day_key_layout": "2006-01-02"
+  },
+  "based_on_version_id": "summary-v1",
+  "source_coordinate_file": "original-coordinates.json",
+  "revision_sequence_file": "revision-sequence.json",
+  "applied_revision_ids": [
+    "REV-20261208-002",
+    "REV-20261208-003"
+  ],
+  "coordinate_ids_referenced": [
+    "ORIG-SPR-20260308-H00",
+    "ORIG-SPR-20260308-H01",
+    "ORIG-SPR-20260308-H03",
+    "ORIG-SPR-20260308-H04",
+    "ORIG-SPR-20260308-H05",
+    "ORIG-SPR-20260308-H06",
+    "ORIG-SPR-20260308-H07",
+    "ORIG-SPR-20260308-H08",
+    "ORIG-SPR-20260308-H09",
+    "ORIG-SPR-20260308-H10",
+    "ORIG-SPR-20260308-H11",
+    "ORIG-SPR-20260308-H12",
+    "ORIG-SPR-20260308-H13",
+    "ORIG-SPR-20260308-H14",
+    "ORIG-SPR-20260308-H15",
+    "ORIG-SPR-20260308-H16",
+    "ORIG-SPR-20260308-H17",
+    "ORIG-SPR-20260308-H18",
+    "ORIG-SPR-20260308-H19",
+    "ORIG-SPR-20260308-H20",
+    "ORIG-SPR-20260308-H21",
+    "ORIG-SPR-20260308-H22",
+    "ORIG-SPR-20260308-H23",
+    "ORIG-FALL-20261101-H00",
+    "ORIG-FALL-20261101-H01",
+    "ORIG-FALL-20261101-H01-OCC2",
+    "ORIG-FALL-20261101-H02",
+    "ORIG-FALL-20261101-H03",
+    "ORIG-FALL-20261101-H04",
+    "ORIG-FALL-20261101-H05",
+    "ORIG-FALL-20261101-H06",
+    "ORIG-FALL-20261101-H07",
+    "ORIG-FALL-20261101-H08",
+    "ORIG-FALL-20261101-H09",
+    "ORIG-FALL-20261101-H10",
+    "ORIG-FALL-20261101-H11",
+    "ORIG-FALL-20261101-H12",
+    "ORIG-FALL-20261101-H13",
+    "ORIG-FALL-20261101-H14",
+    "ORIG-FALL-20261101-H15",
+    "ORIG-FALL-20261101-H16",
+    "ORIG-FALL-20261101-H17",
+    "ORIG-FALL-20261101-H18",
+    "ORIG-FALL-20261101-H19",
+    "ORIG-FALL-20261101-H20",
+    "ORIG-FALL-20261101-H21",
+    "ORIG-FALL-20261101-H22",
+    "ORIG-FALL-20261101-H23",
+    "COORD-REV-20261208-002-BACKFILL",
+    "COORD-REV-20261208-003-MANUAL"
+  ],
+  "days": [
+    {
+      "calendar_id": "regional-mock-dst",
+      "timezone": "Mock/Coast_DST_2026",
+      "business_date": "2026-03-08",
+      "coordinate_count": 23,
+      "boundary_gap_count": 1,
+      "repeated_occurrence_count": 0,
+      "original_value": 5086,
+      "revision_value": 0,
+      "final_value": 5086,
+      "hours": [
+        {
+          "local_hour": "00",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H00"
+          ],
+          "count": 1,
+          "value": 102
+        },
+        {
+          "local_hour": "01",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H01"
+          ],
+          "count": 1,
+          "value": 112
+        },
+        {
+          "local_hour": "03",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H03"
+          ],
+          "count": 1,
+          "value": 132
+        },
+        {
+          "local_hour": "04",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H04"
+          ],
+          "count": 1,
+          "value": 142
+        },
+        {
+          "local_hour": "05",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H05"
+          ],
+          "count": 1,
+          "value": 152
+        },
+        {
+          "local_hour": "06",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H06"
+          ],
+          "count": 1,
+          "value": 162
+        },
+        {
+          "local_hour": "07",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H07"
+          ],
+          "count": 1,
+          "value": 172
+        },
+        {
+          "local_hour": "08",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H08"
+          ],
+          "count": 1,
+          "value": 182
+        },
+        {
+          "local_hour": "09",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H09"
+          ],
+          "count": 1,
+          "value": 192
+        },
+        {
+          "local_hour": "10",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H10"
+          ],
+          "count": 1,
+          "value": 202
+        },
+        {
+          "local_hour": "11",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H11"
+          ],
+          "count": 1,
+          "value": 212
+        },
+        {
+          "local_hour": "12",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H12"
+          ],
+          "count": 1,
+          "value": 222
+        },
+        {
+          "local_hour": "13",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H13"
+          ],
+          "count": 1,
+          "value": 232
+        },
+        {
+          "local_hour": "14",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H14"
+          ],
+          "count": 1,
+          "value": 242
+        },
+        {
+          "local_hour": "15",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H15"
+          ],
+          "count": 1,
+          "value": 252
+        },
+        {
+          "local_hour": "16",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H16"
+          ],
+          "count": 1,
+          "value": 262
+        },
+        {
+          "local_hour": "17",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H17"
+          ],
+          "count": 1,
+          "value": 272
+        },
+        {
+          "local_hour": "18",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H18"
+          ],
+          "count": 1,
+          "value": 282
+        },
+        {
+          "local_hour": "19",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H19"
+          ],
+          "count": 1,
+          "value": 292
+        },
+        {
+          "local_hour": "20",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H20"
+          ],
+          "count": 1,
+          "value": 302
+        },
+        {
+          "local_hour": "21",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H21"
+          ],
+          "count": 1,
+          "value": 312
+        },
+        {
+          "local_hour": "22",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H22"
+          ],
+          "count": 1,
+          "value": 322
+        },
+        {
+          "local_hour": "23",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-SPR-20260308-H23"
+          ],
+          "count": 1,
+          "value": 332
+        }
+      ]
+    },
+    {
+      "calendar_id": "regional-mock-dst",
+      "timezone": "Mock/Coast_DST_2026",
+      "business_date": "2026-11-01",
+      "coordinate_count": 27,
+      "boundary_gap_count": 0,
+      "repeated_occurrence_count": 4,
+      "original_value": 5322,
+      "revision_value": 20,
+      "final_value": 5342,
+      "hours": [
+        {
+          "local_hour": "00",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H00"
+          ],
+          "count": 1,
+          "value": 102
+        },
+        {
+          "local_hour": "01",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H01"
+          ],
+          "count": 1,
+          "value": 112
+        },
+        {
+          "local_hour": "01",
+          "occurrence": 2,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H01-OCC2",
+            "COORD-REV-20261208-002-BACKFILL",
+            "COORD-REV-20261208-003-MANUAL"
+          ],
+          "count": 3,
+          "value": 134
+        },
+        {
+          "local_hour": "02",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H02"
+          ],
+          "count": 1,
+          "value": 122
+        },
+        {
+          "local_hour": "03",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H03"
+          ],
+          "count": 1,
+          "value": 132
+        },
+        {
+          "local_hour": "04",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H04"
+          ],
+          "count": 1,
+          "value": 142
+        },
+        {
+          "local_hour": "05",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H05"
+          ],
+          "count": 1,
+          "value": 152
+        },
+        {
+          "local_hour": "06",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H06"
+          ],
+          "count": 1,
+          "value": 162
+        },
+        {
+          "local_hour": "07",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H07"
+          ],
+          "count": 1,
+          "value": 172
+        },
+        {
+          "local_hour": "08",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H08"
+          ],
+          "count": 1,
+          "value": 182
+        },
+        {
+          "local_hour": "09",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H09"
+          ],
+          "count": 1,
+          "value": 192
+        },
+        {
+          "local_hour": "10",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H10"
+          ],
+          "count": 1,
+          "value": 202
+        },
+        {
+          "local_hour": "11",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H11"
+          ],
+          "count": 1,
+          "value": 212
+        },
+        {
+          "local_hour": "12",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H12"
+          ],
+          "count": 1,
+          "value": 222
+        },
+        {
+          "local_hour": "13",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H13"
+          ],
+          "count": 1,
+          "value": 232
+        },
+        {
+          "local_hour": "14",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H14"
+          ],
+          "count": 1,
+          "value": 242
+        },
+        {
+          "local_hour": "15",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H15"
+          ],
+          "count": 1,
+          "value": 252
+        },
+        {
+          "local_hour": "16",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H16"
+          ],
+          "count": 1,
+          "value": 262
+        },
+        {
+          "local_hour": "17",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H17"
+          ],
+          "count": 1,
+          "value": 272
+        },
+        {
+          "local_hour": "18",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H18"
+          ],
+          "count": 1,
+          "value": 282
+        },
+        {
+          "local_hour": "19",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H19"
+          ],
+          "count": 1,
+          "value": 292
+        },
+        {
+          "local_hour": "20",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H20"
+          ],
+          "count": 1,
+          "value": 302
+        },
+        {
+          "local_hour": "21",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H21"
+          ],
+          "count": 1,
+          "value": 312
+        },
+        {
+          "local_hour": "22",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H22"
+          ],
+          "count": 1,
+          "value": 322
+        },
+        {
+          "local_hour": "23",
+          "occurrence": 1,
+          "coordinate_ids": [
+            "ORIG-FALL-20261101-H23"
+          ],
+          "count": 1,
+          "value": 332
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "New backfill and manual reconciliation coordinates are appended through revision-sequence.json.",
+    "original-coordinates.json and summary-v1 remain byte-level logical predecessors; no old boundary row is rewritten.",
+    "REV-20261208-002 adds 13.0 and REV-20261208-003 adds 7.0 as new records."
+  ]
+}
