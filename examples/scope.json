@@ -1,0 +1,96 @@
+{
+  "handoff_id": "HO-2026-12-AUTH",
+  "from_team": "team-platform",
+  "to_team": "team-growth",
+  "receiver_team": "team-growth",
+  "created_at": "2026-12-01",
+  "items": [
+    {
+      "id": "TASK-101",
+      "kind": "task",
+      "title": "迁移登录审计流水",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-AUTH-LEGACY"],
+      "attachments": ["ATT-SCHEMA", "ATT-MISSING-01"]
+    },
+    {
+      "id": "DOC-AUTH-LEGACY",
+      "kind": "document",
+      "title": "旧版登录审计设计文档",
+      "owner": "team-platform",
+      "version": "2.1",
+      "lifecycle": {"state": "sunsetting", "sunset_date": "2027-01-10"},
+      "access": {"allowed_teams": ["team-growth"]}
+    },
+    {
+      "id": "TASK-102",
+      "kind": "task",
+      "title": "清理旧回调入口",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-AUTH-LEGACY"],
+      "attachments": ["ATT-SCHEMA"]
+    },
+    {
+      "id": "TASK-103",
+      "kind": "task",
+      "title": "切换计费回调",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-BILLING"],
+      "attachments": ["ATT-BILLING"]
+    },
+    {
+      "id": "DOC-BILLING",
+      "kind": "document",
+      "title": "计费回调旧版说明",
+      "owner": "team-platform",
+      "version": "1.4",
+      "lifecycle": {"state": "sunsetting", "sunset_date": "2026-12-18"},
+      "access": {"allowed_teams": ["team-growth"]}
+    },
+    {
+      "id": "TASK-106",
+      "kind": "task",
+      "title": "补录历史计费差异",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-BILLING"]
+    },
+    {
+      "id": "DOC-SESSION-ACTIVE",
+      "kind": "document",
+      "title": "会话存储当前设计",
+      "owner": "team-platform",
+      "version": "3.0",
+      "lifecycle": {"state": "active"},
+      "access": {"allowed_teams": ["team-growth"]}
+    },
+    {
+      "id": "TASK-104",
+      "kind": "task",
+      "title": "会话存储切换演练",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-SESSION-ACTIVE"]
+    },
+    {
+      "id": "DOC-INTERNAL",
+      "kind": "document",
+      "title": "内部风控规则说明",
+      "owner": "team-platform",
+      "version": "1.0",
+      "lifecycle": {"state": "active"},
+      "access": {"allowed_teams": ["team-platform"]}
+    },
+    {
+      "id": "TASK-105",
+      "kind": "task",
+      "title": "风控规则联调",
+      "owner": "team-platform",
+      "access": {"allowed_teams": ["team-growth"]},
+      "documents": ["DOC-INTERNAL"]
+    }
+  ]
+}

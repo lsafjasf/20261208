@@ -1,0 +1,82 @@
+{
+  "handoff_id": "HO-2026-12-AUTH",
+  "receipts": [
+    {
+      "item_id": "TASK-101",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-05",
+      "document_versions": {"DOC-AUTH-LEGACY": "2.1"}
+    },
+    {
+      "item_id": "DOC-AUTH-LEGACY",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-05",
+      "signed_version": "2.1"
+    },
+    {
+      "item_id": "TASK-102",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-05",
+      "document_versions": {"DOC-AUTH-LEGACY": "2.1"}
+    },
+    {
+      "item_id": "TASK-103",
+      "confirmed": false,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-06",
+      "document_versions": {"DOC-BILLING": "1.3"},
+      "note": "等待计费负责人确认回调窗口"
+    },
+    {
+      "item_id": "DOC-BILLING",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-06",
+      "signed_version": "1.4"
+    },
+    {
+      "item_id": "TASK-106",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-06",
+      "document_versions": {"DOC-BILLING": "1.3"}
+    },
+    {
+      "item_id": "DOC-SESSION-ACTIVE",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-04",
+      "signed_version": "3.0"
+    },
+    {
+      "item_id": "TASK-104",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-04",
+      "document_versions": {"DOC-SESSION-ACTIVE": "3.0"}
+    },
+    {
+      "item_id": "DOC-INTERNAL",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-04",
+      "signed_version": "1.0"
+    },
+    {
+      "item_id": "TASK-105",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-04",
+      "document_versions": {"DOC-INTERNAL": "1.0"}
+    },
+    {
+      "item_id": "TASK-GONE",
+      "confirmed": true,
+      "signed_by": "lin.growth",
+      "signed_at": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "handoff_id": "HO-2026-12-AUTH",
+  "documents": {
+    "DOC-AUTH-LEGACY": {
+      "materials": [
+        {
+          "id": "DOC-AUTH-V2",
+          "title": "登录审计新版设计",
+          "status": "ready",
+          "ref": "docs/auth-v2.md",
+          "version": "2.0"
+        },
+        {
+          "id": "RUNBOOK-AUTH-V2",
+          "title": "审计迁移 Runbook",
+          "status": "in_progress",
+          "ref": "runbooks/auth-migration.md",
+          "version": "0.9"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "GAP-AUTH-01",
+          "description": "双写回滚脚本尚未在预发验证",
+          "status": "open",
+          "blocking": false
+        }
+      ]
+    },
+    "DOC-BILLING": {
+      "materials": [
+        {
+          "id": "DOC-BILLING-V2",
+          "title": "计费回调新版说明",
+          "status": "draft",
+          "ref": "docs/billing-v2.md",
+          "version": "0.3"
+        }
+      ],
+      "gaps": [
+        {
+          "id": "GAP-BILLING-01",
+          "description": "新版回调的幂等键尚未评审",
+          "status": "open",
+          "blocking": false
+        }
+      ]
+    }
+  }
+}

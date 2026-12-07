@@ -1,0 +1,14 @@
+{
+  "attachments": [
+    {
+      "id": "ATT-SCHEMA",
+      "name": "audit-schema-v2.sql",
+      "ref": "mock://attachments/ATT-SCHEMA"
+    },
+    {
+      "id": "ATT-BILLING",
+      "name": "billing-callback-samples.json",
+      "ref": "mock://attachments/ATT-BILLING"
+    }
+  ]
+}
