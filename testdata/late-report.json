@@ -1,0 +1,12 @@
+{
+  "id": "daily-sales@Asia/Shanghai",
+  "metric": "sales",
+  "caliber": "gross",
+  "timezone": "Asia/Shanghai",
+  "snapshot_id": "snap-20260309-02",
+  "generated_at": "2026-03-09T03:00:00Z",
+  "value": 130,
+  "kind": "supplemental",
+  "filter_scope": "day=2026-03-08",
+  "last_ingested_at": "2026-03-09T03:00:00Z"
+}
