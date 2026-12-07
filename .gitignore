@@ -1,0 +1,15 @@
+# Build output
+/bin/
+/coursecover
+
+# Go test/coverage artifacts
+*.out
+coverage/
+
+# Editor/OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local temporary demo state
+.tmp-*/

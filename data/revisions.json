@@ -1,0 +1,30 @@
+{
+  "revisions": [
+    {
+      "id": "REV-2026-01",
+      "date": "2026-06-18",
+      "type": "objective-revision",
+      "teacher": "教研室",
+      "summary": "2026 版课程目标换版：OBJ-01~OBJ-04 由 v1 升至 v2，分别新增复杂度实测、真实问题建模、图遍历、基准性能对比要求；原 OBJ-06（算法课程设计）取消编号，内容并入新设立的 OBJ-05@v2。",
+      "basis": "《计算机类专业教学质量国家标准》与 2026 版培养方案教研室评审决议（2026-06-18）",
+      "changes": [
+        { "kind": "version-bump", "objective_id": "OBJ-01", "from": "v1", "to": "v2" },
+        { "kind": "version-bump", "objective_id": "OBJ-02", "from": "v1", "to": "v2" },
+        { "kind": "version-bump", "objective_id": "OBJ-03", "from": "v1", "to": "v2" },
+        { "kind": "version-bump", "objective_id": "OBJ-04", "from": "v1", "to": "v2" },
+        { "kind": "renumber-merge", "objective_id": "OBJ-05", "from": "OBJ-06@v1", "to": "OBJ-05@v2" }
+      ]
+    },
+    {
+      "id": "REV-2026-02",
+      "date": "2026-09-05",
+      "type": "transition-arrangement",
+      "teacher": "周敏",
+      "summary": "OBJ-02 过渡安排：2026 秋季学期 ACT-02 继续使用 v1 大纲与既有评估证据，作为 EXM-001 豁免依据；2027 春季学期前须将活动标识与版本逐项切换到 OBJ-02@v2。",
+      "basis": "CS-2026 教研室秋季学期过渡教学安排纪要（2026-09-04）",
+      "changes": [
+        { "kind": "exemption", "objective_id": "OBJ-02", "activity_id": "ACT-02", "from": "OBJ-02@v1", "to": "OBJ-02@v2" }
+      ]
+    }
+  ]
+}

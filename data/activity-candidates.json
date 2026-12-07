@@ -1,0 +1,74 @@
+{
+  "generated_by": "coursecover mock (local, deterministic)",
+  "generated_at": "2026-12-07T17:30:47Z",
+  "candidates": [
+    {
+      "id": "CAND-OBJ-02-1",
+      "objective_id": "OBJ-02",
+      "objective_version": "v2",
+      "title": "候选活动：栈与队列真实问题建模工作坊（对齐 OBJ-02@v2）",
+      "activity_version": "v1",
+      "summary": "以括号匹配、任务调度等真实问题为载体，要求学生选择栈/队列建模、实现并给出正确性验证。",
+      "template": "stack-queue-modeling",
+      "suggested_evidence": [
+        {
+          "kind": "task-brief",
+          "location": "candidates/CAND-OBJ-02-1/task-brief.md"
+        },
+        {
+          "kind": "code-repo",
+          "location": "candidates/CAND-OBJ-02-1/src"
+        },
+        {
+          "kind": "rubric",
+          "location": "candidates/CAND-OBJ-02-1/rubric.json"
+        }
+      ],
+      "source": "local-mock"
+    },
+    {
+      "id": "CAND-OBJ-05-1",
+      "objective_id": "OBJ-05",
+      "objective_version": "v2",
+      "title": "候选活动：算法综合课程设计（对齐 OBJ-05@v2）",
+      "activity_version": "v1",
+      "summary": "覆盖选题、算法实现、基准对比与分析报告的完整课程设计，要求代码、数据与评分证据齐备。",
+      "template": "capstone-project",
+      "suggested_evidence": [
+        {
+          "kind": "report",
+          "location": "candidates/CAND-OBJ-05-1/final-report.pdf"
+        },
+        {
+          "kind": "code-repo",
+          "location": "candidates/CAND-OBJ-05-1/repo"
+        },
+        {
+          "kind": "defense-scores",
+          "location": "candidates/CAND-OBJ-05-1/defense.json"
+        }
+      ],
+      "source": "local-mock"
+    },
+    {
+      "id": "CAND-OBJ-05-2",
+      "objective_id": "OBJ-05",
+      "objective_version": "v2",
+      "title": "候选活动：课程设计证据答辩（对齐 OBJ-05@v2）",
+      "activity_version": "v1",
+      "summary": "小组答辩并现场复现关键性能数据，由教师按证据清单评分，补齐课程设计的评估证据链。",
+      "template": "capstone-defense",
+      "suggested_evidence": [
+        {
+          "kind": "defense-scores",
+          "location": "candidates/CAND-OBJ-05-2/defense-scores.json"
+        },
+        {
+          "kind": "benchmark",
+          "location": "candidates/CAND-OBJ-05-2/benchmark.csv"
+        }
+      ],
+      "source": "local-mock"
+    }
+  ]
+}

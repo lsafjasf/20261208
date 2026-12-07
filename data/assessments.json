@@ -1,0 +1,76 @@
+{
+  "assessments": [
+    {
+      "id": "ASM-01",
+      "activity_id": "ACT-01",
+      "title": "线性表实验评分（代码 + 复杂度实测）",
+      "status": "graded",
+      "graded_at": "2026-09-21",
+      "evidence": [
+        { "kind": "code-repo", "location": "git:course-cs201/lab01@a1b2c3", "note": "数组/链表实现与复杂度实测脚本" },
+        { "kind": "rubric", "location": "artifacts/evidence/asm-01-rubric.csv" }
+      ]
+    },
+    {
+      "id": "ASM-02",
+      "activity_id": "ACT-02",
+      "title": "栈队列实验报告",
+      "status": "graded",
+      "graded_at": "2026-10-12",
+      "evidence": [
+        { "kind": "report", "location": "artifacts/evidence/asm-02-lab-report.pdf" }
+      ]
+    },
+    {
+      "id": "ASM-03",
+      "activity_id": "ACT-03",
+      "title": "二叉树遍历验收",
+      "status": "graded",
+      "graded_at": "2026-10-26",
+      "evidence": [
+        { "kind": "recording", "location": "artifacts/evidence/asm-03-traversal.mp4" },
+        { "kind": "score-sheet", "location": "artifacts/evidence/asm-03-scores.json" }
+      ]
+    },
+    {
+      "id": "ASM-04",
+      "activity_id": "ACT-04",
+      "title": "图遍历与最短路径验收",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "ASM-05",
+      "activity_id": "ACT-05",
+      "title": "排序查找基准测试与评分",
+      "status": "graded",
+      "graded_at": "2026-11-09",
+      "evidence": [
+        { "kind": "benchmark", "location": "artifacts/evidence/asm-05-benchmark.csv" },
+        { "kind": "rubric", "location": "artifacts/evidence/asm-05-rubric.json" }
+      ]
+    },
+    {
+      "id": "ASM-06",
+      "activity_id": "ACT-06",
+      "title": "旧编号课程设计验收",
+      "status": "graded",
+      "graded_at": "2026-06-30",
+      "evidence": [
+        { "kind": "report", "location": "artifacts/evidence/asm-06-design-report.pdf" },
+        { "kind": "code-repo", "location": "git:course-cs201/design-old@9f8e7d" }
+      ]
+    },
+    {
+      "id": "ASM-07",
+      "activity_id": "ACT-07",
+      "title": "综合实训答辩与课程报告",
+      "status": "graded",
+      "graded_at": "2026-11-30",
+      "evidence": [
+        { "kind": "report", "location": "artifacts/evidence/asm-07-final-report.pdf", "note": "含选型对比与复杂度论证" },
+        { "kind": "defense-scores", "location": "artifacts/evidence/asm-07-defense.json" }
+      ]
+    }
+  ]
+}

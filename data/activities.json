@@ -1,0 +1,75 @@
+{
+  "activities": [
+    {
+      "id": "ACT-01",
+      "version": "v2",
+      "title": "实验一：线性表的实现与复杂度测量",
+      "status": "active",
+      "owner": "李岚",
+      "objective_refs": [
+        { "objective_id": "OBJ-01", "version": "v2" }
+      ]
+    },
+    {
+      "id": "ACT-02",
+      "version": "v1",
+      "title": "实验二：栈与队列基础操作",
+      "status": "active",
+      "owner": "周敏",
+      "objective_refs": [
+        { "objective_id": "OBJ-02", "version": "v1" }
+      ]
+    },
+    {
+      "id": "ACT-03",
+      "version": "v1",
+      "title": "实验三：二叉树遍历",
+      "status": "active",
+      "owner": "陈默",
+      "objective_refs": [
+        { "objective_id": "OBJ-03", "version": "v1" }
+      ]
+    },
+    {
+      "id": "ACT-04",
+      "version": "v2",
+      "title": "实验四：图遍历与最短路径",
+      "status": "active",
+      "owner": "陈默",
+      "objective_refs": [
+        { "objective_id": "OBJ-03", "version": "v2" }
+      ]
+    },
+    {
+      "id": "ACT-05",
+      "version": "v2",
+      "title": "实验五：排序与查找性能对比",
+      "status": "active",
+      "owner": "李岚",
+      "objective_refs": [
+        { "objective_id": "OBJ-04", "version": "v2" }
+      ]
+    },
+    {
+      "id": "ACT-06",
+      "version": "v1",
+      "title": "课程设计：算法综合项目（旧编号大纲）",
+      "status": "active",
+      "owner": "周敏",
+      "objective_refs": [
+        { "objective_id": "OBJ-06", "version": "v1" }
+      ]
+    },
+    {
+      "id": "ACT-07",
+      "version": "v1",
+      "title": "综合实训：排序选型与课程报告（多目标共用）",
+      "status": "active",
+      "owner": "王衡",
+      "objective_refs": [
+        { "objective_id": "OBJ-04", "version": "v2" },
+        { "objective_id": "OBJ-05", "version": "v1" }
+      ]
+    }
+  ]
+}

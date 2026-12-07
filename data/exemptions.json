@@ -1,0 +1,15 @@
+{
+  "exemptions": [
+    {
+      "id": "EXM-001",
+      "objective_id": "OBJ-02",
+      "objective_version": "v2",
+      "issue_kind": "version-mismatch",
+      "teacher": "周敏",
+      "reason": "2026 秋季为修订过渡学期，ACT-02 暂沿用 OBJ-02@v1 实验大纲；该活动评估证据完整，已登记过渡修订依据 REV-2026-02，2027 春季前完成标识换版。豁免仅放行覆盖门禁，旧标识冲突仍在矩阵中列示。",
+      "basis_ref": "REV-2026-02",
+      "created_at": "2026-09-05T10:30:00+08:00",
+      "expires_at": "2027-01-20T00:00:00+08:00"
+    }
+  ]
+}
