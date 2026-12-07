@@ -1,0 +1,43 @@
+{
+  "schema": "coverchain-mock/v1",
+  "links": [
+    { "id": "L-A1", "from": "REQ-POINTS", "to": "DSN-POINTS-CORE", "relation": "derives" },
+    { "id": "L-A2", "from": "DSN-POINTS-CORE", "to": "TSK-POINTS-LEDGER", "relation": "implements" },
+    { "id": "L-A3", "from": "TSK-POINTS-LEDGER", "to": "TST-POINTS-LEDGER", "relation": "verifies" },
+    { "id": "L-A4", "from": "DSN-POINTS-CORE", "to": "TSK-POINTS-EARN", "relation": "implements" },
+    { "id": "L-A5", "from": "TSK-POINTS-EARN", "to": "TST-POINTS-EARN", "relation": "verifies" },
+
+    { "id": "L-B1", "from": "REQ-REFUND", "to": "REQ-REFUND-S1", "relation": "decomposes" },
+    { "id": "L-B2", "from": "REQ-REFUND", "to": "REQ-REFUND-S2", "relation": "decomposes" },
+    { "id": "L-B3", "from": "REQ-REFUND-S1", "to": "DSN-REFUND-CALC", "relation": "derives" },
+    { "id": "L-B4", "from": "DSN-REFUND-CALC", "to": "TSK-REFUND-CALC", "relation": "implements" },
+    { "id": "L-B5", "from": "TSK-REFUND-CALC", "to": "TST-REFUND-CALC", "relation": "verifies" },
+    { "id": "L-B6", "from": "DSN-REFUND-CALC", "to": "TSK-REFUND-CALC2", "relation": "implements" },
+    { "id": "L-B7", "from": "TSK-REFUND-CALC2", "to": "TST-REFUND-CALC2", "relation": "verifies" },
+    { "id": "L-B8", "from": "REQ-REFUND-S2", "to": "DSN-REFUND-CALLBACK", "relation": "derives" },
+    { "id": "L-B9", "from": "DSN-REFUND-CALLBACK", "to": "TSK-REFUND-CALLBACK", "relation": "implements" },
+    { "id": "L-B10", "from": "TSK-REFUND-CALLBACK", "to": "TST-REFUND-CALLBACK", "relation": "verifies" },
+    { "id": "L-B11", "from": "DSN-REFUND-CALLBACK", "to": "TSK-REFUND-RETRY", "relation": "implements" },
+    { "id": "L-B12", "from": "TSK-REFUND-RETRY", "to": "TST-REFUND-RETRY", "relation": "verifies" },
+
+    { "id": "L-C1", "from": "REQ-SEARCH", "to": "DSN-SEARCH-INDEX", "relation": "derives" },
+    { "id": "L-C2", "from": "DSN-SEARCH-INDEX", "to": "TSK-SEARCH-INDEX", "relation": "implements" },
+    { "id": "L-C3", "from": "TSK-SEARCH-INDEX", "to": "TST-SEARCH-INDEX", "relation": "verifies" },
+    { "id": "L-C4", "from": "DSN-SEARCH-INDEX", "to": "TSK-SEARCH-QUERY", "relation": "implements" },
+    { "id": "L-C5", "from": "TSK-SEARCH-QUERY", "to": "TST-SEARCH-QUERY", "relation": "verifies" },
+    { "id": "L-C6", "from": "REQ-SEARCH", "to": "DSN-SEARCH-INDEX", "relation": "supersedes" },
+    { "id": "L-C7", "from": "TST-SEARCH-QUERY", "to": "TSK-SEARCH-QUERY", "relation": "verifies" },
+
+    { "id": "L-D1", "from": "REQ-AFTERSALE", "to": "DSN-AFTER-REFUND", "relation": "derives" },
+    { "id": "L-D2", "from": "DSN-AFTER-REFUND", "to": "TSK-AFTER-REFUND", "relation": "implements" },
+    { "id": "L-D3", "from": "TSK-AFTER-REFUND", "to": "TST-AFTER-REFUND", "relation": "verifies" },
+    { "id": "L-D4", "from": "DSN-AFTER-REFUND", "to": "TSK-AFTER-REG", "relation": "implements" },
+    { "id": "L-D5", "from": "TSK-AFTER-REG", "to": "TST-REG-REFUND", "relation": "verifies" },
+
+    { "id": "L-E1", "from": "REQ-CYCLE-A", "to": "REQ-CYCLE-B", "relation": "derives" },
+    { "id": "L-E2", "from": "REQ-CYCLE-B", "to": "REQ-CYCLE-A", "relation": "derives" },
+
+    { "id": "L-F1", "from": "DSN-SEARCH-RANK", "to": "TSK-SEARCH-RANK", "relation": "implements" },
+    { "id": "L-F2", "from": "TSK-SEARCH-RANK", "to": "TST-SEARCH-RANK", "relation": "verifies" }
+  ]
+}

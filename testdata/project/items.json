@@ -1,0 +1,46 @@
+{
+  "schema": "coverchain-mock/v1",
+  "items": [
+    { "id": "REQ-POINTS", "stage": "requirement", "title": "会员积分发放", "status": "active", "root": true },
+    { "id": "DSN-POINTS-CORE", "stage": "design", "title": "积分账户与台账核心设计", "status": "completed" },
+    { "id": "TSK-POINTS-LEDGER", "stage": "task", "title": "积分台账记账实现", "status": "completed" },
+    { "id": "TST-POINTS-LEDGER", "stage": "test", "title": "积分台账流水测试", "status": "passed" },
+    { "id": "TSK-POINTS-EARN", "stage": "task", "title": "积分发放规则实现", "status": "completed" },
+    { "id": "TST-POINTS-EARN", "stage": "test", "title": "积分发放边界测试", "status": "passed" },
+
+    { "id": "REQ-REFUND", "stage": "requirement", "title": "订单退款（父需求，拆为两条子项）", "status": "active", "root": true },
+    { "id": "REQ-REFUND-S1", "stage": "requirement", "title": "子项 S1：退款金额计算", "status": "active", "parentId": "REQ-REFUND" },
+    { "id": "REQ-REFUND-S2", "stage": "requirement", "title": "子项 S2：退款到账回调", "status": "active", "parentId": "REQ-REFUND" },
+    { "id": "DSN-REFUND-CALC", "stage": "design", "title": "退款金额计算设计", "status": "completed" },
+    { "id": "TSK-REFUND-CALC", "stage": "task", "title": "退款计算实现", "status": "completed" },
+    { "id": "TST-REFUND-CALC", "stage": "test", "title": "退款计算单测", "status": "passed" },
+    { "id": "TSK-REFUND-CALC2", "stage": "task", "title": "退款边界金额处理", "status": "in_progress" },
+    { "id": "TST-REFUND-CALC2", "stage": "test", "title": "退款边界金额用例", "status": "planned" },
+    { "id": "DSN-REFUND-CALLBACK", "stage": "design", "title": "退款回调设计", "status": "completed" },
+    { "id": "TSK-REFUND-CALLBACK", "stage": "task", "title": "回调重试与验签实现", "status": "todo" },
+    { "id": "TST-REFUND-CALLBACK", "stage": "test", "title": "回调集成测试", "status": "planned" },
+    { "id": "TSK-REFUND-RETRY", "stage": "task", "title": "退款重试队列实现", "status": "completed" },
+    { "id": "TST-REFUND-RETRY", "stage": "test", "title": "重试队列测试", "status": "passed" },
+
+    { "id": "REQ-SEARCH", "stage": "requirement", "title": "商品搜索", "status": "active", "root": true },
+    { "id": "DSN-SEARCH-INDEX", "stage": "design", "title": "搜索索引与召回设计", "status": "completed" },
+    { "id": "TSK-SEARCH-INDEX", "stage": "task", "title": "搜索索引构建任务", "status": "completed" },
+    { "id": "TSK-SEARCH-QUERY", "stage": "task", "title": "搜索查询与排序接入实现", "status": "completed" },
+    { "id": "TST-SEARCH-QUERY", "stage": "test", "title": "搜索查询用例", "status": "passed" },
+    { "id": "DSN-SEARCH-RANK", "stage": "design", "title": "搜索排序设计（未挂接到需求）", "status": "completed" },
+    { "id": "TSK-SEARCH-RANK", "stage": "task", "title": "排序实现", "status": "completed" },
+    { "id": "TST-SEARCH-RANK", "stage": "test", "title": "排序效果测试", "status": "passed" },
+
+    { "id": "REQ-AFTERSALE", "stage": "requirement", "title": "新售后退款流程（替代链路）", "status": "active", "root": true },
+    { "id": "DSN-AFTER-REFUND", "stage": "design", "title": "新售后退款设计", "status": "completed" },
+    { "id": "TSK-AFTER-REFUND", "stage": "task", "title": "新售后退款实现", "status": "completed" },
+    { "id": "TST-AFTER-REFUND", "stage": "test", "title": "新售后退款流程测试", "status": "passed" },
+    { "id": "TSK-AFTER-REG", "stage": "task", "title": "退款回归套件维护任务", "status": "completed" },
+    { "id": "TST-REG-REFUND", "stage": "test", "title": "退款回归套件（REG-REFUND）", "status": "passed" },
+
+    { "id": "REQ-CYCLE-A", "stage": "requirement", "title": "循环链接需求 A", "status": "active", "root": true },
+    { "id": "REQ-CYCLE-B", "stage": "requirement", "title": "循环链接需求 B", "status": "active" },
+
+    { "id": "REQ-APPROX-REPORT", "stage": "requirement", "title": "报表导出（粗略近似需求）", "status": "approximate", "root": true }
+  ]
+}

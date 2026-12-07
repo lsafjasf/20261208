@@ -1,0 +1,13 @@
+{
+  "schema": "coverchain-mock/v1",
+  "withdrawals": [
+    {
+      "id": "WD-20261208-001",
+      "targetId": "REQ-REFUND",
+      "reason": "旧订单退款入口业务下线，能力由新售后流程 REQ-AFTERSALE 承接；父需求已拆分为 S1 金额计算与 S2 到账回调两条子项",
+      "actor": "pm.li",
+      "createdAt": "2026-12-08T09:30:00+08:00",
+      "source": "manual"
+    }
+  ]
+}

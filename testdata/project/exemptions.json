@@ -1,0 +1,30 @@
+{
+  "schema": "coverchain-mock/v1",
+  "exemptions": [
+    {
+      "id": "EXM-20261208-001",
+      "targetId": "REQ-REFUND",
+      "kind": "withdrawal_residual",
+      "approver": "director.wang",
+      "reason": "父需求撤回后，退款能力仍有新售后链路的完整替代覆盖，申请按剩余覆盖依据豁免",
+      "remainingCoverageBasis": "剩余覆盖依据：退款金额计算由 DSN-AFTER-REFUND 设计与 TSK-AFTER-REFUND 实现承接，TST-AFTER-REFUND 新售后退款流程测试已通过；退款回归套件 TST-REG-REFUND（REG-REFUND）持续通过，覆盖金额边界与重试队列场景。旧 S1/S2 子项的未完成链路按撤回暂停，旧完成项不再计入真实覆盖。",
+      "evidenceIds": [
+        "TST-AFTER-REFUND",
+        "TST-REG-REFUND"
+      ],
+      "createdAt": "2026-12-08T09:45:00+08:00"
+    },
+    {
+      "id": "EXM-20261208-002",
+      "targetId": "TSK-SEARCH-INDEX",
+      "kind": "link_gap",
+      "approver": "qa.tang",
+      "reason": "索引任务的测试链接失效，尝试以人工豁免保留其完成状态",
+      "remainingCoverageBasis": "",
+      "evidenceIds": [
+        "TST-SEARCH-INDEX-ALT"
+      ],
+      "createdAt": "2026-12-08T09:45:00+08:00"
+    }
+  ]
+}
