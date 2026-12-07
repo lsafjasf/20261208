@@ -1,0 +1,31 @@
+{
+  "paper_id": "P006",
+  "title": "T2DM患者低碳水饮食长期代谢结局的纵向队列研究",
+  "authors": ["何静"],
+  "year": 2024,
+  "snippets": [
+    {
+      "snippet_id": "P006-S1",
+      "text": "纵向队列研究随访455名T2DM患者36个月，低碳水饮食依从性高者糖尿病缓解率为22%，较常规组校正OR=1.74（p=0.02），结论认为低碳水饮食有助于长期代谢缓解。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P006-E1",
+      "snippet_id": "P006-S1",
+      "object_raw": "T2DM患者",
+      "method_raw": "纵向队列研究",
+      "direction": "positive",
+      "effect": "校正OR=1.74，p=0.02；缓解率22%",
+      "conclusion": "低碳水饮食有助于长期代谢缓解",
+      "sample_conditions": {
+        "n": 455,
+        "population": "成年2型糖尿病，病程<6年",
+        "intervention": "高依从低碳水饮食（碳水占比<26%）",
+        "duration": "36个月",
+        "control": "常规饮食队列",
+        "measures": ["糖尿病缓解率", "体重"]
+      }
+    }
+  ]
+}

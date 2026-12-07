@@ -1,0 +1,6 @@
+# 本地构建产物
+litcompare
+*.test
+
+# 运行生成的对照结果（可用 `litcompare run` 重新生成）
+output/

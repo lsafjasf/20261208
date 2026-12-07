@@ -1,0 +1,31 @@
+{
+  "paper_id": "P001",
+  "title": "低盐饮食对高血压人群血压控制效果的随机对照研究",
+  "authors": ["陈敏", "李强"],
+  "year": 2021,
+  "snippets": [
+    {
+      "snippet_id": "P001-S1",
+      "text": "本研究纳入240名高血压患者，采用随机双盲对照试验，干预组接受12周低盐饮食（每日钠摄入<2.3g），结果收缩压平均下降8.2mmHg，结论认为低盐饮食显著改善血压控制。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P001-E1",
+      "snippet_id": "P001-S1",
+      "object_raw": "高血压患者",
+      "method_raw": "随机双盲对照试验",
+      "direction": "positive",
+      "effect": "收缩压平均下降8.2mmHg",
+      "conclusion": "低盐饮食显著改善血压控制",
+      "sample_conditions": {
+        "n": 240,
+        "population": "成人原发性高血压，基线收缩压140-179mmHg",
+        "intervention": "低盐饮食，钠摄入<2.3g/日",
+        "duration": "12周",
+        "control": "常规饮食",
+        "measures": ["收缩压", "舒张压"]
+      }
+    }
+  ]
+}

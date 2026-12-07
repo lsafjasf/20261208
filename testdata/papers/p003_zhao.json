@@ -1,0 +1,31 @@
+{
+  "paper_id": "P003",
+  "title": "低碳水饮食用于T2DM患者血糖管理的随机对照试验",
+  "authors": ["赵琳", "周婷"],
+  "year": 2020,
+  "snippets": [
+    {
+      "snippet_id": "P003-S1",
+      "text": "对180名2型糖尿病患者开展RCT，低碳水化合物饮食组6个月后HbA1c平均降低1.1%，显著优于对照组，结论认为低碳水饮食显著改善血糖控制。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P003-E1",
+      "snippet_id": "P003-S1",
+      "object_raw": "2型糖尿病患者",
+      "method_raw": "RCT",
+      "direction": "positive",
+      "effect": "HbA1c平均降低1.1%",
+      "conclusion": "低碳水饮食显著改善血糖控制",
+      "sample_conditions": {
+        "n": 180,
+        "population": "35-70岁2型糖尿病，HbA1c 7.5%-10.5%",
+        "intervention": "低碳水化合物饮食（碳水占比<26%）",
+        "duration": "6个月",
+        "control": "低脂饮食",
+        "measures": ["HbA1c", "空腹血糖"]
+      }
+    }
+  ]
+}

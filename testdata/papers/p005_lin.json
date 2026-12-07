@@ -1,0 +1,31 @@
+{
+  "paper_id": "P005",
+  "title": "限盐管理高血压人群的多中心随机对照试验",
+  "authors": ["林楠", "高远"],
+  "year": 2024,
+  "snippets": [
+    {
+      "snippet_id": "P005-S1",
+      "text": "多中心随机对照试验纳入360名高血压人群，限盐干预8周后24小时动态收缩压平均降低6.5mmHg（p<0.01），结论支持限盐可有效改善血压控制。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P005-E1",
+      "snippet_id": "P005-S1",
+      "object_raw": "高血压人群",
+      "method_raw": "随机对照试验",
+      "direction": "positive",
+      "effect": "24小时动态收缩压平均降低6.5mmHg，p<0.01",
+      "conclusion": "限盐可有效改善血压控制",
+      "sample_conditions": {
+        "n": 360,
+        "population": "多中心成人高血压，基线24h动态收缩压≥135mmHg",
+        "intervention": "结构化限盐管理，钠摄入<2.0g/日",
+        "duration": "8周",
+        "control": "常规健康宣教",
+        "measures": ["24小时动态收缩压", "舒张压"]
+      }
+    }
+  ]
+}

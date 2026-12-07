@@ -1,0 +1,31 @@
+{
+  "paper_id": "P002",
+  "title": "限盐干预在原发性高血压成人中的队列观察",
+  "authors": ["王磊"],
+  "year": 2022,
+  "snippets": [
+    {
+      "snippet_id": "P002-S1",
+      "text": "基于前瞻性队列随访312例原发性高血压成人24个月，限盐组心血管事件风险未见显著下降（HR=0.94，p=0.31），结论认为限盐对该人群的长期心血管结局无显著获益。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P002-E1",
+      "snippet_id": "P002-S1",
+      "object_raw": "原发性高血压成人",
+      "method_raw": "前瞻性队列",
+      "direction": "negative",
+      "effect": "HR=0.94，p=0.31",
+      "conclusion": "限盐对长期心血管结局无显著获益",
+      "sample_conditions": {
+        "n": 312,
+        "population": "40-75岁原发性高血压成人",
+        "intervention": "限盐咨询，目标钠摄入<2.0g/日",
+        "duration": "24个月",
+        "control": "常规护理",
+        "measures": ["心血管事件", "全因死亡"]
+      }
+    }
+  ]
+}

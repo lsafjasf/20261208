@@ -1,0 +1,31 @@
+{
+  "paper_id": "P004",
+  "title": "低碳水膳食对Ⅱ型糖尿病病人代谢指标的随机双盲对照试验",
+  "authors": ["孙浩"],
+  "year": 2023,
+  "snippets": [
+    {
+      "snippet_id": "P004-S1",
+      "text": "210例Ⅱ型糖尿病病人完成随机双盲对照试验，低碳水膳食组12个月时HbA1c与对照组差异无统计学意义（组间差0.2%，p=0.18），结论认为低碳水饮食对血糖控制无显著作用。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "P004-E1",
+      "snippet_id": "P004-S1",
+      "object_raw": "Ⅱ型糖尿病病人",
+      "method_raw": "随机双盲对照试验",
+      "direction": "negative",
+      "effect": "组间差0.2%，p=0.18",
+      "conclusion": "低碳水饮食对血糖控制无显著作用",
+      "sample_conditions": {
+        "n": 210,
+        "population": "18-65岁2型糖尿病，BMI 24-35",
+        "intervention": "低碳水化合物饮食（碳水占比<30%）",
+        "duration": "12个月",
+        "control": "常规糖尿病饮食",
+        "measures": ["HbA1c", "血脂"]
+      }
+    }
+  ]
+}
