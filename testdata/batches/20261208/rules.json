@@ -1,0 +1,16 @@
+{
+  "rule_version": "rules-20261208-v1",
+  "description": "批次 20261208-0003 规则 v1：编码异常、重复主键、缺字段、列数错误一律隔离并保留原始字节，修复后仅重试隔离项",
+  "primary_key": "id",
+  "required_fields": [
+    "id",
+    "name"
+  ],
+  "isolate": [
+    "encoding_invalid",
+    "duplicate_pk",
+    "missing_field",
+    "field_count",
+    "invalid_primary_key"
+  ]
+}

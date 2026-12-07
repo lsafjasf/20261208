@@ -1,0 +1,18 @@
+{
+  "rule_version": "rules-20261208-v2",
+  "description": "批次 20261208-0003 规则 v2：重复主键改为终态拒绝，其余问题仍隔离",
+  "primary_key": "id",
+  "required_fields": [
+    "id",
+    "name"
+  ],
+  "isolate": [
+    "encoding_invalid",
+    "missing_field",
+    "field_count",
+    "invalid_primary_key"
+  ],
+  "reject": [
+    "duplicate_pk"
+  ]
+}

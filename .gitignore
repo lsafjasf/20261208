@@ -1,0 +1,17 @@
+# Build output
+/bin/
+/batchimport
+
+# Go test/coverage artifacts
+*.out
+coverage/
+
+# Editor/OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local temp files
+*.tmp
+*.manifest-*.tmp
+.tmp-*.json
