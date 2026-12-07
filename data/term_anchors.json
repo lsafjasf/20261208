@@ -1,0 +1,19 @@
+{
+  "version": "v2",
+  "anchors": [
+    {
+      "term": "bank",
+      "locked_zh": "银行",
+      "sense_label": "finance",
+      "locked": true,
+      "occurrences": 2
+    },
+    {
+      "term": "spring scale",
+      "locked_zh": "弹簧秤",
+      "sense_label": "physics",
+      "locked": true,
+      "occurrences": 1
+    }
+  ]
+}

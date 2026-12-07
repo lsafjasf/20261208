@@ -1,0 +1,24 @@
+{
+  "rollbacks": [
+    {
+      "at": "2026-12-07T18:43:09.461032994Z",
+      "success": true,
+      "restored_from": 3,
+      "restored_to": 2,
+      "locked_terms": [
+        "bank",
+        "spring scale"
+      ]
+    },
+    {
+      "at": "2026-12-07T18:48:35.398132738Z",
+      "success": true,
+      "restored_from": 3,
+      "restored_to": 2,
+      "locked_terms": [
+        "bank",
+        "spring scale"
+      ]
+    }
+  ]
+}

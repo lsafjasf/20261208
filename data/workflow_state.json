@@ -1,0 +1,119 @@
+{
+  "version": "v2",
+  "segments": [
+    {
+      "anchor_id": "a1",
+      "version": "v2",
+      "source_hash": "883afd4a3ff063426379ef02d7eba26f12b97ab75ed1fa2a3314094805ee28a4",
+      "translation": "A 银行 stores money safely, and every autumn the 银行 reviews its interest rates.",
+      "status": "affected"
+    },
+    {
+      "anchor_id": "a2",
+      "version": "v2",
+      "source_hash": "b2d1b4bf4d693478e978b8c3e786588e0de2262f0a50cfe00160ec24b47f3f56",
+      "translation": "The 弹簧秤 uses a 春天 to measure the force of a 春天, a metal 春天 used in machines.",
+      "status": "affected"
+    },
+    {
+      "anchor_id": "a3",
+      "version": "v2",
+      "source_hash": "14fe7c6ae3a42e657c6fa2830ce7aa8365b03a02d233320b646b333ca37e443d",
+      "translation": "Choose the term meaning the edge of a river: riverbank or 泉水.",
+      "status": "synced"
+    },
+    {
+      "anchor_id": "a4",
+      "version": "v1",
+      "source_hash": "fc491da37c7cf0094a762cfe841592cae7f12b64950620dbf847d2b6d71dd23d",
+      "translation": "What does a 银行 store for its customers?",
+      "status": "mismatched"
+    },
+    {
+      "anchor_id": "a5",
+      "version": "v2",
+      "source_hash": "d66f9bfd128a0da5ca8ceafc8dded02944b915ea53d69a88856908ee018e9748",
+      "translation": "The river 春天 feeds wetland plants after the winter snow melts.",
+      "status": "affected"
+    }
+  ],
+  "changes": [
+    {
+      "anchor_id": "a1",
+      "kind": "modified",
+      "old_hash": "8b342074a8c042d376af1a13343f0e5c04d6254ca0884fe0d21265cf6806e5d3",
+      "new_hash": "883afd4a3ff063426379ef02d7eba26f12b97ab75ed1fa2a3314094805ee28a4",
+      "old_text": "A bank stores money safely, and every spring the bank reviews its interest rates.",
+      "new_text": "A bank stores money safely, and every autumn the bank reviews its interest rates.",
+      "paragraph": {
+        "anchor_id": "a1",
+        "kind": "lesson",
+        "text": "A bank stores money safely, and every autumn the bank reviews its interest rates."
+      }
+    },
+    {
+      "anchor_id": "a2",
+      "kind": "modified",
+      "old_hash": "81f7893fc89f2feeb533246b42d2ad4505b2fa9738ac3d44a662df0b46375234",
+      "new_hash": "b2d1b4bf4d693478e978b8c3e786588e0de2262f0a50cfe00160ec24b47f3f56",
+      "old_text": "The spring scale uses a spring to measure the force of a spring.",
+      "new_text": "The spring scale uses a spring to measure the force of a spring, a metal spring used in machines.",
+      "paragraph": {
+        "anchor_id": "a2",
+        "kind": "example",
+        "text": "The spring scale uses a spring to measure the force of a spring, a metal spring used in machines."
+      }
+    },
+    {
+      "anchor_id": "a5",
+      "kind": "added",
+      "new_hash": "d66f9bfd128a0da5ca8ceafc8dded02944b915ea53d69a88856908ee018e9748",
+      "new_text": "The river spring feeds wetland plants after the winter snow melts.",
+      "paragraph": {
+        "anchor_id": "a5",
+        "kind": "lesson",
+        "text": "The river spring feeds wetland plants after the winter snow melts."
+      }
+    },
+    {
+      "anchor_id": "a4",
+      "kind": "removed",
+      "old_hash": "fc491da37c7cf0094a762cfe841592cae7f12b64950620dbf847d2b6d71dd23d",
+      "old_text": "What does a bank store for its customers?",
+      "paragraph": {
+        "anchor_id": "a4",
+        "kind": "quiz",
+        "text": "What does a bank store for its customers?"
+      }
+    }
+  ],
+  "published_quizzes": [
+    {
+      "anchor_id": "a3",
+      "version": "v1",
+      "question": "Choose the term meaning the edge of a river: riverbank or spring.",
+      "answer": "Choose the term meaning the edge of a river: riverbank or 春天.",
+      "source_deleted": false
+    },
+    {
+      "anchor_id": "a4",
+      "version": "v1",
+      "question": "What does a bank store for its customers?",
+      "answer": "What does a 银行 store for its customers?",
+      "source_deleted": true
+    }
+  ],
+  "proof_round_1": {
+    "a1": "A 银行 stores money safely, and every 弹簧 the 银行 reviews its interest rates.",
+    "a2": "The 弹簧秤 uses a 弹簧 to measure the force of a 弹簧.",
+    "a3": "Choose the term meaning the edge of a river: riverbank or 弹簧.",
+    "a4": "What does a 银行 store for its customers?"
+  },
+  "proof_round_2": {
+    "a1": "A 银行 stores money safely, and every 泉水 the 银行 reviews its interest rates.",
+    "a2": "The 弹簧秤 uses a 泉水 to measure the force of a 泉水.",
+    "a3": "Choose the term meaning the edge of a river: riverbank or 泉水.",
+    "a4": "What does a 银行 store for its customers?"
+  },
+  "examples_and_quizzes_share_version": "v2"
+}
