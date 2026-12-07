@@ -1,0 +1,10 @@
+{
+  "student_id": "STU-MOCK-1",
+  "mastery": {
+    "M-PLAN-A": {"value": 0.35, "last_score": 0.35, "updated_at": "2026-12-07T19:00:00+08:00", "delta": -0.15},
+    "M-PLAN-B": {"value": 0.3, "last_score": 0.3, "updated_at": "2026-12-06T10:00:00+08:00", "delta": 0},
+    "M-PLAN-C": {"value": 0.9, "last_score": 0.9, "updated_at": "2026-12-06T10:30:00+08:00", "delta": 0.1},
+    "M-PREREQ": {"value": 0.4, "last_score": 0.4, "updated_at": "2026-12-06T11:00:00+08:00", "delta": 0},
+    "M-FOUND": {"value": 0.9, "last_score": 0.9, "updated_at": "2026-12-05T09:00:00+08:00", "delta": 0}
+  }
+}

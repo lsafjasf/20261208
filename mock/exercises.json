@@ -1,0 +1,88 @@
+{
+  "exercises": [
+    {
+      "id": "M-EX-A-NEW",
+      "kp_id": "M-PLAN-A",
+      "revision_id": "REV-MOCK-V2",
+      "type": "single_choice",
+      "difficulty": 2,
+      "status": "active",
+      "prompt": "A 新版候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-PRE-NEW",
+      "kp_id": "M-PREREQ",
+      "revision_id": "REV-MOCK-V2",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "active",
+      "prompt": "先修桥梁候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-B-NEW",
+      "kp_id": "M-PLAN-B",
+      "revision_id": "REV-MOCK-V2",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "active",
+      "prompt": "B 新版候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-C-NEW",
+      "kp_id": "M-PLAN-C",
+      "revision_id": "REV-MOCK-V2",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "active",
+      "prompt": "C 新版候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-A-OLD",
+      "kp_id": "M-PLAN-A",
+      "revision_id": "REV-MOCK-V1",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "active",
+      "prompt": "A 旧版候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-C-OLD",
+      "kp_id": "M-PLAN-C",
+      "revision_id": "REV-MOCK-V1",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "active",
+      "prompt": "C 旧版候选",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    },
+    {
+      "id": "M-EX-RET-OLD",
+      "kp_id": "M-PLAN-A",
+      "revision_id": "REV-MOCK-V1",
+      "type": "single_choice",
+      "difficulty": 1,
+      "status": "retired",
+      "prompt": "A 草案题",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A",
+      "explanation": "mock"
+    }
+  ]
+}

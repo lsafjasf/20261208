@@ -1,0 +1,14 @@
+{
+  "student_id": "STU-GO-001",
+  "attempts": [
+    {"attempt_id": "ATT-SEED-01", "at": "2026-12-02T19:05:00+08:00", "exercise_id": "EX-JSON-V1-OLD", "kp_id": "KP-JSON-OMITZERO", "revision_id": "REV-GO124-2026-V1", "score": 0.2},
+    {"attempt_id": "ATT-SEED-02", "at": "2026-12-03T20:12:00+08:00", "exercise_id": "EX-JSON-V1-OLD", "kp_id": "KP-JSON-OMITZERO", "revision_id": "REV-GO124-2026-V1", "score": 0.35},
+    {"attempt_id": "ATT-SEED-03", "at": "2026-12-04T19:40:00+08:00", "exercise_id": "EX-WEAK-V1-OLD", "kp_id": "KP-WEAK-PTR", "revision_id": "REV-GO124-2026-V1", "score": 0.3},
+    {"attempt_id": "ATT-SEED-04", "at": "2026-12-05T21:05:00+08:00", "exercise_id": "EX-ROOT-V1-OLD", "kp_id": "KP-OS-ROOT", "revision_id": "REV-GO124-2026-V1", "score": 0.4},
+    {"attempt_id": "ATT-SEED-05", "at": "2026-12-07T20:40:00+08:00", "exercise_id": "EX-ROOT-V2-01", "kp_id": "KP-OS-ROOT", "revision_id": "REV-GO124-2026-V2", "score": 0.5},
+    {"attempt_id": "ATT-SEED-06", "at": "2026-12-06T19:30:00+08:00", "exercise_id": "EX-ITER-V2-01", "kp_id": "KP-ITER-BASIC", "revision_id": "REV-GO124-2026-V2", "score": 0.55},
+    {"attempt_id": "ATT-SEED-07", "at": "2026-12-07T19:30:00+08:00", "exercise_id": "EX-MLKEM-V2-01", "kp_id": "KP-MLKEM", "revision_id": "REV-GO124-2026-V2", "score": 0.55},
+    {"attempt_id": "ATT-SEED-08", "at": "2026-12-07T19:00:00+08:00", "exercise_id": "EX-WEAK-V2-01", "kp_id": "KP-WEAK-PTR", "revision_id": "REV-GO124-2026-V2", "score": 0.7},
+    {"attempt_id": "ATT-SEED-09", "at": "2026-12-07T20:00:00+08:00", "exercise_id": "EX-TESTCTX-V2-01", "kp_id": "KP-TEST-CTX", "revision_id": "REV-GO124-2026-V2", "score": 0.4}
+  ]
+}

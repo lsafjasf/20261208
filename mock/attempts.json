@@ -1,0 +1,9 @@
+{
+  "student_id": "STU-MOCK-1",
+  "attempts": [
+    {"attempt_id": "M-ATT-1", "at": "2026-12-02T19:00:00+08:00", "exercise_id": "M-EX-A-OLD", "kp_id": "M-PLAN-A", "revision_id": "REV-MOCK-V1", "score": 0.2},
+    {"attempt_id": "M-ATT-2", "at": "2026-12-02T19:10:00+08:00", "exercise_id": "M-EX-C-OLD", "kp_id": "M-PLAN-C", "revision_id": "REV-MOCK-V1", "score": 0.3},
+    {"attempt_id": "M-ATT-3", "at": "2026-12-03T19:00:00+08:00", "exercise_id": "M-EX-C-OLD", "kp_id": "M-PLAN-C", "revision_id": "REV-MOCK-V1", "score": 0.4},
+    {"attempt_id": "M-ATT-4", "at": "2026-12-04T19:00:00+08:00", "exercise_id": "M-EX-RET-OLD", "kp_id": "M-PLAN-A", "revision_id": "REV-MOCK-V1", "score": 0.1}
+  ]
+}

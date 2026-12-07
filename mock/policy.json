@@ -1,0 +1,13 @@
+{
+  "mastery_target": 0.8,
+  "prereq_threshold": 0.6,
+  "weight_need": 0.45,
+  "weight_readiness": 0.15,
+  "weight_plan": 0.3,
+  "weight_difficulty": 0.1,
+  "plan_order_decay": 0.06,
+  "bridge_priority": 0.6,
+  "wrong_history_in_scoring": false,
+  "feedback_learning_rate": 0.25,
+  "correct_threshold": 0.6
+}

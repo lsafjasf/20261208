@@ -1,0 +1,69 @@
+{
+  "current_revision_id": "REV-GO124-2026-V2",
+  "revisions": {
+    "REV-GO124-2026-V1": {
+      "id": "REV-GO124-2026-V1",
+      "version": "v1",
+      "title": "Go 1.24 初版课程材料",
+      "basis": "初版材料，未按正式文档逐条复核。",
+      "changes": {}
+    },
+    "REV-GO124-2026-V2": {
+      "id": "REV-GO124-2026-V2",
+      "version": "v2",
+      "title": "按 Go 1.24.4 正式文档复核的换版修订",
+      "basis": "换版依据：以本机 Go 1.24.4（go1.24.4 linux/amd64）标准库源码与 go doc 输出逐条复核；每条 CHG-* 均可回溯到对应标准库源文件。",
+      "changes": {
+        "CHG-ROOT-SANDBOX": {
+          "id": "CHG-ROOT-SANDBOX",
+          "kp_id": "KP-OS-ROOT",
+          "note": "新增 os.Root 目录限定访问类型；os.OpenRoot 构造，Root 方法拒绝根外路径。",
+          "source_refs": [
+            {"file": "go/src/os/root.go", "record": "type Root struct; func OpenRoot"},
+            {"file": "go/src/os/file.go", "record": "package os documentation: OpenRoot"}
+          ]
+        },
+        "CHG-JSON-OMITZERO": {
+          "id": "CHG-JSON-OMITZERO",
+          "kp_id": "KP-JSON-OMITZERO",
+          "note": "encoding/json 字段标签新增 omitzero，按类型零值判断是否省略。",
+          "source_refs": [
+            {"file": "go/src/encoding/json/encode.go", "record": "struct field tag documentation: omitzero"}
+          ]
+        },
+        "CHG-STRINGS-SEQ": {
+          "id": "CHG-STRINGS-SEQ",
+          "kp_id": "KP-STRINGS-SEQ",
+          "note": "strings 新增 SplitSeq 与 FieldsSeq，返回 iter.Seq[string]。",
+          "source_refs": [
+            {"file": "go/src/strings/iter.go", "record": "func SplitSeq; func FieldsSeq"}
+          ]
+        },
+        "CHG-WEAK-API": {
+          "id": "CHG-WEAK-API",
+          "kp_id": "KP-WEAK-PTR",
+          "note": "新增 weak 包：weak.Make 与 weak.Pointer.Value。",
+          "source_refs": [
+            {"file": "go/src/weak/weak.go", "record": "func Make; func (*Pointer[T]).Value"}
+          ]
+        },
+        "CHG-MLKEM-API": {
+          "id": "CHG-MLKEM-API",
+          "kp_id": "KP-MLKEM",
+          "note": "新增 crypto/mlkem 包；Encapsulate 返回 (sharedKey, ciphertext)，Decapsulate 恢复 sharedKey。",
+          "source_refs": [
+            {"file": "go/src/crypto/mlkem/mlkem.go", "record": "func (*EncapsulationKey768).Encapsulate; func (*DecapsulationKey768).Decapsulate"}
+          ]
+        },
+        "CHG-TEST-CTX": {
+          "id": "CHG-TEST-CTX",
+          "kp_id": "KP-TEST-CTX",
+          "note": "testing.T 新增 Context，返回在 Cleanup 运行前取消的 context。",
+          "source_refs": [
+            {"file": "go/src/testing/testing.go", "record": "func (*T).Context"}
+          ]
+        }
+      }
+    }
+  }
+}

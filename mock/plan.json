@@ -1,0 +1,11 @@
+{
+  "student_id": "STU-MOCK-1",
+  "plan_id": "PLAN-MOCK-LOCKED",
+  "locked": true,
+  "locked_at": "2026-12-01T09:00:00+08:00",
+  "items": [
+    {"order": 1, "kp_id": "M-PLAN-A"},
+    {"order": 2, "kp_id": "M-PLAN-B"},
+    {"order": 3, "kp_id": "M-PLAN-C"}
+  ]
+}

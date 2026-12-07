@@ -1,0 +1,14 @@
+{
+  "student_id": "STU-GO-001",
+  "plan_id": "PLAN-GO124-LOCKED-01",
+  "locked": true,
+  "locked_at": "2026-12-01T20:00:00+08:00",
+  "items": [
+    {"order": 1, "kp_id": "KP-OS-ROOT"},
+    {"order": 2, "kp_id": "KP-JSON-OMITZERO"},
+    {"order": 3, "kp_id": "KP-STRINGS-SEQ"},
+    {"order": 4, "kp_id": "KP-WEAK-PTR"},
+    {"order": 5, "kp_id": "KP-MLKEM"},
+    {"order": 6, "kp_id": "KP-TEST-CTX"}
+  ]
+}

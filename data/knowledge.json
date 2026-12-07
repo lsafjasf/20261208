@@ -1,0 +1,124 @@
+{
+  "kps": {
+    "KP-OS-ROOT": {
+      "name": "os.Root 目录限定访问",
+      "prereqs": ["KP-FS-BASIC"],
+      "stdlib": {
+        "std_lib": "os",
+        "go_version": "1.24",
+        "explanation": "os.OpenRoot 返回 *os.Root；Root.Open、OpenFile、Create 在目录根内解析路径，并拒绝 .. 逃逸及指向根外的符号链接。",
+        "doc_ref": "go doc os.OpenRoot / go doc os.Root / src/os/root.go"
+      }
+    },
+    "KP-JSON-OMITZERO": {
+      "name": "encoding/json omitzero 标签",
+      "prereqs": ["KP-JSON-BASIC"],
+      "stdlib": {
+        "std_lib": "encoding/json",
+        "go_version": "1.24",
+        "explanation": "Go 1.24 的 encoding/json 支持 omitzero 标签：字段为类型零值时在编码结果中省略。",
+        "doc_ref": "go doc encoding/json / src/encoding/json/encode.go"
+      }
+    },
+    "KP-STRINGS-SEQ": {
+      "name": "strings.SplitSeq 序列迭代",
+      "prereqs": ["KP-ITER-BASIC"],
+      "stdlib": {
+        "std_lib": "strings",
+        "go_version": "1.24",
+        "explanation": "Go 1.24 新增 strings.SplitSeq 与 FieldsSeq：返回 iter.Seq[string]，可边分割边消费而无需中间切片。",
+        "doc_ref": "go doc strings.SplitSeq / src/strings/iter.go"
+      }
+    },
+    "KP-WEAK-PTR": {
+      "name": "weak.Pointer 弱引用",
+      "prereqs": ["KP-PTR-GC"],
+      "stdlib": {
+        "std_lib": "weak",
+        "go_version": "1.24",
+        "explanation": "Go 1.24 新增 weak 包：weak.Make 返回 weak.Pointer[T]，Value 返回强指针；对象被回收后 Value 返回 nil。",
+        "doc_ref": "go doc weak.Make / go doc weak.Pointer / src/weak/weak.go"
+      }
+    },
+    "KP-MLKEM": {
+      "name": "crypto/mlkem 后量子密钥封装",
+      "prereqs": ["KP-CRYPTO-BASIC"],
+      "stdlib": {
+        "std_lib": "crypto/mlkem",
+        "go_version": "1.24",
+        "explanation": "Go 1.24 新增 crypto/mlkem：Encapsulate 返回 (sharedKey, ciphertext)，Decapsulate 由密文恢复 sharedKey。",
+        "doc_ref": "go doc crypto/mlkem / src/crypto/mlkem/mlkem.go"
+      }
+    },
+    "KP-TEST-CTX": {
+      "name": "testing.T.Context 测试上下文",
+      "prereqs": ["KP-TEST-BASIC"],
+      "stdlib": {
+        "std_lib": "testing",
+        "go_version": "1.24",
+        "explanation": "Go 1.24 新增 (*testing.T).Context：返回的 context 在 Cleanup 函数运行前取消，可让测试资源及时收敛。",
+        "doc_ref": "go doc testing.T.Context / src/testing/testing.go"
+      }
+    },
+    "KP-ITER-BASIC": {
+      "name": "iter.Seq 与 range over func",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "iter",
+        "go_version": "1.24",
+        "explanation": "iter.Seq[T] 是 func(yield func(T) bool) 的迭代函数类型；Go 1.23 起 range over func，Go 1.24 标准库的 SplitSeq 以它作为返回类型。",
+        "doc_ref": "go doc iter.Seq / Go 1.24 strings.SplitSeq"
+      }
+    },
+    "KP-FS-BASIC": {
+      "name": "os 文件与路径基础",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "os",
+        "go_version": "1.24",
+        "explanation": "os.Open、os.ReadFile 等基础文件与路径 API。",
+        "doc_ref": "go doc os"
+      }
+    },
+    "KP-JSON-BASIC": {
+      "name": "encoding/json 编解码与标签基础",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "encoding/json",
+        "go_version": "1.24",
+        "explanation": "json.Marshal/Unmarshal 与字段标签基础。",
+        "doc_ref": "go doc encoding/json"
+      }
+    },
+    "KP-PTR-GC": {
+      "name": "指针、逃逸与 GC 基础",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "runtime",
+        "go_version": "1.24",
+        "explanation": "指针语义、逃逸分析与垃圾回收基础。",
+        "doc_ref": "go doc runtime"
+      }
+    },
+    "KP-CRYPTO-BASIC": {
+      "name": "crypto 密钥与加解密基础",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "crypto",
+        "go_version": "1.24",
+        "explanation": "crypto 包密钥与加解密基础。",
+        "doc_ref": "go doc crypto"
+      }
+    },
+    "KP-TEST-BASIC": {
+      "name": "testing 表驱动测试基础",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "testing",
+        "go_version": "1.24",
+        "explanation": "testing 包表驱动测试与子测试基础。",
+        "doc_ref": "go doc testing"
+      }
+    }
+  }
+}

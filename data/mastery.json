@@ -1,0 +1,17 @@
+{
+  "student_id": "STU-GO-001",
+  "mastery": {
+    "KP-OS-ROOT": {"value": 0.45, "last_score": 0.5, "last_exercise_id": "EX-ROOT-V2-01", "updated_at": "2026-12-07T20:40:00+08:00", "delta": -0.1},
+    "KP-JSON-OMITZERO": {"value": 0.82, "last_score": 0.82, "last_exercise_id": "EX-JSON-V2-01", "updated_at": "2026-12-07T18:30:00+08:00", "delta": 0.07},
+    "KP-STRINGS-SEQ": {"value": 0.3, "last_score": 0.3, "updated_at": "2026-12-06T20:10:00+08:00", "delta": -0.05},
+    "KP-WEAK-PTR": {"value": 0.72, "last_score": 0.7, "last_exercise_id": "EX-WEAK-V2-01", "updated_at": "2026-12-07T19:00:00+08:00", "delta": 0.12},
+    "KP-MLKEM": {"value": 0.55, "last_score": 0.55, "last_exercise_id": "EX-MLKEM-V2-01", "updated_at": "2026-12-07T19:30:00+08:00", "delta": 0.05},
+    "KP-TEST-CTX": {"value": 0.4, "last_score": 0.4, "last_exercise_id": "EX-TESTCTX-V2-01", "updated_at": "2026-12-07T20:00:00+08:00", "delta": 0.1},
+    "KP-ITER-BASIC": {"value": 0.55, "last_score": 0.55, "last_exercise_id": "EX-ITER-V2-01", "updated_at": "2026-12-06T19:30:00+08:00", "delta": 0.05},
+    "KP-FS-BASIC": {"value": 0.92, "last_score": 0.92, "updated_at": "2026-12-05T19:00:00+08:00", "delta": 0.04},
+    "KP-JSON-BASIC": {"value": 0.55, "last_score": 0.55, "updated_at": "2026-12-05T19:20:00+08:00", "delta": 0.05},
+    "KP-PTR-GC": {"value": 0.88, "last_score": 0.88, "updated_at": "2026-12-05T19:40:00+08:00", "delta": 0.03},
+    "KP-CRYPTO-BASIC": {"value": 0.8, "last_score": 0.8, "updated_at": "2026-12-05T20:00:00+08:00", "delta": 0.05},
+    "KP-TEST-BASIC": {"value": 0.75, "last_score": 0.75, "updated_at": "2026-12-05T20:20:00+08:00", "delta": 0.05}
+  }
+}

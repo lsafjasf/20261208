@@ -1,0 +1,54 @@
+{
+  "kps": {
+    "M-PLAN-A": {
+      "name": "计划项 A",
+      "prereqs": ["M-FOUND"],
+      "stdlib": {
+        "std_lib": "os",
+        "go_version": "1.24",
+        "explanation": "A 知识点使用 os.OpenRoot 构造目录限定访问入口。",
+        "doc_ref": "go doc os.OpenRoot"
+      }
+    },
+    "M-PLAN-B": {
+      "name": "计划项 B",
+      "prereqs": ["M-PREREQ"],
+      "stdlib": {
+        "std_lib": "strings",
+        "go_version": "1.24",
+        "explanation": "B 知识点使用 strings.SplitSeq 逐段拆分。",
+        "doc_ref": "go doc strings.SplitSeq"
+      }
+    },
+    "M-PLAN-C": {
+      "name": "计划项 C",
+      "prereqs": ["M-FOUND"],
+      "stdlib": {
+        "std_lib": "testing",
+        "go_version": "1.24",
+        "explanation": "C 知识点使用 testing.T.Context 管理测试资源。",
+        "doc_ref": "go doc testing.T.Context"
+      }
+    },
+    "M-PREREQ": {
+      "name": "先修知识点",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "iter",
+        "go_version": "1.24",
+        "explanation": "先修知识点提供迭代函数类型基础。",
+        "doc_ref": "go doc iter.Seq"
+      }
+    },
+    "M-FOUND": {
+      "name": "基础知识点",
+      "prereqs": [],
+      "stdlib": {
+        "std_lib": "os",
+        "go_version": "1.24",
+        "explanation": "基础知识点提供文件与路径基础。",
+        "doc_ref": "go doc os"
+      }
+    }
+  }
+}

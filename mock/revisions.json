@@ -1,0 +1,42 @@
+{
+  "current_revision_id": "REV-MOCK-V2",
+  "revisions": {
+    "REV-MOCK-V1": {
+      "id": "REV-MOCK-V1",
+      "version": "v1",
+      "title": "Mock 初版",
+      "basis": "mock v1 初版（测试用）",
+      "changes": {}
+    },
+    "REV-MOCK-V2": {
+      "id": "REV-MOCK-V2",
+      "version": "v2",
+      "title": "Mock 换版",
+      "basis": "mock v2 换版依据（测试用）",
+      "changes": {
+        "CHG-M-A": {
+          "id": "CHG-M-A",
+          "kp_id": "M-PLAN-A",
+          "note": "A 题面按新版重写",
+          "source_refs": [
+            {"file": "go/src/os/root.go", "record": "func OpenRoot"}
+          ]
+        },
+        "CHG-M-B": {
+          "id": "CHG-M-B",
+          "kp_id": "M-PLAN-B",
+          "note": "B 章节重编号",
+          "source_refs": []
+        },
+        "CHG-M-RET": {
+          "id": "CHG-M-RET",
+          "kp_id": "M-PLAN-A",
+          "note": "草案题停用",
+          "source_refs": [
+            {"file": "go/src/os/root.go", "record": "type Root struct"}
+          ]
+        }
+      }
+    }
+  }
+}
