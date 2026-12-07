@@ -1,0 +1,6 @@
+{
+  "id": "bX",
+  "kind": "label_revision",
+  "relabels": [{ "id": "b1-00003", "newLabel": "neg" }],
+  "sampleIds": ["b1-00004"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "b3",
+  "kind": "label_revision",
+  "relabels": [
+    { "id": "b1-00001", "newLabel": "neg" },
+    { "id": "b1-00002", "newLabel": "neg" }
+  ]
+}

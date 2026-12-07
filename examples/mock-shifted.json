@@ -1,0 +1,8 @@
+{
+  "seed": 7,
+  "count": 600,
+  "batch": "b4",
+  "groupShares": { "A": 0.2, "B": 0.3, "C": 0.5 },
+  "sourceShares": { "survey": 0.4, "panel": 0.6 },
+  "posRate": { "A": 0.6, "B": 0.5, "C": 0.4 }
+}

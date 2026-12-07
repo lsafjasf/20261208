@@ -1,0 +1,9 @@
+{
+  "default": 1.0,
+  "sources": ["survey", "panel"],
+  "labels": ["pos", "neg"],
+  "rules": [
+    { "source": "survey", "group": "A", "multiplier": 1.2 },
+    { "source": "panel", "group": "C", "multiplier": 0.8 }
+  ]
+}

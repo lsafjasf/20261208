@@ -1,0 +1,5 @@
+{
+  "id": "w1",
+  "kind": "withdraw",
+  "targetBatch": "b1"
+}
