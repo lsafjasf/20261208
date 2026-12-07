@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "item_id": "I1",
+      "current_version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "curriculum": "v2024",
+          "text": {
+            "en": "How many lines of symmetry does a circle have? (choose the best description)",
+            "zh": "圆的对称轴有多少条？"
+          },
+          "options": {
+            "A": {
+              "en": "0",
+              "zh": "0 条"
+            },
+            "B": {
+              "en": "2",
+              "zh": "2 条"
+            },
+            "C": {
+              "en": "4",
+              "zh": "4 条"
+            },
+            "D": {
+              "en": "Infinitely many",
+              "zh": "无数条"
+            }
+          },
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "item_id": "I2",
+      "current_version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "curriculum": "v2024",
+          "text": {
+            "en": "When using the bisection method, which interval is the best initial bracket?",
+            "zh": "用二分法求方程近似解时，下列哪个区间最适合作为初始区间？"
+          },
+          "options": {
+            "A": {
+              "en": "Opposite-sign endpoint values",
+              "zh": "端点函数值异号"
+            },
+            "B": {
+              "en": "Same-sign endpoint values",
+              "zh": "端点函数值同号"
+            },
+            "C": {
+              "en": "The wider the better",
+              "zh": "区间长度越大越好"
+            },
+            "D": {
+              "en": "Integer endpoints only",
+              "zh": "只能取整数端点"
+            }
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "item_id": "I3",
+      "current_version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "curriculum": "v2024",
+          "text": {
+            "en": "If 2x + 3 = 11, what is x?",
+            "zh": "若 2x + 3 = 11，则 x 等于多少？"
+          },
+          "options": {
+            "A": {
+              "en": "2",
+              "zh": "2"
+            },
+            "B": {
+              "en": "3",
+              "zh": "3"
+            },
+            "C": {
+              "en": "4",
+              "zh": "4"
+            },
+            "D": {
+              "en": "5",
+              "zh": "5"
+            }
+          },
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "item_id": "I4",
+      "current_version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "curriculum": "v2024",
+          "text": {
+            "en": "What is the median of 3, 5, 5, 7, 10?",
+            "zh": "一组数据 3, 5, 5, 7, 10 的中位数是多少？"
+          },
+          "options": {
+            "A": {
+              "en": "3",
+              "zh": "3"
+            },
+            "B": {
+              "en": "5",
+              "zh": "5"
+            },
+            "C": {
+              "en": "6",
+              "zh": "6"
+            },
+            "D": {
+              "en": "7",
+              "zh": "7"
+            }
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "item_id": "I5",
+      "current_version": "v1",
+      "versions": [
+        {
+          "version": "v1",
+          "curriculum": "v2024",
+          "text": {
+            "en": "Which fraction is equal to 1/2?",
+            "zh": "下列哪个分数与 1/2 相等？"
+          },
+          "options": {
+            "A": {
+              "en": "2/5",
+              "zh": "2/5"
+            },
+            "B": {
+              "en": "3/6",
+              "zh": "3/6"
+            },
+            "C": {
+              "en": "4/9",
+              "zh": "4/9"
+            },
+            "D": {
+              "en": "5/8",
+              "zh": "5/8"
+            }
+          },
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

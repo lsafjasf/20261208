@@ -1,0 +1,6 @@
+{
+  "min_group_sample": 30,
+  "alpha": 0.05,
+  "min_effect_size": 0.15,
+  "min_option_expected": 5
+}

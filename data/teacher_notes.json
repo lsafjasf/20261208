@@ -1,0 +1,12 @@
+{
+  "notes": [
+    {
+      "item_id": "I1",
+      "version": "v1",
+      "teacher": "王老师",
+      "conclusion": "translation_bias",
+      "note": "英文版将‘对称轴’直译为 lines of symmetry，但选项 Infinitely many 在英文语境下表述生硬；差异来自翻译版本，不代表学生能力差异，建议修订英文选项表述。",
+      "recorded_at": "2026-12-01T09:00:00Z"
+    }
+  ]
+}

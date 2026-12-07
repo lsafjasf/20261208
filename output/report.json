@@ -1,0 +1,3322 @@
+{
+  "generated_at": "2026-12-07T19:25:49Z",
+  "reference_group_id": "G1",
+  "thresholds": {
+    "min_group_sample": 30,
+    "alpha": 0.05,
+    "min_effect_size": 0.15,
+    "min_option_expected": 5
+  },
+  "items": [
+    {
+      "item_id": "I1",
+      "item_version": "v1",
+      "is_current": true,
+      "status": "reviewed_with_teacher_note",
+      "teacher_note": {
+        "teacher": "王老师",
+        "conclusion": "translation_bias",
+        "note": "英文版将‘对称轴’直译为 lines of symmetry，但选项 Infinitely many 在英文语境下表述生硬；差异来自翻译版本，不代表学生能力差异，建议修订英文选项表述。",
+        "recorded_at": "2026-12-01T09:00:00Z"
+      },
+      "groups": [
+        {
+          "group_id": "G1",
+          "label": "中文-新课程(参照组)",
+          "language": "zh",
+          "curriculum": "v2024",
+          "n": 200,
+          "correct": 149,
+          "correct_rate": 0.745,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 15,
+              "share": 0.075,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 17,
+              "share": 0.085,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 19,
+              "share": 0.095,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 149,
+              "share": 0.745,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "group_id": "G2",
+          "label": "English-新课程",
+          "language": "en",
+          "curriculum": "v2024",
+          "n": 180,
+          "correct": 93,
+          "correct_rate": 0.5166666666666667,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 34,
+              "share": 0.18888888888888888,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 22,
+              "share": 0.12222222222222222,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 31,
+              "share": 0.17222222222222222,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 93,
+              "share": 0.5166666666666667,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "group_id": "G3",
+          "label": "中文-旧课程",
+          "language": "zh",
+          "curriculum": "v2018",
+          "n": 160,
+          "correct": 118,
+          "correct_rate": 0.7375,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 13,
+              "share": 0.08125,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 18,
+              "share": 0.1125,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 11,
+              "share": 0.06875,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 118,
+              "share": 0.7375,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "group_id": "G4",
+          "label": "English-旧课程(小样本)",
+          "language": "en",
+          "curriculum": "v2018",
+          "n": 24,
+          "correct": 14,
+          "correct_rate": 0.5833333333333334,
+          "meets_threshold": false,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 6,
+              "share": 0.25,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 3,
+              "share": 0.125,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 1,
+              "share": 0.041666666666666664,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 14,
+              "share": 0.5833333333333334,
+              "correct": true
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "group_id": "G2",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -4.621310394427979,
+          "p_value": 0.000003813237462235719,
+          "rate_gap": -0.22833333333333328,
+          "effect_size": 0.22833333333333328,
+          "significant": true,
+          "chi2": 22.857736516489766,
+          "chi2_p_value": 0.000043236255238054966,
+          "chi2_significant": true,
+          "chi2_unreliable": false,
+          "min_expected": 18.473684210526315,
+          "flagged": true,
+          "suspected_cause": "possible_translation_version_difference",
+          "reason": "正确率差异 -0.23，z=-4.62，p=0.0000；选项分布卡方=22.86，p=0.0000"
+        },
+        {
+          "group_id": "G3",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -0.16154383845688744,
+          "p_value": 0.8716650866423743,
+          "rate_gap": -0.007499999999999951,
+          "effect_size": 0.007499999999999951,
+          "significant": false,
+          "chi2": 1.477813001605136,
+          "chi2_p_value": 0.6874004633203383,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 12.444444444444445,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G4",
+          "reference_id": "G1",
+          "meets_threshold": false,
+          "z": 0,
+          "p_value": 0,
+          "rate_gap": 0,
+          "effect_size": 0,
+          "significant": false,
+          "chi2": 0,
+          "chi2_p_value": 0,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 0,
+          "flagged": false,
+          "suspected_cause": "sample_below_threshold",
+          "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+        }
+      ],
+      "any_flag": true
+    },
+    {
+      "item_id": "I2",
+      "item_version": "v1",
+      "is_current": true,
+      "status": "suspicious_pending_teacher_note",
+      "groups": [
+        {
+          "group_id": "G1",
+          "label": "中文-新课程(参照组)",
+          "language": "zh",
+          "curriculum": "v2024",
+          "n": 200,
+          "correct": 157,
+          "correct_rate": 0.785,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 157,
+              "share": 0.785,
+              "correct": true
+            },
+            {
+              "option": "B",
+              "count": 16,
+              "share": 0.08,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 13,
+              "share": 0.065,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 14,
+              "share": 0.07,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G2",
+          "label": "English-新课程",
+          "language": "en",
+          "curriculum": "v2024",
+          "n": 180,
+          "correct": 128,
+          "correct_rate": 0.7111111111111111,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 128,
+              "share": 0.7111111111111111,
+              "correct": true
+            },
+            {
+              "option": "B",
+              "count": 18,
+              "share": 0.1,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 19,
+              "share": 0.10555555555555556,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 15,
+              "share": 0.08333333333333333,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G3",
+          "label": "中文-旧课程",
+          "language": "zh",
+          "curriculum": "v2018",
+          "n": 160,
+          "correct": 78,
+          "correct_rate": 0.4875,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 78,
+              "share": 0.4875,
+              "correct": true
+            },
+            {
+              "option": "B",
+              "count": 31,
+              "share": 0.19375,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 34,
+              "share": 0.2125,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 17,
+              "share": 0.10625,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G4",
+          "label": "English-旧课程(小样本)",
+          "language": "en",
+          "curriculum": "v2018",
+          "n": 24,
+          "correct": 8,
+          "correct_rate": 0.3333333333333333,
+          "meets_threshold": false,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 8,
+              "share": 0.3333333333333333,
+              "correct": true
+            },
+            {
+              "option": "B",
+              "count": 4,
+              "share": 0.16666666666666666,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 5,
+              "share": 0.20833333333333334,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 7,
+              "share": 0.2916666666666667,
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "group_id": "G2",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -1.6608788392048708,
+          "p_value": 0.09673778296866642,
+          "rate_gap": -0.07388888888888889,
+          "effect_size": 0.07388888888888889,
+          "significant": false,
+          "chi2": 3.184195918788972,
+          "chi2_p_value": 0.36408832483452147,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 13.736842105263158,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G3",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -5.891478158630228,
+          "p_value": 3.827562711222754e-9,
+          "rate_gap": -0.29750000000000004,
+          "effect_size": 0.29750000000000004,
+          "significant": true,
+          "chi2": 37.03070693205217,
+          "chi2_p_value": 4.533057929023698e-8,
+          "chi2_significant": true,
+          "chi2_unreliable": false,
+          "min_expected": 13.777777777777779,
+          "flagged": true,
+          "suspected_cause": "possible_curriculum_version_difference",
+          "reason": "正确率差异 -0.30，z=-5.89，p=0.0000；选项分布卡方=37.03，p=0.0000"
+        },
+        {
+          "group_id": "G4",
+          "reference_id": "G1",
+          "meets_threshold": false,
+          "z": 0,
+          "p_value": 0,
+          "rate_gap": 0,
+          "effect_size": 0,
+          "significant": false,
+          "chi2": 0,
+          "chi2_p_value": 0,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 0,
+          "flagged": false,
+          "suspected_cause": "sample_below_threshold",
+          "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+        }
+      ],
+      "any_flag": true
+    },
+    {
+      "item_id": "I3",
+      "item_version": "v1",
+      "is_current": true,
+      "status": "no_evidence_of_difference",
+      "groups": [
+        {
+          "group_id": "G1",
+          "label": "中文-新课程(参照组)",
+          "language": "zh",
+          "curriculum": "v2024",
+          "n": 200,
+          "correct": 134,
+          "correct_rate": 0.67,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 23,
+              "share": 0.115,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 25,
+              "share": 0.125,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 134,
+              "share": 0.67,
+              "correct": true
+            },
+            {
+              "option": "D",
+              "count": 18,
+              "share": 0.09,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G2",
+          "label": "English-新课程",
+          "language": "en",
+          "curriculum": "v2024",
+          "n": 180,
+          "correct": 118,
+          "correct_rate": 0.6555555555555556,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 18,
+              "share": 0.1,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 19,
+              "share": 0.10555555555555556,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 118,
+              "share": 0.6555555555555556,
+              "correct": true
+            },
+            {
+              "option": "D",
+              "count": 25,
+              "share": 0.1388888888888889,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G3",
+          "label": "中文-旧课程",
+          "language": "zh",
+          "curriculum": "v2018",
+          "n": 160,
+          "correct": 98,
+          "correct_rate": 0.6125,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 17,
+              "share": 0.10625,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 18,
+              "share": 0.1125,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 98,
+              "share": 0.6125,
+              "correct": true
+            },
+            {
+              "option": "D",
+              "count": 27,
+              "share": 0.16875,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G4",
+          "label": "English-旧课程(小样本)",
+          "language": "en",
+          "curriculum": "v2018",
+          "n": 24,
+          "correct": 14,
+          "correct_rate": 0.5833333333333334,
+          "meets_threshold": false,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 4,
+              "share": 0.16666666666666666,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 2,
+              "share": 0.08333333333333333,
+              "correct": false
+            },
+            {
+              "option": "C",
+              "count": 14,
+              "share": 0.5833333333333334,
+              "correct": true
+            },
+            {
+              "option": "D",
+              "count": 4,
+              "share": 0.16666666666666666,
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "group_id": "G2",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -0.29746689232285856,
+          "p_value": 0.7661100807150514,
+          "rate_gap": -0.014444444444444482,
+          "effect_size": 0.014444444444444482,
+          "significant": false,
+          "chi2": 2.53774399815712,
+          "chi2_p_value": 0.46850849866776434,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 19.42105263157895,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G3",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -1.1325179834151071,
+          "p_value": 0.2574167281687436,
+          "rate_gap": -0.057499999999999996,
+          "effect_size": 0.057499999999999996,
+          "significant": false,
+          "chi2": 5.043563552526063,
+          "chi2_p_value": 0.16863485905903208,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 17.77777777777778,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G4",
+          "reference_id": "G1",
+          "meets_threshold": false,
+          "z": 0,
+          "p_value": 0,
+          "rate_gap": 0,
+          "effect_size": 0,
+          "significant": false,
+          "chi2": 0,
+          "chi2_p_value": 0,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 0,
+          "flagged": false,
+          "suspected_cause": "sample_below_threshold",
+          "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+        }
+      ],
+      "any_flag": false
+    },
+    {
+      "item_id": "I4",
+      "item_version": "v1",
+      "is_current": true,
+      "status": "no_evidence_of_difference",
+      "groups": [
+        {
+          "group_id": "G1",
+          "label": "中文-新课程(参照组)",
+          "language": "zh",
+          "curriculum": "v2024",
+          "n": 200,
+          "correct": 124,
+          "correct_rate": 0.62,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 24,
+              "share": 0.12,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 124,
+              "share": 0.62,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 24,
+              "share": 0.12,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 28,
+              "share": 0.14,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G2",
+          "label": "English-新课程",
+          "language": "en",
+          "curriculum": "v2024",
+          "n": 180,
+          "correct": 112,
+          "correct_rate": 0.6222222222222222,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 17,
+              "share": 0.09444444444444444,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 112,
+              "share": 0.6222222222222222,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 27,
+              "share": 0.15,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 24,
+              "share": 0.13333333333333333,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G3",
+          "label": "中文-旧课程",
+          "language": "zh",
+          "curriculum": "v2018",
+          "n": 160,
+          "correct": 90,
+          "correct_rate": 0.5625,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 20,
+              "share": 0.125,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 90,
+              "share": 0.5625,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 28,
+              "share": 0.175,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 22,
+              "share": 0.1375,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G4",
+          "label": "English-旧课程(小样本)",
+          "language": "en",
+          "curriculum": "v2018",
+          "n": 24,
+          "correct": 5,
+          "correct_rate": 0.20833333333333334,
+          "meets_threshold": false,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 5,
+              "share": 0.20833333333333334,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 5,
+              "share": 0.20833333333333334,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 8,
+              "share": 0.3333333333333333,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 6,
+              "share": 0.25,
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "group_id": "G2",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": 0.04458546366008208,
+          "p_value": 0.9644377294565474,
+          "rate_gap": 0.0022222222222222365,
+          "effect_size": 0.0022222222222222365,
+          "significant": false,
+          "chi2": 1.240258378502184,
+          "chi2_p_value": 0.7433657561311187,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 19.42105263157895,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G3",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -1.1041059992641382,
+          "p_value": 0.26954715917174643,
+          "rate_gap": -0.057499999999999996,
+          "effect_size": 0.057499999999999996,
+          "significant": false,
+          "chi2": 2.378112803084766,
+          "chi2_p_value": 0.49772192143471394,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 19.555555555555557,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G4",
+          "reference_id": "G1",
+          "meets_threshold": false,
+          "z": 0,
+          "p_value": 0,
+          "rate_gap": 0,
+          "effect_size": 0,
+          "significant": false,
+          "chi2": 0,
+          "chi2_p_value": 0,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 0,
+          "flagged": false,
+          "suspected_cause": "sample_below_threshold",
+          "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+        }
+      ],
+      "any_flag": false
+    },
+    {
+      "item_id": "I5",
+      "item_version": "v1",
+      "is_current": true,
+      "status": "suspicious_pending_teacher_note",
+      "groups": [
+        {
+          "group_id": "G1",
+          "label": "中文-新课程(参照组)",
+          "language": "zh",
+          "curriculum": "v2024",
+          "n": 200,
+          "correct": 140,
+          "correct_rate": 0.7,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 23,
+              "share": 0.115,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 140,
+              "share": 0.7,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 21,
+              "share": 0.105,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 16,
+              "share": 0.08,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G2",
+          "label": "English-新课程",
+          "language": "en",
+          "curriculum": "v2024",
+          "n": 180,
+          "correct": 121,
+          "correct_rate": 0.6722222222222223,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 12,
+              "share": 0.06666666666666667,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 121,
+              "share": 0.6722222222222223,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 35,
+              "share": 0.19444444444444445,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 12,
+              "share": 0.06666666666666667,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G3",
+          "label": "中文-旧课程",
+          "language": "zh",
+          "curriculum": "v2018",
+          "n": 160,
+          "correct": 104,
+          "correct_rate": 0.65,
+          "meets_threshold": true,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 18,
+              "share": 0.1125,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 104,
+              "share": 0.65,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 20,
+              "share": 0.125,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 18,
+              "share": 0.1125,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "group_id": "G4",
+          "label": "English-旧课程(小样本)",
+          "language": "en",
+          "curriculum": "v2018",
+          "n": 24,
+          "correct": 17,
+          "correct_rate": 0.7083333333333334,
+          "meets_threshold": false,
+          "distribution": [
+            {
+              "option": "A",
+              "count": 3,
+              "share": 0.125,
+              "correct": false
+            },
+            {
+              "option": "B",
+              "count": 17,
+              "share": 0.7083333333333334,
+              "correct": true
+            },
+            {
+              "option": "C",
+              "count": 2,
+              "share": 0.08333333333333333,
+              "correct": false
+            },
+            {
+              "option": "D",
+              "count": 2,
+              "share": 0.08333333333333333,
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "group_id": "G2",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -0.5829708151895294,
+          "p_value": 0.5599129471527187,
+          "rate_gap": -0.02777777777777768,
+          "effect_size": 0.02777777777777768,
+          "significant": false,
+          "chi2": 7.880912394331933,
+          "chi2_p_value": 0.048538082812911054,
+          "chi2_significant": true,
+          "chi2_unreliable": false,
+          "min_expected": 13.263157894736842,
+          "flagged": true,
+          "suspected_cause": "possible_translation_version_difference",
+          "reason": "正确率差异 -0.03，z=-0.58，p=0.5599；选项分布卡方=7.88，p=0.0485"
+        },
+        {
+          "group_id": "G3",
+          "reference_id": "G1",
+          "meets_threshold": true,
+          "z": -1.0087239587086285,
+          "p_value": 0.3131070381870842,
+          "rate_gap": -0.04999999999999993,
+          "effect_size": 0.04999999999999993,
+          "significant": false,
+          "chi2": 1.6390596702495484,
+          "chi2_p_value": 0.6505660853265842,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 15.11111111111111,
+          "flagged": false,
+          "suspected_cause": "none",
+          "reason": "正确率与答题分布均未达到可疑差异标准"
+        },
+        {
+          "group_id": "G4",
+          "reference_id": "G1",
+          "meets_threshold": false,
+          "z": 0,
+          "p_value": 0,
+          "rate_gap": 0,
+          "effect_size": 0,
+          "significant": false,
+          "chi2": 0,
+          "chi2_p_value": 0,
+          "chi2_significant": false,
+          "chi2_unreliable": false,
+          "min_expected": 0,
+          "flagged": false,
+          "suspected_cause": "sample_below_threshold",
+          "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+        }
+      ],
+      "any_flag": true
+    }
+  ],
+  "version_history": {
+    "I1": [
+      {
+        "item_id": "I1",
+        "item_version": "v1",
+        "current": true,
+        "latest": {
+          "ran_at": "2026-12-07T19:25:49Z",
+          "thresholds": {
+            "min_group_sample": 30,
+            "alpha": 0.05,
+            "min_effect_size": 0.15,
+            "min_option_expected": 5
+          },
+          "items": [
+            {
+              "item_id": "I1",
+              "item_version": "v1",
+              "is_current": true,
+              "status": "reviewed_with_teacher_note",
+              "teacher_note": {
+                "teacher": "王老师",
+                "conclusion": "translation_bias",
+                "note": "英文版将‘对称轴’直译为 lines of symmetry，但选项 Infinitely many 在英文语境下表述生硬；差异来自翻译版本，不代表学生能力差异，建议修订英文选项表述。",
+                "recorded_at": "2026-12-01T09:00:00Z"
+              },
+              "groups": [
+                {
+                  "group_id": "G1",
+                  "label": "中文-新课程(参照组)",
+                  "language": "zh",
+                  "curriculum": "v2024",
+                  "n": 200,
+                  "correct": 149,
+                  "correct_rate": 0.745,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 15,
+                      "share": 0.075,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 17,
+                      "share": 0.085,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 19,
+                      "share": 0.095,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 149,
+                      "share": 0.745,
+                      "correct": true
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G2",
+                  "label": "English-新课程",
+                  "language": "en",
+                  "curriculum": "v2024",
+                  "n": 180,
+                  "correct": 93,
+                  "correct_rate": 0.5166666666666667,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 34,
+                      "share": 0.18888888888888888,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 22,
+                      "share": 0.12222222222222222,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 31,
+                      "share": 0.17222222222222222,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 93,
+                      "share": 0.5166666666666667,
+                      "correct": true
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G3",
+                  "label": "中文-旧课程",
+                  "language": "zh",
+                  "curriculum": "v2018",
+                  "n": 160,
+                  "correct": 118,
+                  "correct_rate": 0.7375,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 13,
+                      "share": 0.08125,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 18,
+                      "share": 0.1125,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 11,
+                      "share": 0.06875,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 118,
+                      "share": 0.7375,
+                      "correct": true
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G4",
+                  "label": "English-旧课程(小样本)",
+                  "language": "en",
+                  "curriculum": "v2018",
+                  "n": 24,
+                  "correct": 14,
+                  "correct_rate": 0.5833333333333334,
+                  "meets_threshold": false,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 6,
+                      "share": 0.25,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 3,
+                      "share": 0.125,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 1,
+                      "share": 0.041666666666666664,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 14,
+                      "share": 0.5833333333333334,
+                      "correct": true
+                    }
+                  ]
+                }
+              ],
+              "comparisons": [
+                {
+                  "group_id": "G2",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -4.621310394427979,
+                  "p_value": 0.000003813237462235719,
+                  "rate_gap": -0.22833333333333328,
+                  "effect_size": 0.22833333333333328,
+                  "significant": true,
+                  "chi2": 22.857736516489766,
+                  "chi2_p_value": 0.000043236255238054966,
+                  "chi2_significant": true,
+                  "chi2_unreliable": false,
+                  "min_expected": 18.473684210526315,
+                  "flagged": true,
+                  "suspected_cause": "possible_translation_version_difference",
+                  "reason": "正确率差异 -0.23，z=-4.62，p=0.0000；选项分布卡方=22.86，p=0.0000"
+                },
+                {
+                  "group_id": "G3",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -0.16154383845688744,
+                  "p_value": 0.8716650866423743,
+                  "rate_gap": -0.007499999999999951,
+                  "effect_size": 0.007499999999999951,
+                  "significant": false,
+                  "chi2": 1.477813001605136,
+                  "chi2_p_value": 0.6874004633203383,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 12.444444444444445,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G4",
+                  "reference_id": "G1",
+                  "meets_threshold": false,
+                  "z": 0,
+                  "p_value": 0,
+                  "rate_gap": 0,
+                  "effect_size": 0,
+                  "significant": false,
+                  "chi2": 0,
+                  "chi2_p_value": 0,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 0,
+                  "flagged": false,
+                  "suspected_cause": "sample_below_threshold",
+                  "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                }
+              ],
+              "any_flag": true
+            }
+          ]
+        },
+        "runs": [
+          {
+            "ran_at": "2026-12-07T19:25:49Z",
+            "thresholds": {
+              "min_group_sample": 30,
+              "alpha": 0.05,
+              "min_effect_size": 0.15,
+              "min_option_expected": 5
+            },
+            "items": [
+              {
+                "item_id": "I1",
+                "item_version": "v1",
+                "is_current": true,
+                "status": "reviewed_with_teacher_note",
+                "teacher_note": {
+                  "teacher": "王老师",
+                  "conclusion": "translation_bias",
+                  "note": "英文版将‘对称轴’直译为 lines of symmetry，但选项 Infinitely many 在英文语境下表述生硬；差异来自翻译版本，不代表学生能力差异，建议修订英文选项表述。",
+                  "recorded_at": "2026-12-01T09:00:00Z"
+                },
+                "groups": [
+                  {
+                    "group_id": "G1",
+                    "label": "中文-新课程(参照组)",
+                    "language": "zh",
+                    "curriculum": "v2024",
+                    "n": 200,
+                    "correct": 149,
+                    "correct_rate": 0.745,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 15,
+                        "share": 0.075,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 17,
+                        "share": 0.085,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 19,
+                        "share": 0.095,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 149,
+                        "share": 0.745,
+                        "correct": true
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G2",
+                    "label": "English-新课程",
+                    "language": "en",
+                    "curriculum": "v2024",
+                    "n": 180,
+                    "correct": 93,
+                    "correct_rate": 0.5166666666666667,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 34,
+                        "share": 0.18888888888888888,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 22,
+                        "share": 0.12222222222222222,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 31,
+                        "share": 0.17222222222222222,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 93,
+                        "share": 0.5166666666666667,
+                        "correct": true
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G3",
+                    "label": "中文-旧课程",
+                    "language": "zh",
+                    "curriculum": "v2018",
+                    "n": 160,
+                    "correct": 118,
+                    "correct_rate": 0.7375,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 13,
+                        "share": 0.08125,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 18,
+                        "share": 0.1125,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 11,
+                        "share": 0.06875,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 118,
+                        "share": 0.7375,
+                        "correct": true
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G4",
+                    "label": "English-旧课程(小样本)",
+                    "language": "en",
+                    "curriculum": "v2018",
+                    "n": 24,
+                    "correct": 14,
+                    "correct_rate": 0.5833333333333334,
+                    "meets_threshold": false,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 6,
+                        "share": 0.25,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 3,
+                        "share": 0.125,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 1,
+                        "share": 0.041666666666666664,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 14,
+                        "share": 0.5833333333333334,
+                        "correct": true
+                      }
+                    ]
+                  }
+                ],
+                "comparisons": [
+                  {
+                    "group_id": "G2",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -4.621310394427979,
+                    "p_value": 0.000003813237462235719,
+                    "rate_gap": -0.22833333333333328,
+                    "effect_size": 0.22833333333333328,
+                    "significant": true,
+                    "chi2": 22.857736516489766,
+                    "chi2_p_value": 0.000043236255238054966,
+                    "chi2_significant": true,
+                    "chi2_unreliable": false,
+                    "min_expected": 18.473684210526315,
+                    "flagged": true,
+                    "suspected_cause": "possible_translation_version_difference",
+                    "reason": "正确率差异 -0.23，z=-4.62，p=0.0000；选项分布卡方=22.86，p=0.0000"
+                  },
+                  {
+                    "group_id": "G3",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -0.16154383845688744,
+                    "p_value": 0.8716650866423743,
+                    "rate_gap": -0.007499999999999951,
+                    "effect_size": 0.007499999999999951,
+                    "significant": false,
+                    "chi2": 1.477813001605136,
+                    "chi2_p_value": 0.6874004633203383,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 12.444444444444445,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G4",
+                    "reference_id": "G1",
+                    "meets_threshold": false,
+                    "z": 0,
+                    "p_value": 0,
+                    "rate_gap": 0,
+                    "effect_size": 0,
+                    "significant": false,
+                    "chi2": 0,
+                    "chi2_p_value": 0,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 0,
+                    "flagged": false,
+                    "suspected_cause": "sample_below_threshold",
+                    "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                  }
+                ],
+                "any_flag": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "I2": [
+      {
+        "item_id": "I2",
+        "item_version": "v1",
+        "current": true,
+        "latest": {
+          "ran_at": "2026-12-07T19:25:49Z",
+          "thresholds": {
+            "min_group_sample": 30,
+            "alpha": 0.05,
+            "min_effect_size": 0.15,
+            "min_option_expected": 5
+          },
+          "items": [
+            {
+              "item_id": "I2",
+              "item_version": "v1",
+              "is_current": true,
+              "status": "suspicious_pending_teacher_note",
+              "groups": [
+                {
+                  "group_id": "G1",
+                  "label": "中文-新课程(参照组)",
+                  "language": "zh",
+                  "curriculum": "v2024",
+                  "n": 200,
+                  "correct": 157,
+                  "correct_rate": 0.785,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 157,
+                      "share": 0.785,
+                      "correct": true
+                    },
+                    {
+                      "option": "B",
+                      "count": 16,
+                      "share": 0.08,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 13,
+                      "share": 0.065,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 14,
+                      "share": 0.07,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G2",
+                  "label": "English-新课程",
+                  "language": "en",
+                  "curriculum": "v2024",
+                  "n": 180,
+                  "correct": 128,
+                  "correct_rate": 0.7111111111111111,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 128,
+                      "share": 0.7111111111111111,
+                      "correct": true
+                    },
+                    {
+                      "option": "B",
+                      "count": 18,
+                      "share": 0.1,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 19,
+                      "share": 0.10555555555555556,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 15,
+                      "share": 0.08333333333333333,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G3",
+                  "label": "中文-旧课程",
+                  "language": "zh",
+                  "curriculum": "v2018",
+                  "n": 160,
+                  "correct": 78,
+                  "correct_rate": 0.4875,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 78,
+                      "share": 0.4875,
+                      "correct": true
+                    },
+                    {
+                      "option": "B",
+                      "count": 31,
+                      "share": 0.19375,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 34,
+                      "share": 0.2125,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 17,
+                      "share": 0.10625,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G4",
+                  "label": "English-旧课程(小样本)",
+                  "language": "en",
+                  "curriculum": "v2018",
+                  "n": 24,
+                  "correct": 8,
+                  "correct_rate": 0.3333333333333333,
+                  "meets_threshold": false,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 8,
+                      "share": 0.3333333333333333,
+                      "correct": true
+                    },
+                    {
+                      "option": "B",
+                      "count": 4,
+                      "share": 0.16666666666666666,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 5,
+                      "share": 0.20833333333333334,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 7,
+                      "share": 0.2916666666666667,
+                      "correct": false
+                    }
+                  ]
+                }
+              ],
+              "comparisons": [
+                {
+                  "group_id": "G2",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -1.6608788392048708,
+                  "p_value": 0.09673778296866642,
+                  "rate_gap": -0.07388888888888889,
+                  "effect_size": 0.07388888888888889,
+                  "significant": false,
+                  "chi2": 3.184195918788972,
+                  "chi2_p_value": 0.36408832483452147,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 13.736842105263158,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G3",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -5.891478158630228,
+                  "p_value": 3.827562711222754e-9,
+                  "rate_gap": -0.29750000000000004,
+                  "effect_size": 0.29750000000000004,
+                  "significant": true,
+                  "chi2": 37.03070693205217,
+                  "chi2_p_value": 4.533057929023698e-8,
+                  "chi2_significant": true,
+                  "chi2_unreliable": false,
+                  "min_expected": 13.777777777777779,
+                  "flagged": true,
+                  "suspected_cause": "possible_curriculum_version_difference",
+                  "reason": "正确率差异 -0.30，z=-5.89，p=0.0000；选项分布卡方=37.03，p=0.0000"
+                },
+                {
+                  "group_id": "G4",
+                  "reference_id": "G1",
+                  "meets_threshold": false,
+                  "z": 0,
+                  "p_value": 0,
+                  "rate_gap": 0,
+                  "effect_size": 0,
+                  "significant": false,
+                  "chi2": 0,
+                  "chi2_p_value": 0,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 0,
+                  "flagged": false,
+                  "suspected_cause": "sample_below_threshold",
+                  "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                }
+              ],
+              "any_flag": true
+            }
+          ]
+        },
+        "runs": [
+          {
+            "ran_at": "2026-12-07T19:25:49Z",
+            "thresholds": {
+              "min_group_sample": 30,
+              "alpha": 0.05,
+              "min_effect_size": 0.15,
+              "min_option_expected": 5
+            },
+            "items": [
+              {
+                "item_id": "I2",
+                "item_version": "v1",
+                "is_current": true,
+                "status": "suspicious_pending_teacher_note",
+                "groups": [
+                  {
+                    "group_id": "G1",
+                    "label": "中文-新课程(参照组)",
+                    "language": "zh",
+                    "curriculum": "v2024",
+                    "n": 200,
+                    "correct": 157,
+                    "correct_rate": 0.785,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 157,
+                        "share": 0.785,
+                        "correct": true
+                      },
+                      {
+                        "option": "B",
+                        "count": 16,
+                        "share": 0.08,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 13,
+                        "share": 0.065,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 14,
+                        "share": 0.07,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G2",
+                    "label": "English-新课程",
+                    "language": "en",
+                    "curriculum": "v2024",
+                    "n": 180,
+                    "correct": 128,
+                    "correct_rate": 0.7111111111111111,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 128,
+                        "share": 0.7111111111111111,
+                        "correct": true
+                      },
+                      {
+                        "option": "B",
+                        "count": 18,
+                        "share": 0.1,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 19,
+                        "share": 0.10555555555555556,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 15,
+                        "share": 0.08333333333333333,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G3",
+                    "label": "中文-旧课程",
+                    "language": "zh",
+                    "curriculum": "v2018",
+                    "n": 160,
+                    "correct": 78,
+                    "correct_rate": 0.4875,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 78,
+                        "share": 0.4875,
+                        "correct": true
+                      },
+                      {
+                        "option": "B",
+                        "count": 31,
+                        "share": 0.19375,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 34,
+                        "share": 0.2125,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 17,
+                        "share": 0.10625,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G4",
+                    "label": "English-旧课程(小样本)",
+                    "language": "en",
+                    "curriculum": "v2018",
+                    "n": 24,
+                    "correct": 8,
+                    "correct_rate": 0.3333333333333333,
+                    "meets_threshold": false,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 8,
+                        "share": 0.3333333333333333,
+                        "correct": true
+                      },
+                      {
+                        "option": "B",
+                        "count": 4,
+                        "share": 0.16666666666666666,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 5,
+                        "share": 0.20833333333333334,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 7,
+                        "share": 0.2916666666666667,
+                        "correct": false
+                      }
+                    ]
+                  }
+                ],
+                "comparisons": [
+                  {
+                    "group_id": "G2",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -1.6608788392048708,
+                    "p_value": 0.09673778296866642,
+                    "rate_gap": -0.07388888888888889,
+                    "effect_size": 0.07388888888888889,
+                    "significant": false,
+                    "chi2": 3.184195918788972,
+                    "chi2_p_value": 0.36408832483452147,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 13.736842105263158,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G3",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -5.891478158630228,
+                    "p_value": 3.827562711222754e-9,
+                    "rate_gap": -0.29750000000000004,
+                    "effect_size": 0.29750000000000004,
+                    "significant": true,
+                    "chi2": 37.03070693205217,
+                    "chi2_p_value": 4.533057929023698e-8,
+                    "chi2_significant": true,
+                    "chi2_unreliable": false,
+                    "min_expected": 13.777777777777779,
+                    "flagged": true,
+                    "suspected_cause": "possible_curriculum_version_difference",
+                    "reason": "正确率差异 -0.30，z=-5.89，p=0.0000；选项分布卡方=37.03，p=0.0000"
+                  },
+                  {
+                    "group_id": "G4",
+                    "reference_id": "G1",
+                    "meets_threshold": false,
+                    "z": 0,
+                    "p_value": 0,
+                    "rate_gap": 0,
+                    "effect_size": 0,
+                    "significant": false,
+                    "chi2": 0,
+                    "chi2_p_value": 0,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 0,
+                    "flagged": false,
+                    "suspected_cause": "sample_below_threshold",
+                    "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                  }
+                ],
+                "any_flag": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "I3": [
+      {
+        "item_id": "I3",
+        "item_version": "v1",
+        "current": true,
+        "latest": {
+          "ran_at": "2026-12-07T19:25:49Z",
+          "thresholds": {
+            "min_group_sample": 30,
+            "alpha": 0.05,
+            "min_effect_size": 0.15,
+            "min_option_expected": 5
+          },
+          "items": [
+            {
+              "item_id": "I3",
+              "item_version": "v1",
+              "is_current": true,
+              "status": "no_evidence_of_difference",
+              "groups": [
+                {
+                  "group_id": "G1",
+                  "label": "中文-新课程(参照组)",
+                  "language": "zh",
+                  "curriculum": "v2024",
+                  "n": 200,
+                  "correct": 134,
+                  "correct_rate": 0.67,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 23,
+                      "share": 0.115,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 25,
+                      "share": 0.125,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 134,
+                      "share": 0.67,
+                      "correct": true
+                    },
+                    {
+                      "option": "D",
+                      "count": 18,
+                      "share": 0.09,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G2",
+                  "label": "English-新课程",
+                  "language": "en",
+                  "curriculum": "v2024",
+                  "n": 180,
+                  "correct": 118,
+                  "correct_rate": 0.6555555555555556,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 18,
+                      "share": 0.1,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 19,
+                      "share": 0.10555555555555556,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 118,
+                      "share": 0.6555555555555556,
+                      "correct": true
+                    },
+                    {
+                      "option": "D",
+                      "count": 25,
+                      "share": 0.1388888888888889,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G3",
+                  "label": "中文-旧课程",
+                  "language": "zh",
+                  "curriculum": "v2018",
+                  "n": 160,
+                  "correct": 98,
+                  "correct_rate": 0.6125,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 17,
+                      "share": 0.10625,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 18,
+                      "share": 0.1125,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 98,
+                      "share": 0.6125,
+                      "correct": true
+                    },
+                    {
+                      "option": "D",
+                      "count": 27,
+                      "share": 0.16875,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G4",
+                  "label": "English-旧课程(小样本)",
+                  "language": "en",
+                  "curriculum": "v2018",
+                  "n": 24,
+                  "correct": 14,
+                  "correct_rate": 0.5833333333333334,
+                  "meets_threshold": false,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 4,
+                      "share": 0.16666666666666666,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 2,
+                      "share": 0.08333333333333333,
+                      "correct": false
+                    },
+                    {
+                      "option": "C",
+                      "count": 14,
+                      "share": 0.5833333333333334,
+                      "correct": true
+                    },
+                    {
+                      "option": "D",
+                      "count": 4,
+                      "share": 0.16666666666666666,
+                      "correct": false
+                    }
+                  ]
+                }
+              ],
+              "comparisons": [
+                {
+                  "group_id": "G2",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -0.29746689232285856,
+                  "p_value": 0.7661100807150514,
+                  "rate_gap": -0.014444444444444482,
+                  "effect_size": 0.014444444444444482,
+                  "significant": false,
+                  "chi2": 2.53774399815712,
+                  "chi2_p_value": 0.46850849866776434,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 19.42105263157895,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G3",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -1.1325179834151071,
+                  "p_value": 0.2574167281687436,
+                  "rate_gap": -0.057499999999999996,
+                  "effect_size": 0.057499999999999996,
+                  "significant": false,
+                  "chi2": 5.043563552526063,
+                  "chi2_p_value": 0.16863485905903208,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 17.77777777777778,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G4",
+                  "reference_id": "G1",
+                  "meets_threshold": false,
+                  "z": 0,
+                  "p_value": 0,
+                  "rate_gap": 0,
+                  "effect_size": 0,
+                  "significant": false,
+                  "chi2": 0,
+                  "chi2_p_value": 0,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 0,
+                  "flagged": false,
+                  "suspected_cause": "sample_below_threshold",
+                  "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                }
+              ],
+              "any_flag": false
+            }
+          ]
+        },
+        "runs": [
+          {
+            "ran_at": "2026-12-07T19:25:49Z",
+            "thresholds": {
+              "min_group_sample": 30,
+              "alpha": 0.05,
+              "min_effect_size": 0.15,
+              "min_option_expected": 5
+            },
+            "items": [
+              {
+                "item_id": "I3",
+                "item_version": "v1",
+                "is_current": true,
+                "status": "no_evidence_of_difference",
+                "groups": [
+                  {
+                    "group_id": "G1",
+                    "label": "中文-新课程(参照组)",
+                    "language": "zh",
+                    "curriculum": "v2024",
+                    "n": 200,
+                    "correct": 134,
+                    "correct_rate": 0.67,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 23,
+                        "share": 0.115,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 25,
+                        "share": 0.125,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 134,
+                        "share": 0.67,
+                        "correct": true
+                      },
+                      {
+                        "option": "D",
+                        "count": 18,
+                        "share": 0.09,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G2",
+                    "label": "English-新课程",
+                    "language": "en",
+                    "curriculum": "v2024",
+                    "n": 180,
+                    "correct": 118,
+                    "correct_rate": 0.6555555555555556,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 18,
+                        "share": 0.1,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 19,
+                        "share": 0.10555555555555556,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 118,
+                        "share": 0.6555555555555556,
+                        "correct": true
+                      },
+                      {
+                        "option": "D",
+                        "count": 25,
+                        "share": 0.1388888888888889,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G3",
+                    "label": "中文-旧课程",
+                    "language": "zh",
+                    "curriculum": "v2018",
+                    "n": 160,
+                    "correct": 98,
+                    "correct_rate": 0.6125,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 17,
+                        "share": 0.10625,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 18,
+                        "share": 0.1125,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 98,
+                        "share": 0.6125,
+                        "correct": true
+                      },
+                      {
+                        "option": "D",
+                        "count": 27,
+                        "share": 0.16875,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G4",
+                    "label": "English-旧课程(小样本)",
+                    "language": "en",
+                    "curriculum": "v2018",
+                    "n": 24,
+                    "correct": 14,
+                    "correct_rate": 0.5833333333333334,
+                    "meets_threshold": false,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 4,
+                        "share": 0.16666666666666666,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 2,
+                        "share": 0.08333333333333333,
+                        "correct": false
+                      },
+                      {
+                        "option": "C",
+                        "count": 14,
+                        "share": 0.5833333333333334,
+                        "correct": true
+                      },
+                      {
+                        "option": "D",
+                        "count": 4,
+                        "share": 0.16666666666666666,
+                        "correct": false
+                      }
+                    ]
+                  }
+                ],
+                "comparisons": [
+                  {
+                    "group_id": "G2",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -0.29746689232285856,
+                    "p_value": 0.7661100807150514,
+                    "rate_gap": -0.014444444444444482,
+                    "effect_size": 0.014444444444444482,
+                    "significant": false,
+                    "chi2": 2.53774399815712,
+                    "chi2_p_value": 0.46850849866776434,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 19.42105263157895,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G3",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -1.1325179834151071,
+                    "p_value": 0.2574167281687436,
+                    "rate_gap": -0.057499999999999996,
+                    "effect_size": 0.057499999999999996,
+                    "significant": false,
+                    "chi2": 5.043563552526063,
+                    "chi2_p_value": 0.16863485905903208,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 17.77777777777778,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G4",
+                    "reference_id": "G1",
+                    "meets_threshold": false,
+                    "z": 0,
+                    "p_value": 0,
+                    "rate_gap": 0,
+                    "effect_size": 0,
+                    "significant": false,
+                    "chi2": 0,
+                    "chi2_p_value": 0,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 0,
+                    "flagged": false,
+                    "suspected_cause": "sample_below_threshold",
+                    "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                  }
+                ],
+                "any_flag": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "I4": [
+      {
+        "item_id": "I4",
+        "item_version": "v1",
+        "current": true,
+        "latest": {
+          "ran_at": "2026-12-07T19:25:49Z",
+          "thresholds": {
+            "min_group_sample": 30,
+            "alpha": 0.05,
+            "min_effect_size": 0.15,
+            "min_option_expected": 5
+          },
+          "items": [
+            {
+              "item_id": "I4",
+              "item_version": "v1",
+              "is_current": true,
+              "status": "no_evidence_of_difference",
+              "groups": [
+                {
+                  "group_id": "G1",
+                  "label": "中文-新课程(参照组)",
+                  "language": "zh",
+                  "curriculum": "v2024",
+                  "n": 200,
+                  "correct": 124,
+                  "correct_rate": 0.62,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 24,
+                      "share": 0.12,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 124,
+                      "share": 0.62,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 24,
+                      "share": 0.12,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 28,
+                      "share": 0.14,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G2",
+                  "label": "English-新课程",
+                  "language": "en",
+                  "curriculum": "v2024",
+                  "n": 180,
+                  "correct": 112,
+                  "correct_rate": 0.6222222222222222,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 17,
+                      "share": 0.09444444444444444,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 112,
+                      "share": 0.6222222222222222,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 27,
+                      "share": 0.15,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 24,
+                      "share": 0.13333333333333333,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G3",
+                  "label": "中文-旧课程",
+                  "language": "zh",
+                  "curriculum": "v2018",
+                  "n": 160,
+                  "correct": 90,
+                  "correct_rate": 0.5625,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 20,
+                      "share": 0.125,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 90,
+                      "share": 0.5625,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 28,
+                      "share": 0.175,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 22,
+                      "share": 0.1375,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G4",
+                  "label": "English-旧课程(小样本)",
+                  "language": "en",
+                  "curriculum": "v2018",
+                  "n": 24,
+                  "correct": 5,
+                  "correct_rate": 0.20833333333333334,
+                  "meets_threshold": false,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 5,
+                      "share": 0.20833333333333334,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 5,
+                      "share": 0.20833333333333334,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 8,
+                      "share": 0.3333333333333333,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 6,
+                      "share": 0.25,
+                      "correct": false
+                    }
+                  ]
+                }
+              ],
+              "comparisons": [
+                {
+                  "group_id": "G2",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": 0.04458546366008208,
+                  "p_value": 0.9644377294565474,
+                  "rate_gap": 0.0022222222222222365,
+                  "effect_size": 0.0022222222222222365,
+                  "significant": false,
+                  "chi2": 1.240258378502184,
+                  "chi2_p_value": 0.7433657561311187,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 19.42105263157895,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G3",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -1.1041059992641382,
+                  "p_value": 0.26954715917174643,
+                  "rate_gap": -0.057499999999999996,
+                  "effect_size": 0.057499999999999996,
+                  "significant": false,
+                  "chi2": 2.378112803084766,
+                  "chi2_p_value": 0.49772192143471394,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 19.555555555555557,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G4",
+                  "reference_id": "G1",
+                  "meets_threshold": false,
+                  "z": 0,
+                  "p_value": 0,
+                  "rate_gap": 0,
+                  "effect_size": 0,
+                  "significant": false,
+                  "chi2": 0,
+                  "chi2_p_value": 0,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 0,
+                  "flagged": false,
+                  "suspected_cause": "sample_below_threshold",
+                  "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                }
+              ],
+              "any_flag": false
+            }
+          ]
+        },
+        "runs": [
+          {
+            "ran_at": "2026-12-07T19:25:49Z",
+            "thresholds": {
+              "min_group_sample": 30,
+              "alpha": 0.05,
+              "min_effect_size": 0.15,
+              "min_option_expected": 5
+            },
+            "items": [
+              {
+                "item_id": "I4",
+                "item_version": "v1",
+                "is_current": true,
+                "status": "no_evidence_of_difference",
+                "groups": [
+                  {
+                    "group_id": "G1",
+                    "label": "中文-新课程(参照组)",
+                    "language": "zh",
+                    "curriculum": "v2024",
+                    "n": 200,
+                    "correct": 124,
+                    "correct_rate": 0.62,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 24,
+                        "share": 0.12,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 124,
+                        "share": 0.62,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 24,
+                        "share": 0.12,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 28,
+                        "share": 0.14,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G2",
+                    "label": "English-新课程",
+                    "language": "en",
+                    "curriculum": "v2024",
+                    "n": 180,
+                    "correct": 112,
+                    "correct_rate": 0.6222222222222222,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 17,
+                        "share": 0.09444444444444444,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 112,
+                        "share": 0.6222222222222222,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 27,
+                        "share": 0.15,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 24,
+                        "share": 0.13333333333333333,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G3",
+                    "label": "中文-旧课程",
+                    "language": "zh",
+                    "curriculum": "v2018",
+                    "n": 160,
+                    "correct": 90,
+                    "correct_rate": 0.5625,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 20,
+                        "share": 0.125,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 90,
+                        "share": 0.5625,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 28,
+                        "share": 0.175,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 22,
+                        "share": 0.1375,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G4",
+                    "label": "English-旧课程(小样本)",
+                    "language": "en",
+                    "curriculum": "v2018",
+                    "n": 24,
+                    "correct": 5,
+                    "correct_rate": 0.20833333333333334,
+                    "meets_threshold": false,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 5,
+                        "share": 0.20833333333333334,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 5,
+                        "share": 0.20833333333333334,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 8,
+                        "share": 0.3333333333333333,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 6,
+                        "share": 0.25,
+                        "correct": false
+                      }
+                    ]
+                  }
+                ],
+                "comparisons": [
+                  {
+                    "group_id": "G2",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": 0.04458546366008208,
+                    "p_value": 0.9644377294565474,
+                    "rate_gap": 0.0022222222222222365,
+                    "effect_size": 0.0022222222222222365,
+                    "significant": false,
+                    "chi2": 1.240258378502184,
+                    "chi2_p_value": 0.7433657561311187,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 19.42105263157895,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G3",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -1.1041059992641382,
+                    "p_value": 0.26954715917174643,
+                    "rate_gap": -0.057499999999999996,
+                    "effect_size": 0.057499999999999996,
+                    "significant": false,
+                    "chi2": 2.378112803084766,
+                    "chi2_p_value": 0.49772192143471394,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 19.555555555555557,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G4",
+                    "reference_id": "G1",
+                    "meets_threshold": false,
+                    "z": 0,
+                    "p_value": 0,
+                    "rate_gap": 0,
+                    "effect_size": 0,
+                    "significant": false,
+                    "chi2": 0,
+                    "chi2_p_value": 0,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 0,
+                    "flagged": false,
+                    "suspected_cause": "sample_below_threshold",
+                    "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                  }
+                ],
+                "any_flag": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "I5": [
+      {
+        "item_id": "I5",
+        "item_version": "v1",
+        "current": true,
+        "latest": {
+          "ran_at": "2026-12-07T19:25:49Z",
+          "thresholds": {
+            "min_group_sample": 30,
+            "alpha": 0.05,
+            "min_effect_size": 0.15,
+            "min_option_expected": 5
+          },
+          "items": [
+            {
+              "item_id": "I5",
+              "item_version": "v1",
+              "is_current": true,
+              "status": "suspicious_pending_teacher_note",
+              "groups": [
+                {
+                  "group_id": "G1",
+                  "label": "中文-新课程(参照组)",
+                  "language": "zh",
+                  "curriculum": "v2024",
+                  "n": 200,
+                  "correct": 140,
+                  "correct_rate": 0.7,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 23,
+                      "share": 0.115,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 140,
+                      "share": 0.7,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 21,
+                      "share": 0.105,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 16,
+                      "share": 0.08,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G2",
+                  "label": "English-新课程",
+                  "language": "en",
+                  "curriculum": "v2024",
+                  "n": 180,
+                  "correct": 121,
+                  "correct_rate": 0.6722222222222223,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 12,
+                      "share": 0.06666666666666667,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 121,
+                      "share": 0.6722222222222223,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 35,
+                      "share": 0.19444444444444445,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 12,
+                      "share": 0.06666666666666667,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G3",
+                  "label": "中文-旧课程",
+                  "language": "zh",
+                  "curriculum": "v2018",
+                  "n": 160,
+                  "correct": 104,
+                  "correct_rate": 0.65,
+                  "meets_threshold": true,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 18,
+                      "share": 0.1125,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 104,
+                      "share": 0.65,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 20,
+                      "share": 0.125,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 18,
+                      "share": 0.1125,
+                      "correct": false
+                    }
+                  ]
+                },
+                {
+                  "group_id": "G4",
+                  "label": "English-旧课程(小样本)",
+                  "language": "en",
+                  "curriculum": "v2018",
+                  "n": 24,
+                  "correct": 17,
+                  "correct_rate": 0.7083333333333334,
+                  "meets_threshold": false,
+                  "distribution": [
+                    {
+                      "option": "A",
+                      "count": 3,
+                      "share": 0.125,
+                      "correct": false
+                    },
+                    {
+                      "option": "B",
+                      "count": 17,
+                      "share": 0.7083333333333334,
+                      "correct": true
+                    },
+                    {
+                      "option": "C",
+                      "count": 2,
+                      "share": 0.08333333333333333,
+                      "correct": false
+                    },
+                    {
+                      "option": "D",
+                      "count": 2,
+                      "share": 0.08333333333333333,
+                      "correct": false
+                    }
+                  ]
+                }
+              ],
+              "comparisons": [
+                {
+                  "group_id": "G2",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -0.5829708151895294,
+                  "p_value": 0.5599129471527187,
+                  "rate_gap": -0.02777777777777768,
+                  "effect_size": 0.02777777777777768,
+                  "significant": false,
+                  "chi2": 7.880912394331933,
+                  "chi2_p_value": 0.048538082812911054,
+                  "chi2_significant": true,
+                  "chi2_unreliable": false,
+                  "min_expected": 13.263157894736842,
+                  "flagged": true,
+                  "suspected_cause": "possible_translation_version_difference",
+                  "reason": "正确率差异 -0.03，z=-0.58，p=0.5599；选项分布卡方=7.88，p=0.0485"
+                },
+                {
+                  "group_id": "G3",
+                  "reference_id": "G1",
+                  "meets_threshold": true,
+                  "z": -1.0087239587086285,
+                  "p_value": 0.3131070381870842,
+                  "rate_gap": -0.04999999999999993,
+                  "effect_size": 0.04999999999999993,
+                  "significant": false,
+                  "chi2": 1.6390596702495484,
+                  "chi2_p_value": 0.6505660853265842,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 15.11111111111111,
+                  "flagged": false,
+                  "suspected_cause": "none",
+                  "reason": "正确率与答题分布均未达到可疑差异标准"
+                },
+                {
+                  "group_id": "G4",
+                  "reference_id": "G1",
+                  "meets_threshold": false,
+                  "z": 0,
+                  "p_value": 0,
+                  "rate_gap": 0,
+                  "effect_size": 0,
+                  "significant": false,
+                  "chi2": 0,
+                  "chi2_p_value": 0,
+                  "chi2_significant": false,
+                  "chi2_unreliable": false,
+                  "min_expected": 0,
+                  "flagged": false,
+                  "suspected_cause": "sample_below_threshold",
+                  "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                }
+              ],
+              "any_flag": true
+            }
+          ]
+        },
+        "runs": [
+          {
+            "ran_at": "2026-12-07T19:25:49Z",
+            "thresholds": {
+              "min_group_sample": 30,
+              "alpha": 0.05,
+              "min_effect_size": 0.15,
+              "min_option_expected": 5
+            },
+            "items": [
+              {
+                "item_id": "I5",
+                "item_version": "v1",
+                "is_current": true,
+                "status": "suspicious_pending_teacher_note",
+                "groups": [
+                  {
+                    "group_id": "G1",
+                    "label": "中文-新课程(参照组)",
+                    "language": "zh",
+                    "curriculum": "v2024",
+                    "n": 200,
+                    "correct": 140,
+                    "correct_rate": 0.7,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 23,
+                        "share": 0.115,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 140,
+                        "share": 0.7,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 21,
+                        "share": 0.105,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 16,
+                        "share": 0.08,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G2",
+                    "label": "English-新课程",
+                    "language": "en",
+                    "curriculum": "v2024",
+                    "n": 180,
+                    "correct": 121,
+                    "correct_rate": 0.6722222222222223,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 12,
+                        "share": 0.06666666666666667,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 121,
+                        "share": 0.6722222222222223,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 35,
+                        "share": 0.19444444444444445,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 12,
+                        "share": 0.06666666666666667,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G3",
+                    "label": "中文-旧课程",
+                    "language": "zh",
+                    "curriculum": "v2018",
+                    "n": 160,
+                    "correct": 104,
+                    "correct_rate": 0.65,
+                    "meets_threshold": true,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 18,
+                        "share": 0.1125,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 104,
+                        "share": 0.65,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 20,
+                        "share": 0.125,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 18,
+                        "share": 0.1125,
+                        "correct": false
+                      }
+                    ]
+                  },
+                  {
+                    "group_id": "G4",
+                    "label": "English-旧课程(小样本)",
+                    "language": "en",
+                    "curriculum": "v2018",
+                    "n": 24,
+                    "correct": 17,
+                    "correct_rate": 0.7083333333333334,
+                    "meets_threshold": false,
+                    "distribution": [
+                      {
+                        "option": "A",
+                        "count": 3,
+                        "share": 0.125,
+                        "correct": false
+                      },
+                      {
+                        "option": "B",
+                        "count": 17,
+                        "share": 0.7083333333333334,
+                        "correct": true
+                      },
+                      {
+                        "option": "C",
+                        "count": 2,
+                        "share": 0.08333333333333333,
+                        "correct": false
+                      },
+                      {
+                        "option": "D",
+                        "count": 2,
+                        "share": 0.08333333333333333,
+                        "correct": false
+                      }
+                    ]
+                  }
+                ],
+                "comparisons": [
+                  {
+                    "group_id": "G2",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -0.5829708151895294,
+                    "p_value": 0.5599129471527187,
+                    "rate_gap": -0.02777777777777768,
+                    "effect_size": 0.02777777777777768,
+                    "significant": false,
+                    "chi2": 7.880912394331933,
+                    "chi2_p_value": 0.048538082812911054,
+                    "chi2_significant": true,
+                    "chi2_unreliable": false,
+                    "min_expected": 13.263157894736842,
+                    "flagged": true,
+                    "suspected_cause": "possible_translation_version_difference",
+                    "reason": "正确率差异 -0.03，z=-0.58，p=0.5599；选项分布卡方=7.88，p=0.0485"
+                  },
+                  {
+                    "group_id": "G3",
+                    "reference_id": "G1",
+                    "meets_threshold": true,
+                    "z": -1.0087239587086285,
+                    "p_value": 0.3131070381870842,
+                    "rate_gap": -0.04999999999999993,
+                    "effect_size": 0.04999999999999993,
+                    "significant": false,
+                    "chi2": 1.6390596702495484,
+                    "chi2_p_value": 0.6505660853265842,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 15.11111111111111,
+                    "flagged": false,
+                    "suspected_cause": "none",
+                    "reason": "正确率与答题分布均未达到可疑差异标准"
+                  },
+                  {
+                    "group_id": "G4",
+                    "reference_id": "G1",
+                    "meets_threshold": false,
+                    "z": 0,
+                    "p_value": 0,
+                    "rate_gap": 0,
+                    "effect_size": 0,
+                    "significant": false,
+                    "chi2": 0,
+                    "chi2_p_value": 0,
+                    "chi2_significant": false,
+                    "chi2_unreliable": false,
+                    "min_expected": 0,
+                    "flagged": false,
+                    "suspected_cause": "sample_below_threshold",
+                    "reason": "群体样本 n=24 或参照组 n=200 低于门槛 30，证据不足，不能归咎题目"
+                  }
+                ],
+                "any_flag": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
