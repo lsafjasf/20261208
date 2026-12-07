@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "suite": "failure-evidence",
+  "environment": {
+    "dependencies": {
+      "sim-core": "1.4.2"
+    },
+    "external_inputs": {
+      "dataset.csv": "sha256:8fce0e5a9f4e9b6c2c1b1a9d2e3f4a5b6c7d8e9f"
+    }
+  },
+  "experiments": [
+    {
+      "id": "diverge",
+      "seed": 42,
+      "mock": {
+        "fail": true,
+        "failure_code": "solver_diverged",
+        "failure_cause": "mock solver exceeded iteration limit"
+      }
+    }
+  ]
+}

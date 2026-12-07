@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "suite": "partial-environment",
+  "environment": {
+    "dependencies": {
+      "sim-core": "1.4.2"
+    },
+    "external_inputs": {}
+  },
+  "experiments": [
+    {
+      "id": "missing-input",
+      "seed": 42,
+      "mock": {
+        "boundaries": {
+          "edge": 1.0
+        }
+      }
+    }
+  ]
+}

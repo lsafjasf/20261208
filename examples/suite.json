@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "suite": "boundary-replay",
+  "environment": {
+    "dependencies": {
+      "sim-core": "1.4.2"
+    },
+    "external_inputs": {
+      "dataset.csv": "sha256:8fce0e5a9f4e9b6c2c1b1a9d2e3f4a5b6c7d8e9f"
+    }
+  },
+  "experiments": [
+    {
+      "id": "boundary-probe",
+      "seed": 42,
+      "parameters": {
+        "scale": 1.0
+      },
+      "mock": {
+        "boundaries": {
+          "lower": 0.0,
+          "upper": 100.0
+        }
+      }
+    },
+    {
+      "id": "threshold-probe",
+      "seed": 42,
+      "parameters": {
+        "scale": 2.0
+      },
+      "mock": {
+        "boundaries": {
+          "zero": 0.0,
+          "limit": 50.0
+        },
+        "artifacts": [
+          {
+            "name": "report.json",
+            "content": "{\"status\":\"ok\"}"
+          }
+        ]
+      }
+    }
+  ]
+}
