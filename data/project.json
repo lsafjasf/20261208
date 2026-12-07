@@ -1,0 +1,1438 @@
+{
+  "schemaVersion": 1,
+  "id": "feedback-clusters-20261208",
+  "createdAt": "2026-12-08T09:00:00+08:00",
+  "updatedAt": "2026-12-08T09:08:00+08:00",
+  "threshold": {
+    "similarity": 0.35,
+    "updatedAt": "2026-12-08T09:07:00+08:00",
+    "source": "manual-adjustment:teacher-li"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "指针的地址和内存布局怎么理解，解引用为什么会panic",
+      "askedAt": "2026-12-08T09:02:00+08:00",
+      "tokens": [
+        "a",
+        "c",
+        "i",
+        "n",
+        "p",
+        "为",
+        "为什",
+        "么",
+        "么会",
+        "么理",
+        "什",
+        "什么",
+        "会",
+        "内",
+        "内存",
+        "和",
+        "和内",
+        "地",
+        "地址",
+        "址",
+        "址和",
+        "存",
+        "存布",
+        "局",
+        "局怎",
+        "布",
+        "布局",
+        "引",
+        "引用",
+        "怎",
+        "怎么",
+        "指",
+        "指针",
+        "理",
+        "理解",
+        "用",
+        "用为",
+        "的",
+        "的地",
+        "解",
+        "解引",
+        "针",
+        "针的"
+      ],
+      "concepts": [
+        {
+          "name": "指针地址与解引用",
+          "confidence": 0.9,
+          "source": "mock:指针",
+          "context": "解引用"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "方法的指针接收者为nil时为什么还能调用，和接口nil有什么区别",
+      "askedAt": "2026-12-08T09:05:00+08:00",
+      "tokens": [
+        "i",
+        "l",
+        "n",
+        "为",
+        "为什",
+        "么",
+        "么区",
+        "么还",
+        "什",
+        "什么",
+        "别",
+        "区",
+        "区别",
+        "口",
+        "和",
+        "和接",
+        "指",
+        "指针",
+        "接",
+        "接口",
+        "接收",
+        "收",
+        "收者",
+        "方",
+        "方法",
+        "时",
+        "时为",
+        "有",
+        "有什",
+        "法",
+        "法的",
+        "用",
+        "的",
+        "的指",
+        "者",
+        "者为",
+        "能",
+        "能调",
+        "调",
+        "调用",
+        "还",
+        "还能",
+        "针",
+        "针接"
+      ],
+      "concepts": [
+        {
+          "name": "接口(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:接口",
+          "polysemy": true
+        },
+        {
+          "name": "指针(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:指针",
+          "polysemy": true
+        },
+        {
+          "name": "nil接口与类型断言",
+          "confidence": 0.84,
+          "source": "mock:接口",
+          "context": "nil"
+        },
+        {
+          "name": "nil指针接收者",
+          "confidence": 0.88,
+          "source": "mock:指针",
+          "context": "接收者"
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "这里的指针到底指什么，变量的地址打印出来和预期不一样",
+      "askedAt": "2026-12-08T09:09:00+08:00",
+      "tokens": [
+        "一",
+        "一样",
+        "不",
+        "不一",
+        "么",
+        "什",
+        "什么",
+        "出",
+        "出来",
+        "到",
+        "到底",
+        "印",
+        "印出",
+        "变",
+        "变量",
+        "和",
+        "和预",
+        "地",
+        "地址",
+        "址",
+        "址打",
+        "底",
+        "底指",
+        "打",
+        "打印",
+        "指",
+        "指什",
+        "指针",
+        "期",
+        "期不",
+        "来",
+        "来和",
+        "样",
+        "的",
+        "的地",
+        "的指",
+        "这",
+        "这里",
+        "里",
+        "里的",
+        "量",
+        "量的",
+        "针",
+        "针到",
+        "预",
+        "预期"
+      ],
+      "concepts": [
+        {
+          "name": "指针地址与解引用",
+          "confidence": 0.9,
+          "source": "mock:指针",
+          "context": "地址"
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "例子里的指针我没看懂，方法接收者为nil时输出总是和我想的对不上",
+      "askedAt": "2026-12-08T09:12:00+08:00",
+      "tokens": [
+        "i",
+        "l",
+        "n",
+        "上",
+        "不",
+        "不上",
+        "为",
+        "例",
+        "例子",
+        "出",
+        "出总",
+        "和",
+        "和我",
+        "子",
+        "子里",
+        "对",
+        "对不",
+        "总",
+        "总是",
+        "想",
+        "想的",
+        "懂",
+        "我",
+        "我想",
+        "我没",
+        "指",
+        "指针",
+        "接",
+        "接收",
+        "收",
+        "收者",
+        "方",
+        "方法",
+        "时",
+        "时输",
+        "是",
+        "是和",
+        "没",
+        "没看",
+        "法",
+        "法接",
+        "的",
+        "的对",
+        "的指",
+        "看",
+        "看懂",
+        "者",
+        "者为",
+        "输",
+        "输出",
+        "里",
+        "里的",
+        "针",
+        "针我"
+      ],
+      "concepts": [
+        {
+          "name": "nil指针接收者",
+          "confidence": 0.88,
+          "source": "mock:指针",
+          "context": "接收者"
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "指针接收者和值接收者的nil处理我想再确认一下接口实现",
+      "askedAt": "2026-12-08T09:15:00+08:00",
+      "tokens": [
+        "i",
+        "l",
+        "n",
+        "一",
+        "一下",
+        "下",
+        "下接",
+        "值",
+        "值接",
+        "再",
+        "再确",
+        "口",
+        "口实",
+        "和",
+        "和值",
+        "处",
+        "处理",
+        "实",
+        "实现",
+        "想",
+        "想再",
+        "我",
+        "我想",
+        "指",
+        "指针",
+        "接",
+        "接口",
+        "接收",
+        "收",
+        "收者",
+        "现",
+        "理",
+        "理我",
+        "的",
+        "确",
+        "确认",
+        "者",
+        "者和",
+        "者的",
+        "认",
+        "认一",
+        "针",
+        "针接"
+      ],
+      "concepts": [
+        {
+          "name": "接口(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:接口",
+          "polysemy": true
+        },
+        {
+          "name": "指针(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:指针",
+          "polysemy": true
+        },
+        {
+          "name": "nil接口与类型断言",
+          "confidence": 0.84,
+          "source": "mock:接口",
+          "context": "nil"
+        },
+        {
+          "name": "nil指针接收者",
+          "confidence": 0.88,
+          "source": "mock:指针",
+          "context": "接收者"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "text": "这个指针相关的例子我完全没看懂，不知道在讲什么",
+      "askedAt": "2026-12-08T09:18:00+08:00",
+      "tokens": [
+        "不",
+        "不知",
+        "个",
+        "个指",
+        "么",
+        "什",
+        "什么",
+        "例",
+        "例子",
+        "全",
+        "全没",
+        "关",
+        "关的",
+        "在",
+        "在讲",
+        "子",
+        "子我",
+        "完",
+        "完全",
+        "懂",
+        "我",
+        "我完",
+        "指",
+        "指针",
+        "没",
+        "没看",
+        "的",
+        "的例",
+        "相",
+        "相关",
+        "看",
+        "看懂",
+        "知",
+        "知道",
+        "讲",
+        "讲什",
+        "这",
+        "这个",
+        "道",
+        "道在",
+        "针",
+        "针相"
+      ],
+      "concepts": [
+        {
+          "name": "指针(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:指针",
+          "polysemy": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "courseId": "os-basics",
+      "chapterId": "ch2-memory",
+      "text": "操作系统里的指针地址和虚拟内存映射是什么关系",
+      "askedAt": "2026-12-08T09:20:00+08:00",
+      "tokens": [
+        "么",
+        "么关",
+        "什",
+        "什么",
+        "作",
+        "作系",
+        "关",
+        "关系",
+        "内",
+        "内存",
+        "和",
+        "和虚",
+        "地",
+        "地址",
+        "址",
+        "址和",
+        "存",
+        "存映",
+        "射",
+        "射是",
+        "拟",
+        "拟内",
+        "指",
+        "指针",
+        "操",
+        "操作",
+        "映",
+        "映射",
+        "是",
+        "是什",
+        "的",
+        "的指",
+        "系",
+        "系统",
+        "统",
+        "统里",
+        "虚",
+        "虚拟",
+        "里",
+        "里的",
+        "针",
+        "针地"
+      ],
+      "concepts": [
+        {
+          "name": "指针(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:指针",
+          "polysemy": true
+        },
+        {
+          "name": "虚拟内存地址映射",
+          "confidence": 0.89,
+          "source": "mock:指针",
+          "context": "虚拟内存映射"
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "courseId": "go-basics",
+      "chapterId": "ch4-closure",
+      "text": "闭包捕获外部变量后为什么会发生变量逃逸",
+      "askedAt": "2026-12-08T09:25:00+08:00",
+      "tokens": [
+        "为",
+        "为什",
+        "么",
+        "么会",
+        "什",
+        "什么",
+        "会",
+        "会发",
+        "包",
+        "包捕",
+        "发",
+        "发生",
+        "变",
+        "变量",
+        "后",
+        "后为",
+        "外",
+        "外部",
+        "捕",
+        "捕获",
+        "生",
+        "生变",
+        "获",
+        "获外",
+        "逃",
+        "逃逸",
+        "逸",
+        "部",
+        "部变",
+        "量",
+        "量后",
+        "量逃",
+        "闭",
+        "闭包"
+      ],
+      "concepts": [
+        {
+          "name": "闭包(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:闭包",
+          "polysemy": true
+        },
+        {
+          "name": "闭包变量捕获",
+          "confidence": 0.87,
+          "source": "mock:闭包",
+          "context": "捕获"
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "courseId": "go-basics",
+      "chapterId": "ch4-closure",
+      "text": "循环里启动goroutine，闭包拿到的循环变量为什么总是最后一个",
+      "askedAt": "2026-12-08T09:28:00+08:00",
+      "tokens": [
+        "e",
+        "g",
+        "i",
+        "n",
+        "o",
+        "r",
+        "t",
+        "u",
+        "一",
+        "一个",
+        "个",
+        "为",
+        "为什",
+        "么",
+        "么总",
+        "什",
+        "什么",
+        "到",
+        "到的",
+        "动",
+        "包",
+        "包拿",
+        "变",
+        "变量",
+        "后",
+        "后一",
+        "启",
+        "启动",
+        "循",
+        "循环",
+        "总",
+        "总是",
+        "拿",
+        "拿到",
+        "是",
+        "是最",
+        "最",
+        "最后",
+        "环",
+        "环变",
+        "环里",
+        "的",
+        "的循",
+        "里",
+        "里启",
+        "量",
+        "量为",
+        "闭",
+        "闭包"
+      ],
+      "concepts": [
+        {
+          "name": "闭包(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:闭包",
+          "polysemy": true
+        },
+        {
+          "name": "循环变量与goroutine",
+          "confidence": 0.86,
+          "source": "mock:闭包",
+          "context": "goroutine"
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "courseId": "go-concurrency",
+      "chapterId": "ch5-channel",
+      "text": "关闭已经close的通道为什么会panic，发送方怎么感知关闭",
+      "askedAt": "2026-12-08T09:33:00+08:00",
+      "tokens": [
+        "a",
+        "c",
+        "e",
+        "i",
+        "l",
+        "n",
+        "o",
+        "p",
+        "s",
+        "为",
+        "为什",
+        "么",
+        "么会",
+        "么感",
+        "什",
+        "什么",
+        "会",
+        "关",
+        "关闭",
+        "发",
+        "发送",
+        "已",
+        "已经",
+        "怎",
+        "怎么",
+        "感",
+        "感知",
+        "方",
+        "方怎",
+        "的",
+        "的通",
+        "知",
+        "知关",
+        "经",
+        "送",
+        "送方",
+        "通",
+        "通道",
+        "道",
+        "道为",
+        "闭",
+        "闭已"
+      ],
+      "concepts": [
+        {
+          "name": "通道(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:通道",
+          "polysemy": true
+        },
+        {
+          "name": "关闭通道与panic",
+          "confidence": 0.85,
+          "source": "mock:通道",
+          "context": "close"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "courseId": "go-concurrency",
+      "chapterId": "ch5-channel",
+      "text": "无缓冲通道在select里一直阻塞，应该怎么排查",
+      "askedAt": "2026-12-08T09:36:00+08:00",
+      "tokens": [
+        "c",
+        "e",
+        "l",
+        "s",
+        "t",
+        "一",
+        "一直",
+        "么",
+        "么排",
+        "冲",
+        "冲通",
+        "在",
+        "塞",
+        "应",
+        "应该",
+        "怎",
+        "怎么",
+        "排",
+        "排查",
+        "无",
+        "无缓",
+        "查",
+        "直",
+        "直阻",
+        "缓",
+        "缓冲",
+        "该",
+        "该怎",
+        "通",
+        "通道",
+        "道",
+        "道在",
+        "里",
+        "里一",
+        "阻",
+        "阻塞"
+      ],
+      "concepts": [
+        {
+          "name": "通道(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:通道",
+          "polysemy": true
+        },
+        {
+          "name": "通道阻塞与select",
+          "confidence": 0.84,
+          "source": "mock:通道",
+          "context": "select"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "courseId": "os-basics",
+      "chapterId": "ch2-memory",
+      "text": "进程从就绪到运行的调度状态切换条件是什么",
+      "askedAt": "2026-12-08T09:40:00+08:00",
+      "tokens": [
+        "么",
+        "什",
+        "什么",
+        "从",
+        "从就",
+        "件",
+        "件是",
+        "切",
+        "切换",
+        "到",
+        "到运",
+        "就",
+        "就绪",
+        "度",
+        "度状",
+        "态",
+        "态切",
+        "换",
+        "换条",
+        "是",
+        "是什",
+        "条",
+        "条件",
+        "状",
+        "状态",
+        "的",
+        "的调",
+        "程",
+        "程从",
+        "绪",
+        "绪到",
+        "行",
+        "行的",
+        "调",
+        "调度",
+        "运",
+        "运行",
+        "进",
+        "进程"
+      ],
+      "concepts": [
+        {
+          "name": "进程(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:进程",
+          "polysemy": true
+        },
+        {
+          "name": "进程调度与状态",
+          "confidence": 0.86,
+          "source": "mock:进程",
+          "context": "调度"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "courseId": "os-basics",
+      "chapterId": "ch2-memory",
+      "text": "进程调度时CPU上下文切换具体保存了哪些状态",
+      "askedAt": "2026-12-08T09:43:00+08:00",
+      "tokens": [
+        "c",
+        "p",
+        "u",
+        "上",
+        "上下",
+        "下",
+        "下文",
+        "了",
+        "了哪",
+        "些",
+        "些状",
+        "体",
+        "体保",
+        "保",
+        "保存",
+        "具",
+        "具体",
+        "切",
+        "切换",
+        "哪",
+        "哪些",
+        "存",
+        "存了",
+        "度",
+        "度时",
+        "态",
+        "换",
+        "换具",
+        "文",
+        "文切",
+        "时",
+        "状",
+        "状态",
+        "程",
+        "程调",
+        "调",
+        "调度",
+        "进",
+        "进程"
+      ],
+      "concepts": [
+        {
+          "name": "进程(待消歧)",
+          "confidence": 0.4,
+          "source": "mock:进程",
+          "polysemy": true
+        },
+        {
+          "name": "进程调度与状态",
+          "confidence": 0.86,
+          "source": "mock:进程",
+          "context": "CPU"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "courseId": "go-basics",
+      "chapterId": "ch5-channel",
+      "text": "作业提交后页面一直转圈加载不出来",
+      "askedAt": "2026-12-08T09:46:00+08:00",
+      "tokens": [
+        "一",
+        "一直",
+        "不",
+        "不出",
+        "业",
+        "业提",
+        "交",
+        "交后",
+        "作",
+        "作业",
+        "出",
+        "出来",
+        "加",
+        "加载",
+        "后",
+        "后页",
+        "圈",
+        "圈加",
+        "提",
+        "提交",
+        "来",
+        "直",
+        "直转",
+        "转",
+        "转圈",
+        "载",
+        "载不",
+        "面",
+        "面一",
+        "页",
+        "页面"
+      ]
+    },
+    {
+      "id": "q15",
+      "courseId": "go-basics",
+      "chapterId": "ch5-channel",
+      "text": "提交作业之后页面转圈很久都加载不出来",
+      "askedAt": "2026-12-08T09:47:00+08:00",
+      "tokens": [
+        "不",
+        "不出",
+        "业",
+        "业之",
+        "久",
+        "久都",
+        "之",
+        "之后",
+        "交",
+        "交作",
+        "作",
+        "作业",
+        "出",
+        "出来",
+        "加",
+        "加载",
+        "后",
+        "后页",
+        "圈",
+        "圈很",
+        "很",
+        "很久",
+        "提",
+        "提交",
+        "来",
+        "转",
+        "转圈",
+        "载",
+        "载不",
+        "都",
+        "都加",
+        "面",
+        "面转",
+        "页",
+        "页面"
+      ]
+    },
+    {
+      "id": "q16",
+      "courseId": "go-basics",
+      "chapterId": "ch5-channel",
+      "text": "晚上提交作业网页卡顿打不开",
+      "askedAt": "2026-12-08T09:48:00+08:00",
+      "tokens": [
+        "上",
+        "上提",
+        "不",
+        "不开",
+        "业",
+        "业网",
+        "交",
+        "交作",
+        "作",
+        "作业",
+        "卡",
+        "卡顿",
+        "开",
+        "打",
+        "打不",
+        "提",
+        "提交",
+        "晚",
+        "晚上",
+        "网",
+        "网页",
+        "页",
+        "页卡",
+        "顿",
+        "顿打"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "id": "fc-1b57c5d8",
+      "kind": "fine",
+      "signature": "1b57c5d8d6f7",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "concept": "指针(待消歧)",
+      "autoName": "go-basics / ch3-pointer / 指针(待消歧)",
+      "questionIds": [
+        "q13"
+      ],
+      "representativeId": "q13",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-550e1e7c",
+      "kind": "fine",
+      "signature": "550e1e7cb6f7",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "concept": "nil指针接收者",
+      "autoName": "go-basics / ch3-pointer / nil指针接收者",
+      "manualName": "人工命名-fc-550e1e7c",
+      "questionIds": [
+        "q04"
+      ],
+      "representativeId": "q04",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.88,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "splitBasis": [
+        {
+          "at": "2026-12-08T09:02:00+08:00",
+          "parentId": "fc-1b57c5d8",
+          "subConcept": "nil指针接收者",
+          "source": "mock:指针",
+          "context": "接收者",
+          "memberIds": [
+            "q04"
+          ]
+        }
+      ],
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-6dea2bc7",
+      "kind": "fine",
+      "signature": "6dea2bc70166",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "concept": "接口(待消歧)",
+      "autoName": "go-basics / ch3-pointer / 接口(待消歧)",
+      "questionIds": [
+        "q02",
+        "q05"
+      ],
+      "representativeId": "q02",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-effa4cb6",
+      "kind": "fine",
+      "signature": "effa4cb68359",
+      "courseId": "go-basics",
+      "chapterId": "ch3-pointer",
+      "concept": "指针地址与解引用",
+      "autoName": "go-basics / ch3-pointer / 指针地址与解引用",
+      "manualName": "人工命名-fc-effa4cb6",
+      "questionIds": [
+        "q01",
+        "q03"
+      ],
+      "representativeId": "q01",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.9,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "splitBasis": [
+        {
+          "at": "2026-12-08T09:02:00+08:00",
+          "parentId": "fc-1b57c5d8",
+          "subConcept": "指针地址与解引用",
+          "source": "mock:指针",
+          "context": "解引用",
+          "memberIds": [
+            "q01",
+            "q03"
+          ]
+        }
+      ],
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-34bbf0b9",
+      "kind": "fine",
+      "signature": "34bbf0b95d39",
+      "courseId": "go-basics",
+      "chapterId": "ch4-closure",
+      "concept": "闭包(待消歧)",
+      "autoName": "go-basics / ch4-closure / 闭包(待消歧)",
+      "questionIds": [
+        "q07",
+        "q08"
+      ],
+      "representativeId": "q07",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-ca97fdef",
+      "kind": "fine",
+      "signature": "ca97fdefe91c",
+      "courseId": "go-basics",
+      "chapterId": "ch5-channel",
+      "concept": "措辞相似#q16",
+      "autoName": "go-basics / ch5-channel / 措辞相似#q16",
+      "questionIds": [
+        "q16"
+      ],
+      "representativeId": "q16",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-e45d9aa7",
+      "kind": "fine",
+      "signature": "e45d9aa7796d",
+      "courseId": "go-basics",
+      "chapterId": "ch5-channel",
+      "concept": "措辞相似#q14",
+      "autoName": "go-basics / ch5-channel / 措辞相似#q14",
+      "questionIds": [
+        "q14",
+        "q15"
+      ],
+      "representativeId": "q14",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-cd7d922c",
+      "kind": "fine",
+      "signature": "cd7d922c3ae0",
+      "courseId": "go-concurrency",
+      "chapterId": "ch5-channel",
+      "concept": "通道(待消歧)",
+      "autoName": "go-concurrency / ch5-channel / 通道(待消歧)",
+      "questionIds": [
+        "q09",
+        "q10"
+      ],
+      "representativeId": "q09",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-0b5da659",
+      "kind": "fine",
+      "signature": "0b5da6595c7e",
+      "courseId": "os-basics",
+      "chapterId": "ch2-memory",
+      "concept": "指针(待消歧)",
+      "autoName": "os-basics / ch2-memory / 指针(待消歧)",
+      "questionIds": [
+        "q06"
+      ],
+      "representativeId": "q06",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    },
+    {
+      "id": "fc-93cbac33",
+      "kind": "fine",
+      "signature": "93cbac3371cc",
+      "courseId": "os-basics",
+      "chapterId": "ch2-memory",
+      "concept": "进程(待消歧)",
+      "autoName": "os-basics / ch2-memory / 进程(待消歧)",
+      "questionIds": [
+        "q11",
+        "q12"
+      ],
+      "representativeId": "q11",
+      "representative": {
+        "rule": "highest_confidence_then_earliest",
+        "confidence": 0.4,
+        "detail": "本地 mock 概念置信度优先，同分取最早提问，再以 ID 兜底"
+      },
+      "createdAt": "2026-12-08T09:07:00+08:00",
+      "updatedAt": "2026-12-08T09:07:00+08:00"
+    }
+  ],
+  "manualNames": {
+    "550e1e7cb6f7": {
+      "name": "人工命名-fc-550e1e7c",
+      "clusterId": "fc-550e1e7c",
+      "namedAt": "2026-12-08T09:03:00+08:00"
+    },
+    "effa4cb68359": {
+      "name": "人工命名-fc-effa4cb6",
+      "clusterId": "fc-effa4cb6",
+      "namedAt": "2026-12-08T09:03:00+08:00"
+    }
+  },
+  "crossCourseLinks": [
+    {
+      "questionId": "q01",
+      "otherId": "q06",
+      "courseId": "go-basics",
+      "otherCourseId": "os-basics",
+      "score": 0.21428571428571427,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：指针地址与解引用 / 指针(待消歧)"
+    },
+    {
+      "questionId": "q01",
+      "otherId": "q09",
+      "courseId": "go-basics",
+      "otherCourseId": "go-concurrency",
+      "score": 0.21428571428571427,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：指针地址与解引用 / 通道(待消歧)"
+    },
+    {
+      "questionId": "q02",
+      "otherId": "q09",
+      "courseId": "go-basics",
+      "otherCourseId": "go-concurrency",
+      "score": 0.13157894736842105,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：接口(待消歧) / 通道(待消歧)"
+    },
+    {
+      "questionId": "q03",
+      "otherId": "q06",
+      "courseId": "go-basics",
+      "otherCourseId": "os-basics",
+      "score": 0.1891891891891892,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：指针地址与解引用 / 指针(待消歧)"
+    },
+    {
+      "questionId": "q07",
+      "otherId": "q09",
+      "courseId": "go-basics",
+      "otherCourseId": "go-concurrency",
+      "score": 0.13432835820895522,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：闭包(待消歧) / 通道(待消歧)"
+    },
+    {
+      "questionId": "q08",
+      "otherId": "q09",
+      "courseId": "go-basics",
+      "otherCourseId": "go-concurrency",
+      "score": 0.1375,
+      "reason": "跨课程措辞相似，仅作旁证；各自概念：闭包(待消歧) / 通道(待消歧)"
+    }
+  ],
+  "operations": [
+    {
+      "kind": "split_polysemy",
+      "at": "2026-12-08T09:02:00+08:00",
+      "actor": "teacher-li",
+      "detail": {
+        "created": [
+          "fc-effa4cb6",
+          "fc-550e1e7c"
+        ],
+        "parentId": "fc-1b57c5d8",
+        "unresolved": [
+          "q13"
+        ]
+      }
+    },
+    {
+      "kind": "rename",
+      "at": "2026-12-08T09:03:00+08:00",
+      "actor": "teacher-li",
+      "detail": {
+        "clusterId": "fc-effa4cb6",
+        "name": "人工命名-fc-effa4cb6",
+        "signature": "effa4cb68359"
+      }
+    },
+    {
+      "kind": "rename",
+      "at": "2026-12-08T09:03:00+08:00",
+      "actor": "teacher-li",
+      "detail": {
+        "clusterId": "fc-550e1e7c",
+        "name": "人工命名-fc-550e1e7c",
+        "signature": "550e1e7cb6f7"
+      }
+    },
+    {
+      "kind": "merge",
+      "at": "2026-12-08T09:04:00+08:00",
+      "actor": "teacher-li",
+      "detail": {
+        "absorbed": [
+          "fc-effa4cb6",
+          "fc-550e1e7c"
+        ],
+        "mergedId": "mc-bbd09830"
+      }
+    },
+    {
+      "kind": "split_merged",
+      "at": "2026-12-08T09:05:00+08:00",
+      "actor": "teacher-li",
+      "detail": {
+        "mergedId": "mc-bbd09830",
+        "restored": [
+          "fc-effa4cb6",
+          "fc-550e1e7c"
+        ]
+      }
+    },
+    {
+      "kind": "recluster",
+      "at": "2026-12-08T09:06:00+08:00",
+      "actor": "teacher-li",
+      "threshold": 0.6,
+      "detail": {
+        "oldThreshold": 0.35,
+        "trigger": "threshold-tighten"
+      }
+    },
+    {
+      "kind": "recluster",
+      "at": "2026-12-08T09:07:00+08:00",
+      "actor": "teacher-li",
+      "threshold": 0.35,
+      "detail": {
+        "oldThreshold": 0.6,
+        "trigger": "threshold-restore"
+      }
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-08T09:00:00+08:00",
+      "level": "info",
+      "message": "初始聚簇完成，共 8 个细簇"
+    },
+    {
+      "at": "2026-12-08T09:02:00+08:00",
+      "level": "info",
+      "message": "多义簇 fc-1b57c5d8 拆出 [fc-effa4cb6 fc-550e1e7c]，残留 1 条"
+    },
+    {
+      "at": "2026-12-08T09:03:00+08:00",
+      "level": "info",
+      "message": "人工命名 fc-effa4cb6 -\u003e 人工命名-fc-effa4cb6"
+    },
+    {
+      "at": "2026-12-08T09:03:00+08:00",
+      "level": "info",
+      "message": "人工命名 fc-550e1e7c -\u003e 人工命名-fc-550e1e7c"
+    },
+    {
+      "at": "2026-12-08T09:04:00+08:00",
+      "level": "info",
+      "message": "合并簇 mc-bbd09830 吸收 [fc-effa4cb6 fc-550e1e7c]"
+    },
+    {
+      "at": "2026-12-08T09:04:30+08:00",
+      "level": "warn",
+      "message": "跨课程合并被拦截：跨课程合并被拒绝：fc-0b5da659(os-basics) 与 mc-bbd09830(go-basics) 分属不同课程，跨课程相似只作旁证"
+    },
+    {
+      "at": "2026-12-08T09:05:00+08:00",
+      "level": "info",
+      "message": "合并簇 mc-bbd09830 拆回细组 [fc-effa4cb6 fc-550e1e7c]"
+    },
+    {
+      "at": "2026-12-08T09:05:00+08:00",
+      "level": "info",
+      "message": "合并簇 mc-bbd09830 已拆回 [fc-effa4cb6 fc-550e1e7c]"
+    },
+    {
+      "at": "2026-12-08T09:06:00+08:00",
+      "level": "info",
+      "message": "重跑聚簇，阈值 0.35 -\u003e 0.60"
+    },
+    {
+      "at": "2026-12-08T09:07:00+08:00",
+      "level": "info",
+      "message": "重跑聚簇，阈值 0.60 -\u003e 0.35"
+    },
+    {
+      "at": "2026-12-08T09:08:00+08:00",
+      "level": "info",
+      "message": "生成 6 条跨课程旁证（不参与聚簇）"
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-12-08T09:00:00+08:00",
+      "threshold": 0.35,
+      "trigger": "initial",
+      "clusters": 8
+    },
+    {
+      "at": "2026-12-08T09:06:00+08:00",
+      "threshold": 0.6,
+      "trigger": "threshold-tighten",
+      "clusters": 11,
+      "notes": "阈值收紧：措辞相似组合并减少，细组增多"
+    },
+    {
+      "at": "2026-12-08T09:07:00+08:00",
+      "threshold": 0.35,
+      "trigger": "threshold-restore",
+      "clusters": 10,
+      "notes": "阈值放宽：更多措辞相近问题归入同组"
+    }
+  ]
+}
