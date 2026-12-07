@@ -1,0 +1,4277 @@
+{
+  "schema_version": 1,
+  "id": "demo-group",
+  "name": "Group Project Contribution Evidence",
+  "created_at": "2026-12-01T09:00:00Z",
+  "updated_at": "2026-12-01T12:33:00Z",
+  "members": [
+    {
+      "id": "m-alice",
+      "name": "Alice",
+      "status": "active",
+      "joined_at": "2026-12-01T09:01:00Z"
+    },
+    {
+      "id": "m-bob",
+      "name": "Bob",
+      "status": "active",
+      "joined_at": "2026-12-01T09:03:00Z"
+    },
+    {
+      "id": "m-carol",
+      "name": "Carol",
+      "status": "left",
+      "joined_at": "2026-12-01T09:05:00Z",
+      "left_at": "2026-12-01T12:33:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-parser",
+      "title": "Parser implementation",
+      "assignee_id": "m-alice",
+      "participant_ids": [
+        "m-alice",
+        "m-bob"
+      ],
+      "status": "open",
+      "created_at": "2026-12-01T09:07:00Z"
+    },
+    {
+      "id": "t-api",
+      "title": "API integration",
+      "assignee_id": "m-bob",
+      "participant_ids": [
+        "m-alice",
+        "m-bob"
+      ],
+      "status": "open",
+      "created_at": "2026-12-01T09:11:00Z"
+    },
+    {
+      "id": "t-docs",
+      "title": "User documentation",
+      "assignee_id": "m-carol",
+      "participant_ids": [
+        "m-carol"
+      ],
+      "status": "needs_reassignment",
+      "created_at": "2026-12-01T09:15:00Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "mock-activity-0007",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "comment",
+      "occurred_at": "2026-11-28T09:21:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0031",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-28T09:27:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0014",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T10:12:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0006",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T14:46:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0051",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T14:58:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0054",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "comment",
+      "occurred_at": "2026-11-28T15:15:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0033",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-28T17:59:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0011",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "meeting",
+      "occurred_at": "2026-11-28T18:23:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0021",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T19:22:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0009",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "comment",
+      "occurred_at": "2026-11-28T22:16:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0001",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T22:20:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0020",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-28T23:06:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0018",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T00:59:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0042",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T05:44:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0029",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T06:24:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0023",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T09:14:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0046",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-29T09:28:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0041",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "meeting",
+      "occurred_at": "2026-11-29T10:17:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0040",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "meeting",
+      "occurred_at": "2026-11-29T11:35:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0028",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T12:08:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0043",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T14:39:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0022",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T15:04:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0050",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T15:57:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0030",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-29T16:05:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0010",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "meeting",
+      "occurred_at": "2026-11-29T17:59:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0013",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-29T20:05:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0036",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-29T23:10:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0008",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "comment",
+      "occurred_at": "2026-11-29T23:53:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0047",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "meeting",
+      "occurred_at": "2026-11-30T00:46:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0037",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-30T01:27:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0015",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T02:05:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0002",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T02:34:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0003",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T02:37:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0048",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T04:35:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0044",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T04:49:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0019",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T06:15:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0027",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T07:59:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0024",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T08:21:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0004",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T08:55:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0017",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T10:19:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0049",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T10:30:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0056",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "meeting",
+      "occurred_at": "2026-11-30T15:23:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0038",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "meeting",
+      "occurred_at": "2026-11-30T19:07:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0045",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-11-30T19:23:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-a3475b47"
+    },
+    {
+      "id": "mock-activity-0052",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T21:15:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0012",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T21:28:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0026",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T23:07:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0016",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-11-30T23:18:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0039",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "meeting",
+      "occurred_at": "2026-11-30T23:32:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0032",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-12-01T00:04:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0053",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "comment",
+      "occurred_at": "2026-12-01T01:52:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0034",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-12-01T02:25:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0055",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "meeting",
+      "occurred_at": "2026-12-01T03:23:00Z",
+      "summary": "anonymous meeting attendance record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-f29fd679"
+    },
+    {
+      "id": "mock-activity-0035",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "comment",
+      "occurred_at": "2026-12-01T04:08:00Z",
+      "summary": "anonymous review comment record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0025",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "commit",
+      "occurred_at": "2026-12-01T07:12:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    },
+    {
+      "id": "mock-activity-0005",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "commit",
+      "occurred_at": "2026-12-01T07:51:00Z",
+      "summary": "anonymous commit record",
+      "source": "local-mock",
+      "anonymous": true,
+      "anonymous_as": "anon-73105c54"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "out-parser-core",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "code",
+      "title": "Parser core",
+      "locator": "src/parser.go",
+      "impact": 1,
+      "status": "verified",
+      "origin": "manual",
+      "created_at": "2026-12-01T12:07:00Z"
+    },
+    {
+      "id": "out-api-glue",
+      "member_id": "m-alice",
+      "task_id": "t-api",
+      "kind": "code",
+      "title": "Integration glue",
+      "locator": "src/api_glue.go",
+      "impact": 1,
+      "status": "verified",
+      "origin": "manual",
+      "created_at": "2026-12-01T12:11:00Z"
+    },
+    {
+      "id": "out-api-design",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "design",
+      "title": "API contract and failure model",
+      "locator": "docs/api-design.md",
+      "impact": 4,
+      "status": "verified",
+      "origin": "manual",
+      "created_at": "2026-12-01T12:15:00Z"
+    },
+    {
+      "id": "out-api-code",
+      "member_id": "m-bob",
+      "task_id": "t-api",
+      "kind": "code",
+      "title": "API implementation",
+      "locator": "src/api.go",
+      "impact": 5,
+      "status": "verified",
+      "origin": "manual",
+      "created_at": "2026-12-01T12:19:00Z"
+    },
+    {
+      "id": "out-docs",
+      "member_id": "m-carol",
+      "task_id": "t-docs",
+      "kind": "document",
+      "title": "User guide",
+      "locator": "docs/user-guide.md",
+      "impact": 3,
+      "status": "verified",
+      "origin": "manual",
+      "created_at": "2026-12-01T12:23:00Z"
+    },
+    {
+      "id": "appeal-appeal-alice-01-001",
+      "member_id": "m-alice",
+      "task_id": "t-parser",
+      "kind": "test",
+      "title": "Compatibility test matrix",
+      "locator": "tests/compatibility_test.go",
+      "description": "Covers formats omitted from the initial evidence graph.",
+      "impact": 4,
+      "status": "verified",
+      "origin": "appeal_material",
+      "appeal_id": "appeal-alice-01",
+      "material_id": "material-001",
+      "created_at": "2026-12-01T12:29:00Z",
+      "reviewed_at": "2026-12-01T12:31:00Z"
+    }
+  ],
+  "graph": {
+    "compiled_at": "2026-12-01T12:33:00Z",
+    "tasks": {
+      "t-api": {
+        "task_id": "t-api",
+        "revision": 40,
+        "recalculated_at": "2026-12-01T12:20:00Z",
+        "reason": "output_added:out-api-code",
+        "nodes": [
+          {
+            "id": "activity:mock-activity-0012",
+            "kind": "activity",
+            "ref_id": "mock-activity-0012",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T21:28:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0013",
+            "kind": "activity",
+            "ref_id": "mock-activity-0013",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T20:05:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0014",
+            "kind": "activity",
+            "ref_id": "mock-activity-0014",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T10:12:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0015",
+            "kind": "activity",
+            "ref_id": "mock-activity-0015",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T02:05:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0016",
+            "kind": "activity",
+            "ref_id": "mock-activity-0016",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T23:18:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0017",
+            "kind": "activity",
+            "ref_id": "mock-activity-0017",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T10:19:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0018",
+            "kind": "activity",
+            "ref_id": "mock-activity-0018",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T00:59:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0019",
+            "kind": "activity",
+            "ref_id": "mock-activity-0019",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T06:15:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0020",
+            "kind": "activity",
+            "ref_id": "mock-activity-0020",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T23:06:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0021",
+            "kind": "activity",
+            "ref_id": "mock-activity-0021",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T19:22:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0022",
+            "kind": "activity",
+            "ref_id": "mock-activity-0022",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T15:04:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0023",
+            "kind": "activity",
+            "ref_id": "mock-activity-0023",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T09:14:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0024",
+            "kind": "activity",
+            "ref_id": "mock-activity-0024",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T08:21:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0025",
+            "kind": "activity",
+            "ref_id": "mock-activity-0025",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-12-01T07:12:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0026",
+            "kind": "activity",
+            "ref_id": "mock-activity-0026",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T23:07:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0027",
+            "kind": "activity",
+            "ref_id": "mock-activity-0027",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T07:59:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0028",
+            "kind": "activity",
+            "ref_id": "mock-activity-0028",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T12:08:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0029",
+            "kind": "activity",
+            "ref_id": "mock-activity-0029",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T06:24:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0030",
+            "kind": "activity",
+            "ref_id": "mock-activity-0030",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-29T16:05:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0031",
+            "kind": "activity",
+            "ref_id": "mock-activity-0031",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-28T09:27:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0032",
+            "kind": "activity",
+            "ref_id": "mock-activity-0032",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-12-01T00:04:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0033",
+            "kind": "activity",
+            "ref_id": "mock-activity-0033",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-28T17:59:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0034",
+            "kind": "activity",
+            "ref_id": "mock-activity-0034",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-12-01T02:25:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0035",
+            "kind": "activity",
+            "ref_id": "mock-activity-0035",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-12-01T04:08:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0036",
+            "kind": "activity",
+            "ref_id": "mock-activity-0036",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-29T23:10:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0037",
+            "kind": "activity",
+            "ref_id": "mock-activity-0037",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-30T01:27:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0038",
+            "kind": "activity",
+            "ref_id": "mock-activity-0038",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-30T19:07:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0039",
+            "kind": "activity",
+            "ref_id": "mock-activity-0039",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-30T23:32:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0040",
+            "kind": "activity",
+            "ref_id": "mock-activity-0040",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-29T11:35:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0041",
+            "kind": "activity",
+            "ref_id": "mock-activity-0041",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-29T10:17:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0042",
+            "kind": "activity",
+            "ref_id": "mock-activity-0042",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T05:44:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0043",
+            "kind": "activity",
+            "ref_id": "mock-activity-0043",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T14:39:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0044",
+            "kind": "activity",
+            "ref_id": "mock-activity-0044",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T04:49:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0045",
+            "kind": "activity",
+            "ref_id": "mock-activity-0045",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "comment",
+              "occurred_at": "2026-11-30T19:23:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0046",
+            "kind": "activity",
+            "ref_id": "mock-activity-0046",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "comment",
+              "occurred_at": "2026-11-29T09:28:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0047",
+            "kind": "activity",
+            "ref_id": "mock-activity-0047",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-a3475b47",
+              "kind": "meeting",
+              "occurred_at": "2026-11-30T00:46:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "member:m-alice",
+            "kind": "member",
+            "ref_id": "m-alice",
+            "label": "Alice",
+            "fields": {
+              "status": "active"
+            }
+          },
+          {
+            "id": "member:m-bob",
+            "kind": "member",
+            "ref_id": "m-bob",
+            "label": "Bob",
+            "fields": {
+              "status": "active"
+            }
+          },
+          {
+            "id": "evidence:out-api-code",
+            "kind": "output_evidence",
+            "ref_id": "out-api-code",
+            "label": "API implementation",
+            "fields": {
+              "appeal_id": "",
+              "impact": "5",
+              "kind": "code",
+              "locator": "src/api.go",
+              "material_id": "",
+              "origin": "manual",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "evidence:out-api-design",
+            "kind": "output_evidence",
+            "ref_id": "out-api-design",
+            "label": "API contract and failure model",
+            "fields": {
+              "appeal_id": "",
+              "impact": "4",
+              "kind": "design",
+              "locator": "docs/api-design.md",
+              "material_id": "",
+              "origin": "manual",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "evidence:out-api-glue",
+            "kind": "output_evidence",
+            "ref_id": "out-api-glue",
+            "label": "Integration glue",
+            "fields": {
+              "appeal_id": "",
+              "impact": "1",
+              "kind": "code",
+              "locator": "src/api_glue.go",
+              "material_id": "",
+              "origin": "manual",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "task:t-api",
+            "kind": "task",
+            "ref_id": "t-api",
+            "label": "API integration",
+            "fields": {
+              "status": "open"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge:activity:mock-activity-0012:task:t-api",
+            "from": "activity:mock-activity-0012",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0012",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0013:task:t-api",
+            "from": "activity:mock-activity-0013",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0013",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0014:task:t-api",
+            "from": "activity:mock-activity-0014",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0014",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0015:task:t-api",
+            "from": "activity:mock-activity-0015",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0015",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0016:task:t-api",
+            "from": "activity:mock-activity-0016",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0016",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0017:task:t-api",
+            "from": "activity:mock-activity-0017",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0017",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0018:task:t-api",
+            "from": "activity:mock-activity-0018",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0018",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0019:task:t-api",
+            "from": "activity:mock-activity-0019",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0019",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0020:task:t-api",
+            "from": "activity:mock-activity-0020",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0020",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0021:task:t-api",
+            "from": "activity:mock-activity-0021",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0021",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0022:task:t-api",
+            "from": "activity:mock-activity-0022",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0022",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0023:task:t-api",
+            "from": "activity:mock-activity-0023",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0023",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0024:task:t-api",
+            "from": "activity:mock-activity-0024",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0024",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0025:task:t-api",
+            "from": "activity:mock-activity-0025",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0025",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0026:task:t-api",
+            "from": "activity:mock-activity-0026",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0026",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0027:task:t-api",
+            "from": "activity:mock-activity-0027",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0027",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0028:task:t-api",
+            "from": "activity:mock-activity-0028",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0028",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0029:task:t-api",
+            "from": "activity:mock-activity-0029",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0029",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0030:task:t-api",
+            "from": "activity:mock-activity-0030",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0030",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0031:task:t-api",
+            "from": "activity:mock-activity-0031",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0031",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0032:task:t-api",
+            "from": "activity:mock-activity-0032",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0032",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0033:task:t-api",
+            "from": "activity:mock-activity-0033",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0033",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0034:task:t-api",
+            "from": "activity:mock-activity-0034",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0034",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0035:task:t-api",
+            "from": "activity:mock-activity-0035",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0035",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0036:task:t-api",
+            "from": "activity:mock-activity-0036",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0036",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0037:task:t-api",
+            "from": "activity:mock-activity-0037",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0037",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0038:task:t-api",
+            "from": "activity:mock-activity-0038",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0038",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0039:task:t-api",
+            "from": "activity:mock-activity-0039",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0039",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0040:task:t-api",
+            "from": "activity:mock-activity-0040",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0040",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0041:task:t-api",
+            "from": "activity:mock-activity-0041",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0041",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0042:task:t-api",
+            "from": "activity:mock-activity-0042",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0042",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0043:task:t-api",
+            "from": "activity:mock-activity-0043",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0043",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0044:task:t-api",
+            "from": "activity:mock-activity-0044",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0044",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0045:task:t-api",
+            "from": "activity:mock-activity-0045",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0045",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0046:task:t-api",
+            "from": "activity:mock-activity-0046",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0046",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0047:task:t-api",
+            "from": "activity:mock-activity-0047",
+            "to": "task:t-api",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0047",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:evidence:out-api-code:task:t-api",
+            "from": "evidence:out-api-code",
+            "to": "task:t-api",
+            "kind": "output_on_task",
+            "evidence_id": "out-api-code",
+            "source": "manual"
+          },
+          {
+            "id": "edge:evidence:out-api-design:task:t-api",
+            "from": "evidence:out-api-design",
+            "to": "task:t-api",
+            "kind": "output_on_task",
+            "evidence_id": "out-api-design",
+            "source": "manual"
+          },
+          {
+            "id": "edge:evidence:out-api-glue:task:t-api",
+            "from": "evidence:out-api-glue",
+            "to": "task:t-api",
+            "kind": "output_on_task",
+            "evidence_id": "out-api-glue",
+            "source": "manual"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0012",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0012",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0012",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0013",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0013",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0013",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0014",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0014",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0014",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0015",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0015",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0015",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0016",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0016",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0016",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0017",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0017",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0017",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0018",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0018",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0018",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0019",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0019",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0019",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0020",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0020",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0020",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0021",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0021",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0021",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0022",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0022",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0022",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0023",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0023",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0023",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0024",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0024",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0024",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0025",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0025",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0025",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0026",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0026",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0026",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0027",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0027",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0027",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0028",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0028",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0028",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0029",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0029",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0029",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0030",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0030",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0030",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0031",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0031",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0031",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0032",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0032",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0032",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0033",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0033",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0033",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0034",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0034",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0034",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0035",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0035",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0035",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0036",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0036",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0036",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0037",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0037",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0037",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0038",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0038",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0038",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0039",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0039",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0039",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0040",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0040",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0040",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0041",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0041",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0041",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:evidence:out-api-glue",
+            "from": "member:m-alice",
+            "to": "evidence:out-api-glue",
+            "kind": "produced_output",
+            "evidence_id": "out-api-glue",
+            "source": "manual"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0042",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0042",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0042",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0043",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0043",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0043",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0044",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0044",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0044",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0045",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0045",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0045",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0046",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0046",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0046",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:activity:mock-activity-0047",
+            "from": "member:m-bob",
+            "to": "activity:mock-activity-0047",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0047",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-bob:evidence:out-api-code",
+            "from": "member:m-bob",
+            "to": "evidence:out-api-code",
+            "kind": "produced_output",
+            "evidence_id": "out-api-code",
+            "source": "manual"
+          },
+          {
+            "id": "edge:member:m-bob:evidence:out-api-design",
+            "from": "member:m-bob",
+            "to": "evidence:out-api-design",
+            "kind": "produced_output",
+            "evidence_id": "out-api-design",
+            "source": "manual"
+          },
+          {
+            "id": "edge:task:t-api:assignee:m-bob",
+            "from": "member:m-bob",
+            "to": "task:t-api",
+            "kind": "assigned_to_task",
+            "source": "task_assignment"
+          },
+          {
+            "id": "edge:task:t-api:participant:m-alice",
+            "from": "member:m-alice",
+            "to": "task:t-api",
+            "kind": "assigned_to_task",
+            "source": "task_participant"
+          },
+          {
+            "id": "edge:task:t-api:participant:m-bob",
+            "from": "member:m-bob",
+            "to": "task:t-api",
+            "kind": "assigned_to_task",
+            "source": "task_participant"
+          }
+        ],
+        "contributions": [
+          {
+            "member_id": "m-alice",
+            "member_name": "Alice",
+            "departed": false,
+            "visible_activity": {
+              "commits": 18,
+              "comments": 8,
+              "meetings": 4,
+              "total": 30
+            },
+            "actual_output": {
+              "proposed": 0,
+              "verified": 1,
+              "rejected": 0,
+              "verified_impact": 1
+            },
+            "evidence": [
+              {
+                "evidence_id": "out-api-glue",
+                "kind": "code",
+                "title": "Integration glue",
+                "locator": "src/api_glue.go",
+                "status": "verified",
+                "impact": 1,
+                "origin": "manual"
+              }
+            ]
+          },
+          {
+            "member_id": "m-bob",
+            "member_name": "Bob",
+            "departed": false,
+            "visible_activity": {
+              "commits": 3,
+              "comments": 2,
+              "meetings": 1,
+              "total": 6
+            },
+            "actual_output": {
+              "proposed": 0,
+              "verified": 2,
+              "rejected": 0,
+              "verified_impact": 9
+            },
+            "evidence": [
+              {
+                "evidence_id": "out-api-code",
+                "kind": "code",
+                "title": "API implementation",
+                "locator": "src/api.go",
+                "status": "verified",
+                "impact": 5,
+                "origin": "manual"
+              },
+              {
+                "evidence_id": "out-api-design",
+                "kind": "design",
+                "title": "API contract and failure model",
+                "locator": "docs/api-design.md",
+                "status": "verified",
+                "impact": 4,
+                "origin": "manual"
+              }
+            ]
+          }
+        ]
+      },
+      "t-docs": {
+        "task_id": "t-docs",
+        "revision": 12,
+        "recalculated_at": "2026-12-01T12:33:00Z",
+        "reason": "member_left:m-carol",
+        "nodes": [
+          {
+            "id": "activity:mock-activity-0048",
+            "kind": "activity",
+            "ref_id": "mock-activity-0048",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T04:35:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0049",
+            "kind": "activity",
+            "ref_id": "mock-activity-0049",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T10:30:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0050",
+            "kind": "activity",
+            "ref_id": "mock-activity-0050",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "commit",
+              "occurred_at": "2026-11-29T15:57:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0051",
+            "kind": "activity",
+            "ref_id": "mock-activity-0051",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T14:58:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0052",
+            "kind": "activity",
+            "ref_id": "mock-activity-0052",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T21:15:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0053",
+            "kind": "activity",
+            "ref_id": "mock-activity-0053",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "comment",
+              "occurred_at": "2026-12-01T01:52:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0054",
+            "kind": "activity",
+            "ref_id": "mock-activity-0054",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "comment",
+              "occurred_at": "2026-11-28T15:15:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0055",
+            "kind": "activity",
+            "ref_id": "mock-activity-0055",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "meeting",
+              "occurred_at": "2026-12-01T03:23:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0056",
+            "kind": "activity",
+            "ref_id": "mock-activity-0056",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-f29fd679",
+              "kind": "meeting",
+              "occurred_at": "2026-11-30T15:23:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "member:m-carol",
+            "kind": "member",
+            "ref_id": "m-carol",
+            "label": "Carol",
+            "fields": {
+              "status": "left"
+            }
+          },
+          {
+            "id": "evidence:out-docs",
+            "kind": "output_evidence",
+            "ref_id": "out-docs",
+            "label": "User guide",
+            "fields": {
+              "appeal_id": "",
+              "impact": "3",
+              "kind": "document",
+              "locator": "docs/user-guide.md",
+              "material_id": "",
+              "origin": "manual",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "task:t-docs",
+            "kind": "task",
+            "ref_id": "t-docs",
+            "label": "User documentation",
+            "fields": {
+              "status": "needs_reassignment"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge:activity:mock-activity-0048:task:t-docs",
+            "from": "activity:mock-activity-0048",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0048",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0049:task:t-docs",
+            "from": "activity:mock-activity-0049",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0049",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0050:task:t-docs",
+            "from": "activity:mock-activity-0050",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0050",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0051:task:t-docs",
+            "from": "activity:mock-activity-0051",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0051",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0052:task:t-docs",
+            "from": "activity:mock-activity-0052",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0052",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0053:task:t-docs",
+            "from": "activity:mock-activity-0053",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0053",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0054:task:t-docs",
+            "from": "activity:mock-activity-0054",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0054",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0055:task:t-docs",
+            "from": "activity:mock-activity-0055",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0055",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0056:task:t-docs",
+            "from": "activity:mock-activity-0056",
+            "to": "task:t-docs",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0056",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:evidence:out-docs:task:t-docs",
+            "from": "evidence:out-docs",
+            "to": "task:t-docs",
+            "kind": "output_on_task",
+            "evidence_id": "out-docs",
+            "source": "manual"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0048",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0048",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0048",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0049",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0049",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0049",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0050",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0050",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0050",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0051",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0051",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0051",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0052",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0052",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0052",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0053",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0053",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0053",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0054",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0054",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0054",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0055",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0055",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0055",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:activity:mock-activity-0056",
+            "from": "member:m-carol",
+            "to": "activity:mock-activity-0056",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0056",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-carol:departed:t-docs",
+            "from": "member:m-carol",
+            "to": "task:t-docs",
+            "kind": "member_left_task",
+            "source": "member_departure"
+          },
+          {
+            "id": "edge:member:m-carol:evidence:out-docs",
+            "from": "member:m-carol",
+            "to": "evidence:out-docs",
+            "kind": "produced_output",
+            "evidence_id": "out-docs",
+            "source": "manual"
+          },
+          {
+            "id": "edge:task:t-docs:assignee:m-carol",
+            "from": "member:m-carol",
+            "to": "task:t-docs",
+            "kind": "assigned_to_task",
+            "source": "task_assignment"
+          },
+          {
+            "id": "edge:task:t-docs:participant:m-carol",
+            "from": "member:m-carol",
+            "to": "task:t-docs",
+            "kind": "assigned_to_task",
+            "source": "task_participant"
+          }
+        ],
+        "contributions": [
+          {
+            "member_id": "m-carol",
+            "member_name": "Carol",
+            "departed": true,
+            "visible_activity": {
+              "commits": 5,
+              "comments": 2,
+              "meetings": 2,
+              "total": 9
+            },
+            "actual_output": {
+              "proposed": 0,
+              "verified": 1,
+              "rejected": 0,
+              "verified_impact": 3
+            },
+            "evidence": [
+              {
+                "evidence_id": "out-docs",
+                "kind": "document",
+                "title": "User guide",
+                "locator": "docs/user-guide.md",
+                "status": "verified",
+                "impact": 3,
+                "origin": "manual"
+              }
+            ]
+          }
+        ]
+      },
+      "t-parser": {
+        "task_id": "t-parser",
+        "revision": 15,
+        "recalculated_at": "2026-12-01T12:31:00Z",
+        "reason": "adjudication:adjudication-01",
+        "nodes": [
+          {
+            "id": "activity:mock-activity-0001",
+            "kind": "activity",
+            "ref_id": "mock-activity-0001",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T22:20:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0002",
+            "kind": "activity",
+            "ref_id": "mock-activity-0002",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T02:34:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0003",
+            "kind": "activity",
+            "ref_id": "mock-activity-0003",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T02:37:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0004",
+            "kind": "activity",
+            "ref_id": "mock-activity-0004",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-30T08:55:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0005",
+            "kind": "activity",
+            "ref_id": "mock-activity-0005",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-12-01T07:51:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0006",
+            "kind": "activity",
+            "ref_id": "mock-activity-0006",
+            "label": "anonymous commit record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "commit",
+              "occurred_at": "2026-11-28T14:46:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0007",
+            "kind": "activity",
+            "ref_id": "mock-activity-0007",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-28T09:21:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0008",
+            "kind": "activity",
+            "ref_id": "mock-activity-0008",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-29T23:53:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0009",
+            "kind": "activity",
+            "ref_id": "mock-activity-0009",
+            "label": "anonymous review comment record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "comment",
+              "occurred_at": "2026-11-28T22:16:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0010",
+            "kind": "activity",
+            "ref_id": "mock-activity-0010",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-29T17:59:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "activity:mock-activity-0011",
+            "kind": "activity",
+            "ref_id": "mock-activity-0011",
+            "label": "anonymous meeting attendance record",
+            "fields": {
+              "anonymous": "true",
+              "anonymous_as": "anon-73105c54",
+              "kind": "meeting",
+              "occurred_at": "2026-11-28T18:23:00Z",
+              "source": "local-mock",
+              "visible_activity": "true"
+            }
+          },
+          {
+            "id": "member:m-alice",
+            "kind": "member",
+            "ref_id": "m-alice",
+            "label": "Alice",
+            "fields": {
+              "status": "active"
+            }
+          },
+          {
+            "id": "member:m-bob",
+            "kind": "member",
+            "ref_id": "m-bob",
+            "label": "Bob",
+            "fields": {
+              "status": "active"
+            }
+          },
+          {
+            "id": "evidence:appeal-appeal-alice-01-001",
+            "kind": "output_evidence",
+            "ref_id": "appeal-appeal-alice-01-001",
+            "label": "Compatibility test matrix",
+            "fields": {
+              "appeal_id": "appeal-alice-01",
+              "impact": "4",
+              "kind": "test",
+              "locator": "tests/compatibility_test.go",
+              "material_id": "material-001",
+              "origin": "appeal_material",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "evidence:out-parser-core",
+            "kind": "output_evidence",
+            "ref_id": "out-parser-core",
+            "label": "Parser core",
+            "fields": {
+              "appeal_id": "",
+              "impact": "1",
+              "kind": "code",
+              "locator": "src/parser.go",
+              "material_id": "",
+              "origin": "manual",
+              "status": "verified"
+            }
+          },
+          {
+            "id": "task:t-parser",
+            "kind": "task",
+            "ref_id": "t-parser",
+            "label": "Parser implementation",
+            "fields": {
+              "status": "open"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge:activity:mock-activity-0001:task:t-parser",
+            "from": "activity:mock-activity-0001",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0001",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0002:task:t-parser",
+            "from": "activity:mock-activity-0002",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0002",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0003:task:t-parser",
+            "from": "activity:mock-activity-0003",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0003",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0004:task:t-parser",
+            "from": "activity:mock-activity-0004",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0004",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0005:task:t-parser",
+            "from": "activity:mock-activity-0005",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0005",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0006:task:t-parser",
+            "from": "activity:mock-activity-0006",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0006",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0007:task:t-parser",
+            "from": "activity:mock-activity-0007",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0007",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0008:task:t-parser",
+            "from": "activity:mock-activity-0008",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0008",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0009:task:t-parser",
+            "from": "activity:mock-activity-0009",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0009",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0010:task:t-parser",
+            "from": "activity:mock-activity-0010",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0010",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:activity:mock-activity-0011:task:t-parser",
+            "from": "activity:mock-activity-0011",
+            "to": "task:t-parser",
+            "kind": "activity_on_task",
+            "activity_id": "mock-activity-0011",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:evidence:appeal-appeal-alice-01-001:task:t-parser",
+            "from": "evidence:appeal-appeal-alice-01-001",
+            "to": "task:t-parser",
+            "kind": "output_on_task",
+            "evidence_id": "appeal-appeal-alice-01-001",
+            "source": "appeal_material"
+          },
+          {
+            "id": "edge:evidence:out-parser-core:task:t-parser",
+            "from": "evidence:out-parser-core",
+            "to": "task:t-parser",
+            "kind": "output_on_task",
+            "evidence_id": "out-parser-core",
+            "source": "manual"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0001",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0001",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0001",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0002",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0002",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0002",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0003",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0003",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0003",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0004",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0004",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0004",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0005",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0005",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0005",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0006",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0006",
+            "kind": "performed_commit",
+            "activity_id": "mock-activity-0006",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0007",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0007",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0007",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0008",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0008",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0008",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0009",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0009",
+            "kind": "performed_comment",
+            "activity_id": "mock-activity-0009",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0010",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0010",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0010",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:activity:mock-activity-0011",
+            "from": "member:m-alice",
+            "to": "activity:mock-activity-0011",
+            "kind": "performed_meeting",
+            "activity_id": "mock-activity-0011",
+            "source": "local-mock"
+          },
+          {
+            "id": "edge:member:m-alice:evidence:appeal-appeal-alice-01-001",
+            "from": "member:m-alice",
+            "to": "evidence:appeal-appeal-alice-01-001",
+            "kind": "produced_output",
+            "evidence_id": "appeal-appeal-alice-01-001",
+            "source": "appeal_material"
+          },
+          {
+            "id": "edge:member:m-alice:evidence:out-parser-core",
+            "from": "member:m-alice",
+            "to": "evidence:out-parser-core",
+            "kind": "produced_output",
+            "evidence_id": "out-parser-core",
+            "source": "manual"
+          },
+          {
+            "id": "edge:task:t-parser:assignee:m-alice",
+            "from": "member:m-alice",
+            "to": "task:t-parser",
+            "kind": "assigned_to_task",
+            "source": "task_assignment"
+          },
+          {
+            "id": "edge:task:t-parser:participant:m-alice",
+            "from": "member:m-alice",
+            "to": "task:t-parser",
+            "kind": "assigned_to_task",
+            "source": "task_participant"
+          },
+          {
+            "id": "edge:task:t-parser:participant:m-bob",
+            "from": "member:m-bob",
+            "to": "task:t-parser",
+            "kind": "assigned_to_task",
+            "source": "task_participant"
+          }
+        ],
+        "contributions": [
+          {
+            "member_id": "m-alice",
+            "member_name": "Alice",
+            "departed": false,
+            "visible_activity": {
+              "commits": 6,
+              "comments": 3,
+              "meetings": 2,
+              "total": 11
+            },
+            "actual_output": {
+              "proposed": 0,
+              "verified": 2,
+              "rejected": 0,
+              "verified_impact": 5
+            },
+            "evidence": [
+              {
+                "evidence_id": "appeal-appeal-alice-01-001",
+                "kind": "test",
+                "title": "Compatibility test matrix",
+                "locator": "tests/compatibility_test.go",
+                "status": "verified",
+                "impact": 4,
+                "origin": "appeal_material"
+              },
+              {
+                "evidence_id": "out-parser-core",
+                "kind": "code",
+                "title": "Parser core",
+                "locator": "src/parser.go",
+                "status": "verified",
+                "impact": 1,
+                "origin": "manual"
+              }
+            ]
+          },
+          {
+            "member_id": "m-bob",
+            "member_name": "Bob",
+            "departed": false,
+            "visible_activity": {
+              "commits": 0,
+              "comments": 0,
+              "meetings": 0,
+              "total": 0
+            },
+            "actual_output": {
+              "proposed": 0,
+              "verified": 0,
+              "rejected": 0,
+              "verified_impact": 0
+            },
+            "evidence": []
+          }
+        ]
+      }
+    }
+  },
+  "appeals": [
+    {
+      "id": "appeal-alice-01",
+      "member_id": "m-alice",
+      "statement": "The parser work also covered compatibility checks that were not linked in the original record.",
+      "status": "accepted",
+      "task_ids": [
+        "t-parser"
+      ],
+      "materials": [
+        {
+          "id": "material-001",
+          "task_id": "t-parser",
+          "kind": "test",
+          "title": "Compatibility test matrix",
+          "locator": "tests/compatibility_test.go",
+          "description": "Covers formats omitted from the initial evidence graph.",
+          "impact": 4,
+          "status": "verified",
+          "output_evidence_id": "appeal-appeal-alice-01-001",
+          "submitted_at": "2026-12-01T12:29:00Z"
+        }
+      ],
+      "created_at": "2026-12-01T12:27:00Z",
+      "updated_at": "2026-12-01T12:31:00Z",
+      "last_adjudication_id": "adjudication-01"
+    }
+  ],
+  "adjudications": [
+    {
+      "id": "adjudication-01",
+      "appeal_id": "appeal-alice-01",
+      "reviewer": "human-reviewer",
+      "decision": "accepted",
+      "notes": "The linked test matrix was inspected and accepted.",
+      "rulings": [
+        {
+          "material_id": "material-001",
+          "task_id": "t-parser",
+          "evidence_id": "appeal-appeal-alice-01-001",
+          "outcome": "verified",
+          "impact": 4,
+          "reason": "verified against compatibility matrix"
+        }
+      ],
+      "original_graphs": {
+        "t-parser": {
+          "task_id": "t-parser",
+          "revision": 14,
+          "recalculated_at": "2026-12-01T12:29:00Z",
+          "reason": "appeal_material:material-001",
+          "nodes": [
+            {
+              "id": "activity:mock-activity-0001",
+              "kind": "activity",
+              "ref_id": "mock-activity-0001",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-11-28T22:20:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0002",
+              "kind": "activity",
+              "ref_id": "mock-activity-0002",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-11-30T02:34:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0003",
+              "kind": "activity",
+              "ref_id": "mock-activity-0003",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-11-30T02:37:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0004",
+              "kind": "activity",
+              "ref_id": "mock-activity-0004",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-11-30T08:55:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0005",
+              "kind": "activity",
+              "ref_id": "mock-activity-0005",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-12-01T07:51:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0006",
+              "kind": "activity",
+              "ref_id": "mock-activity-0006",
+              "label": "anonymous commit record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "commit",
+                "occurred_at": "2026-11-28T14:46:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0007",
+              "kind": "activity",
+              "ref_id": "mock-activity-0007",
+              "label": "anonymous review comment record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "comment",
+                "occurred_at": "2026-11-28T09:21:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0008",
+              "kind": "activity",
+              "ref_id": "mock-activity-0008",
+              "label": "anonymous review comment record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "comment",
+                "occurred_at": "2026-11-29T23:53:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0009",
+              "kind": "activity",
+              "ref_id": "mock-activity-0009",
+              "label": "anonymous review comment record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "comment",
+                "occurred_at": "2026-11-28T22:16:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0010",
+              "kind": "activity",
+              "ref_id": "mock-activity-0010",
+              "label": "anonymous meeting attendance record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "meeting",
+                "occurred_at": "2026-11-29T17:59:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "activity:mock-activity-0011",
+              "kind": "activity",
+              "ref_id": "mock-activity-0011",
+              "label": "anonymous meeting attendance record",
+              "fields": {
+                "anonymous": "true",
+                "anonymous_as": "anon-73105c54",
+                "kind": "meeting",
+                "occurred_at": "2026-11-28T18:23:00Z",
+                "source": "local-mock",
+                "visible_activity": "true"
+              }
+            },
+            {
+              "id": "member:m-alice",
+              "kind": "member",
+              "ref_id": "m-alice",
+              "label": "Alice",
+              "fields": {
+                "status": "active"
+              }
+            },
+            {
+              "id": "member:m-bob",
+              "kind": "member",
+              "ref_id": "m-bob",
+              "label": "Bob",
+              "fields": {
+                "status": "active"
+              }
+            },
+            {
+              "id": "evidence:appeal-appeal-alice-01-001",
+              "kind": "output_evidence",
+              "ref_id": "appeal-appeal-alice-01-001",
+              "label": "Compatibility test matrix",
+              "fields": {
+                "appeal_id": "appeal-alice-01",
+                "impact": "4",
+                "kind": "test",
+                "locator": "tests/compatibility_test.go",
+                "material_id": "material-001",
+                "origin": "appeal_material",
+                "status": "proposed"
+              }
+            },
+            {
+              "id": "evidence:out-parser-core",
+              "kind": "output_evidence",
+              "ref_id": "out-parser-core",
+              "label": "Parser core",
+              "fields": {
+                "appeal_id": "",
+                "impact": "1",
+                "kind": "code",
+                "locator": "src/parser.go",
+                "material_id": "",
+                "origin": "manual",
+                "status": "verified"
+              }
+            },
+            {
+              "id": "task:t-parser",
+              "kind": "task",
+              "ref_id": "t-parser",
+              "label": "Parser implementation",
+              "fields": {
+                "status": "open"
+              }
+            }
+          ],
+          "edges": [
+            {
+              "id": "edge:activity:mock-activity-0001:task:t-parser",
+              "from": "activity:mock-activity-0001",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0001",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0002:task:t-parser",
+              "from": "activity:mock-activity-0002",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0002",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0003:task:t-parser",
+              "from": "activity:mock-activity-0003",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0003",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0004:task:t-parser",
+              "from": "activity:mock-activity-0004",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0004",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0005:task:t-parser",
+              "from": "activity:mock-activity-0005",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0005",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0006:task:t-parser",
+              "from": "activity:mock-activity-0006",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0006",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0007:task:t-parser",
+              "from": "activity:mock-activity-0007",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0007",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0008:task:t-parser",
+              "from": "activity:mock-activity-0008",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0008",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0009:task:t-parser",
+              "from": "activity:mock-activity-0009",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0009",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0010:task:t-parser",
+              "from": "activity:mock-activity-0010",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0010",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:activity:mock-activity-0011:task:t-parser",
+              "from": "activity:mock-activity-0011",
+              "to": "task:t-parser",
+              "kind": "activity_on_task",
+              "activity_id": "mock-activity-0011",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:evidence:appeal-appeal-alice-01-001:task:t-parser",
+              "from": "evidence:appeal-appeal-alice-01-001",
+              "to": "task:t-parser",
+              "kind": "output_on_task",
+              "evidence_id": "appeal-appeal-alice-01-001",
+              "source": "appeal_material"
+            },
+            {
+              "id": "edge:evidence:out-parser-core:task:t-parser",
+              "from": "evidence:out-parser-core",
+              "to": "task:t-parser",
+              "kind": "output_on_task",
+              "evidence_id": "out-parser-core",
+              "source": "manual"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0001",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0001",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0001",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0002",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0002",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0002",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0003",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0003",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0003",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0004",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0004",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0004",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0005",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0005",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0005",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0006",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0006",
+              "kind": "performed_commit",
+              "activity_id": "mock-activity-0006",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0007",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0007",
+              "kind": "performed_comment",
+              "activity_id": "mock-activity-0007",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0008",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0008",
+              "kind": "performed_comment",
+              "activity_id": "mock-activity-0008",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0009",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0009",
+              "kind": "performed_comment",
+              "activity_id": "mock-activity-0009",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0010",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0010",
+              "kind": "performed_meeting",
+              "activity_id": "mock-activity-0010",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:activity:mock-activity-0011",
+              "from": "member:m-alice",
+              "to": "activity:mock-activity-0011",
+              "kind": "performed_meeting",
+              "activity_id": "mock-activity-0011",
+              "source": "local-mock"
+            },
+            {
+              "id": "edge:member:m-alice:evidence:appeal-appeal-alice-01-001",
+              "from": "member:m-alice",
+              "to": "evidence:appeal-appeal-alice-01-001",
+              "kind": "produced_output",
+              "evidence_id": "appeal-appeal-alice-01-001",
+              "source": "appeal_material"
+            },
+            {
+              "id": "edge:member:m-alice:evidence:out-parser-core",
+              "from": "member:m-alice",
+              "to": "evidence:out-parser-core",
+              "kind": "produced_output",
+              "evidence_id": "out-parser-core",
+              "source": "manual"
+            },
+            {
+              "id": "edge:task:t-parser:assignee:m-alice",
+              "from": "member:m-alice",
+              "to": "task:t-parser",
+              "kind": "assigned_to_task",
+              "source": "task_assignment"
+            },
+            {
+              "id": "edge:task:t-parser:participant:m-alice",
+              "from": "member:m-alice",
+              "to": "task:t-parser",
+              "kind": "assigned_to_task",
+              "source": "task_participant"
+            },
+            {
+              "id": "edge:task:t-parser:participant:m-bob",
+              "from": "member:m-bob",
+              "to": "task:t-parser",
+              "kind": "assigned_to_task",
+              "source": "task_participant"
+            }
+          ],
+          "contributions": [
+            {
+              "member_id": "m-alice",
+              "member_name": "Alice",
+              "departed": false,
+              "visible_activity": {
+                "commits": 6,
+                "comments": 3,
+                "meetings": 2,
+                "total": 11
+              },
+              "actual_output": {
+                "proposed": 1,
+                "verified": 1,
+                "rejected": 0,
+                "verified_impact": 1
+              },
+              "evidence": [
+                {
+                  "evidence_id": "appeal-appeal-alice-01-001",
+                  "kind": "test",
+                  "title": "Compatibility test matrix",
+                  "locator": "tests/compatibility_test.go",
+                  "status": "proposed",
+                  "impact": 4,
+                  "origin": "appeal_material"
+                },
+                {
+                  "evidence_id": "out-parser-core",
+                  "kind": "code",
+                  "title": "Parser core",
+                  "locator": "src/parser.go",
+                  "status": "verified",
+                  "impact": 1,
+                  "origin": "manual"
+                }
+              ]
+            },
+            {
+              "member_id": "m-bob",
+              "member_name": "Bob",
+              "departed": false,
+              "visible_activity": {
+                "commits": 0,
+                "comments": 0,
+                "meetings": 0,
+                "total": 0
+              },
+              "actual_output": {
+                "proposed": 0,
+                "verified": 0,
+                "rejected": 0,
+                "verified_impact": 0
+              },
+              "evidence": null
+            }
+          ]
+        }
+      },
+      "recalculated_tasks": [
+        "t-parser"
+      ],
+      "decided_at": "2026-12-01T12:31:00Z"
+    }
+  ],
+  "audits": [
+    {
+      "id": "audit-001",
+      "at": "2026-12-01T09:02:00Z",
+      "action": "member.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-alice"
+      }
+    },
+    {
+      "id": "audit-002",
+      "at": "2026-12-01T09:04:00Z",
+      "action": "member.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-bob"
+      }
+    },
+    {
+      "id": "audit-003",
+      "at": "2026-12-01T09:06:00Z",
+      "action": "member.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-carol"
+      }
+    },
+    {
+      "id": "audit-004",
+      "at": "2026-12-01T09:10:00Z",
+      "action": "task.added",
+      "actor": "system",
+      "details": {
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-005",
+      "at": "2026-12-01T09:14:00Z",
+      "action": "task.added",
+      "actor": "system",
+      "details": {
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-006",
+      "at": "2026-12-01T09:18:00Z",
+      "action": "task.added",
+      "actor": "system",
+      "details": {
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-007",
+      "at": "2026-12-01T09:21:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0007",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-008",
+      "at": "2026-12-01T09:24:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0031",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-009",
+      "at": "2026-12-01T09:27:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0014",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-010",
+      "at": "2026-12-01T09:30:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0006",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-011",
+      "at": "2026-12-01T09:33:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0051",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-012",
+      "at": "2026-12-01T09:36:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0054",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-013",
+      "at": "2026-12-01T09:39:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0033",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-014",
+      "at": "2026-12-01T09:42:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0011",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-015",
+      "at": "2026-12-01T09:45:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0021",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-016",
+      "at": "2026-12-01T09:48:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0009",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-017",
+      "at": "2026-12-01T09:51:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0001",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-018",
+      "at": "2026-12-01T09:54:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0020",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-019",
+      "at": "2026-12-01T09:57:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0018",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-020",
+      "at": "2026-12-01T10:00:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0042",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-021",
+      "at": "2026-12-01T10:03:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0029",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-022",
+      "at": "2026-12-01T10:06:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0023",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-023",
+      "at": "2026-12-01T10:09:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0046",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-024",
+      "at": "2026-12-01T10:12:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0041",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-025",
+      "at": "2026-12-01T10:15:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0040",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-026",
+      "at": "2026-12-01T10:18:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0028",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-027",
+      "at": "2026-12-01T10:21:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0043",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-028",
+      "at": "2026-12-01T10:24:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0022",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-029",
+      "at": "2026-12-01T10:27:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0050",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-030",
+      "at": "2026-12-01T10:30:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0030",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-031",
+      "at": "2026-12-01T10:33:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0010",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-032",
+      "at": "2026-12-01T10:36:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0013",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-033",
+      "at": "2026-12-01T10:39:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0036",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-034",
+      "at": "2026-12-01T10:42:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0008",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-035",
+      "at": "2026-12-01T10:45:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0047",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-036",
+      "at": "2026-12-01T10:48:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0037",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-037",
+      "at": "2026-12-01T10:51:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0015",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-038",
+      "at": "2026-12-01T10:54:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0002",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-039",
+      "at": "2026-12-01T10:57:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0003",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-040",
+      "at": "2026-12-01T11:00:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0048",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-041",
+      "at": "2026-12-01T11:03:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0044",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-042",
+      "at": "2026-12-01T11:06:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0019",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-043",
+      "at": "2026-12-01T11:09:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0027",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-044",
+      "at": "2026-12-01T11:12:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0024",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-045",
+      "at": "2026-12-01T11:15:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0004",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-046",
+      "at": "2026-12-01T11:18:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0017",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-047",
+      "at": "2026-12-01T11:21:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0049",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-048",
+      "at": "2026-12-01T11:24:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0056",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-049",
+      "at": "2026-12-01T11:27:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0038",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-050",
+      "at": "2026-12-01T11:30:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0045",
+        "member_id": "m-bob",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-051",
+      "at": "2026-12-01T11:33:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0052",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-052",
+      "at": "2026-12-01T11:36:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0012",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-053",
+      "at": "2026-12-01T11:39:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0026",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-054",
+      "at": "2026-12-01T11:42:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0016",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-055",
+      "at": "2026-12-01T11:45:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0039",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-056",
+      "at": "2026-12-01T11:48:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0032",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-057",
+      "at": "2026-12-01T11:51:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0053",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-058",
+      "at": "2026-12-01T11:54:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0034",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-059",
+      "at": "2026-12-01T11:57:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0055",
+        "member_id": "m-carol",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-060",
+      "at": "2026-12-01T12:00:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0035",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-061",
+      "at": "2026-12-01T12:03:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0025",
+        "member_id": "m-alice",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-062",
+      "at": "2026-12-01T12:06:00Z",
+      "action": "activity.added",
+      "actor": "system",
+      "details": {
+        "activity_id": "mock-activity-0005",
+        "member_id": "m-alice",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-063",
+      "at": "2026-12-01T12:10:00Z",
+      "action": "output.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-alice",
+        "output_id": "out-parser-core",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-064",
+      "at": "2026-12-01T12:14:00Z",
+      "action": "output.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-alice",
+        "output_id": "out-api-glue",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-065",
+      "at": "2026-12-01T12:18:00Z",
+      "action": "output.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-bob",
+        "output_id": "out-api-design",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-066",
+      "at": "2026-12-01T12:22:00Z",
+      "action": "output.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-bob",
+        "output_id": "out-api-code",
+        "task_id": "t-api"
+      }
+    },
+    {
+      "id": "audit-067",
+      "at": "2026-12-01T12:26:00Z",
+      "action": "output.added",
+      "actor": "system",
+      "details": {
+        "member_id": "m-carol",
+        "output_id": "out-docs",
+        "task_id": "t-docs"
+      }
+    },
+    {
+      "id": "audit-068",
+      "at": "2026-12-01T12:28:00Z",
+      "action": "appeal.created",
+      "actor": "m-alice",
+      "details": {
+        "appeal_id": "appeal-alice-01"
+      }
+    },
+    {
+      "id": "audit-069",
+      "at": "2026-12-01T12:30:00Z",
+      "action": "appeal.material_added",
+      "actor": "m-alice",
+      "details": {
+        "appeal_id": "appeal-alice-01",
+        "material_id": "material-001",
+        "task_id": "t-parser"
+      }
+    },
+    {
+      "id": "audit-070",
+      "at": "2026-12-01T12:32:00Z",
+      "action": "appeal.adjudicated",
+      "actor": "human-reviewer",
+      "details": {
+        "adjudication_id": "adjudication-01",
+        "appeal_id": "appeal-alice-01",
+        "decision": "accepted",
+        "task_ids": "t-parser"
+      }
+    },
+    {
+      "id": "audit-071",
+      "at": "2026-12-01T12:34:00Z",
+      "action": "member.left",
+      "actor": "system",
+      "details": {
+        "member_id": "m-carol",
+        "task_ids": "t-docs"
+      }
+    }
+  ]
+}

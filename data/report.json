@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-01T12:35:00Z",
+  "basis": "Actual output is ordered by verified evidence impact. Visible activity is context only and is never used as a substitute for evidence.",
+  "tasks": [
+    {
+      "task_id": "t-api",
+      "task_title": "API integration",
+      "task_status": "open",
+      "revision": 40,
+      "recalculated_at": "2026-12-01T12:20:00Z",
+      "reason": "output_added:out-api-code",
+      "members": [
+        {
+          "member_id": "m-bob",
+          "member_name": "Bob",
+          "departed": false,
+          "visible_activity": {
+            "commits": 3,
+            "comments": 2,
+            "meetings": 1,
+            "total": 6
+          },
+          "actual_output": {
+            "proposed": 0,
+            "verified": 2,
+            "rejected": 0,
+            "verified_impact": 9
+          },
+          "evidence": [
+            {
+              "evidence_id": "out-api-code",
+              "kind": "code",
+              "title": "API implementation",
+              "locator": "src/api.go",
+              "status": "verified",
+              "impact": 5,
+              "origin": "manual"
+            },
+            {
+              "evidence_id": "out-api-design",
+              "kind": "design",
+              "title": "API contract and failure model",
+              "locator": "docs/api-design.md",
+              "status": "verified",
+              "impact": 4,
+              "origin": "manual"
+            }
+          ]
+        },
+        {
+          "member_id": "m-alice",
+          "member_name": "Alice",
+          "departed": false,
+          "visible_activity": {
+            "commits": 18,
+            "comments": 8,
+            "meetings": 4,
+            "total": 30
+          },
+          "actual_output": {
+            "proposed": 0,
+            "verified": 1,
+            "rejected": 0,
+            "verified_impact": 1
+          },
+          "evidence": [
+            {
+              "evidence_id": "out-api-glue",
+              "kind": "code",
+              "title": "Integration glue",
+              "locator": "src/api_glue.go",
+              "status": "verified",
+              "impact": 1,
+              "origin": "manual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "t-docs",
+      "task_title": "User documentation",
+      "task_status": "needs_reassignment",
+      "revision": 12,
+      "recalculated_at": "2026-12-01T12:33:00Z",
+      "reason": "member_left:m-carol",
+      "members": [
+        {
+          "member_id": "m-carol",
+          "member_name": "Carol",
+          "departed": true,
+          "visible_activity": {
+            "commits": 5,
+            "comments": 2,
+            "meetings": 2,
+            "total": 9
+          },
+          "actual_output": {
+            "proposed": 0,
+            "verified": 1,
+            "rejected": 0,
+            "verified_impact": 3
+          },
+          "evidence": [
+            {
+              "evidence_id": "out-docs",
+              "kind": "document",
+              "title": "User guide",
+              "locator": "docs/user-guide.md",
+              "status": "verified",
+              "impact": 3,
+              "origin": "manual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "t-parser",
+      "task_title": "Parser implementation",
+      "task_status": "open",
+      "revision": 15,
+      "recalculated_at": "2026-12-01T12:31:00Z",
+      "reason": "adjudication:adjudication-01",
+      "members": [
+        {
+          "member_id": "m-alice",
+          "member_name": "Alice",
+          "departed": false,
+          "visible_activity": {
+            "commits": 6,
+            "comments": 3,
+            "meetings": 2,
+            "total": 11
+          },
+          "actual_output": {
+            "proposed": 0,
+            "verified": 2,
+            "rejected": 0,
+            "verified_impact": 5
+          },
+          "evidence": [
+            {
+              "evidence_id": "appeal-appeal-alice-01-001",
+              "kind": "test",
+              "title": "Compatibility test matrix",
+              "locator": "tests/compatibility_test.go",
+              "status": "verified",
+              "impact": 4,
+              "origin": "appeal_material"
+            },
+            {
+              "evidence_id": "out-parser-core",
+              "kind": "code",
+              "title": "Parser core",
+              "locator": "src/parser.go",
+              "status": "verified",
+              "impact": 1,
+              "origin": "manual"
+            }
+          ]
+        },
+        {
+          "member_id": "m-bob",
+          "member_name": "Bob",
+          "departed": false,
+          "visible_activity": {
+            "commits": 0,
+            "comments": 0,
+            "meetings": 0,
+            "total": 0
+          },
+          "actual_output": {
+            "proposed": 0,
+            "verified": 0,
+            "rejected": 0,
+            "verified_impact": 0
+          },
+          "evidence": null
+        }
+      ]
+    }
+  ]
+}
