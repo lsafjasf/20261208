@@ -1,0 +1,169 @@
+{
+  "group": {
+    "id": "g-algo",
+    "name": "算法课程小组"
+  },
+  "members": [
+    {
+      "id": "m-zhao",
+      "name": "赵一帆",
+      "role": "student",
+      "status": "active"
+    },
+    {
+      "id": "m-wang",
+      "name": "王衡",
+      "role": "student",
+      "status": "active"
+    },
+    {
+      "id": "m-li",
+      "name": "李琦",
+      "role": "student",
+      "status": "active"
+    },
+    {
+      "id": "m-chen",
+      "name": "陈默",
+      "role": "student",
+      "status": "active"
+    },
+    {
+      "id": "m-zhou",
+      "name": "周敏",
+      "role": "teacher",
+      "status": "active"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T-01",
+      "title": "排序算法性能对比实验",
+      "status": "completed",
+      "assignee_id": "m-zhao",
+      "collaborator_ids": [
+        "m-li"
+      ]
+    },
+    {
+      "id": "T-02",
+      "title": "图遍历核心实现（BFS/DFS）",
+      "status": "in_progress",
+      "assignee_id": "m-zhao",
+      "collaborator_ids": [
+        "m-li"
+      ],
+      "depends_on": [
+        "T-01"
+      ]
+    },
+    {
+      "id": "T-03",
+      "title": "课程设计总报告撰写",
+      "status": "pending",
+      "assignee_id": "m-wang",
+      "collaborator_ids": [
+        "m-chen"
+      ],
+      "depends_on": [
+        "T-02"
+      ]
+    },
+    {
+      "id": "T-04",
+      "title": "期末答辩材料与演示",
+      "status": "pending",
+      "assignee_id": "m-chen",
+      "collaborator_ids": [
+        "m-wang"
+      ],
+      "depends_on": [
+        "T-03"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "N-01",
+      "title": "排序实验数据与结论（定稿）",
+      "status": "active",
+      "author_id": "m-zhao",
+      "acl": [
+        {
+          "member_id": "m-zhao",
+          "role": "admin"
+        },
+        {
+          "member_id": "m-zhou",
+          "role": "admin"
+        },
+        {
+          "member_id": "m-li",
+          "role": "edit"
+        },
+        {
+          "member_id": "m-wang",
+          "role": "read"
+        },
+        {
+          "member_id": "m-chen",
+          "role": "read"
+        }
+      ]
+    },
+    {
+      "id": "N-02",
+      "title": "图遍历实现草稿与调试记录",
+      "status": "active",
+      "author_id": "m-zhao",
+      "acl": [
+        {
+          "member_id": "m-zhao",
+          "role": "edit"
+        },
+        {
+          "member_id": "m-li",
+          "role": "edit"
+        },
+        {
+          "member_id": "m-wang",
+          "role": "read"
+        }
+      ]
+    },
+    {
+      "id": "N-03",
+      "title": "小组周报：第 11 周（依赖看板）",
+      "status": "active",
+      "author_id": "m-wang",
+      "acl": [
+        {
+          "member_id": "m-wang",
+          "role": "admin"
+        },
+        {
+          "member_id": "m-zhao",
+          "role": "read"
+        },
+        {
+          "member_id": "m-li",
+          "role": "read"
+        },
+        {
+          "member_id": "m-chen",
+          "role": "read"
+        },
+        {
+          "member_id": "m-zhou",
+          "role": "read"
+        }
+      ],
+      "references": [
+        "N-02"
+      ],
+      "tracking": [
+        "T-02"
+      ]
+    }
+  ]
+}

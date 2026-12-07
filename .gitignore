@@ -1,0 +1,13 @@
+# 构建产物
+/bin/
+*.exe
+
+# 本地演示/回放输出（运行 scripts/demo.sh 生成）
+/demo-data/
+/canonical-out/
+/data/
+
+# 临时文件
+*.tmp
+*.out
+*.err
