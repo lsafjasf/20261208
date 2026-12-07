@@ -1,0 +1,25 @@
+{
+  "projectId": "P-2026-018",
+  "discipline": "电气",
+  "drawingNo": "E-303",
+  "revision": "R1",
+  "annotations": [
+    {
+      "id": "E303-R1-N01",
+      "projectId": "P-2026-018",
+      "discipline": "电气",
+      "drawingNo": "E-303",
+      "revision": "R1",
+      "axis": "1-A",
+      "coord": {
+        "x": 3000,
+        "y": 2000
+      },
+      "text": "配电箱1 进线 63A",
+      "source": {
+        "file": "annotations/电气_E-303_R1.json",
+        "revision": "R1"
+      }
+    }
+  ]
+}

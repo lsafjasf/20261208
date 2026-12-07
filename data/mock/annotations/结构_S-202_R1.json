@@ -1,0 +1,42 @@
+{
+  "projectId": "P-2026-018",
+  "discipline": "结构",
+  "drawingNo": "S-202",
+  "revision": "R1",
+  "annotations": [
+    {
+      "id": "S202-R1-N01",
+      "projectId": "P-2026-018",
+      "discipline": "结构",
+      "drawingNo": "S-202",
+      "revision": "R1",
+      "axis": "2-A",
+      "coord": {
+        "x": 6000,
+        "y": 4000
+      },
+      "text": "框架柱1 截面 600x600",
+      "source": {
+        "file": "annotations/结构_S-202_R1.json",
+        "revision": "R1"
+      }
+    },
+    {
+      "id": "S202-R1-N02",
+      "projectId": "P-2026-018",
+      "discipline": "结构",
+      "drawingNo": "S-202",
+      "revision": "R1",
+      "axis": "4-D",
+      "coord": {
+        "x": 18000,
+        "y": 20000
+      },
+      "text": "框架梁2 截面 300x700",
+      "source": {
+        "file": "annotations/结构_S-202_R1.json",
+        "revision": "R1"
+      }
+    }
+  ]
+}

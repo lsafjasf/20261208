@@ -1,0 +1,119 @@
+{
+  "projectId": "P-2026-018",
+  "qas": [
+    {
+      "id": "QA-01",
+      "projectId": "P-2026-018",
+      "question": "3-B 轴防火门宽度是多少？",
+      "answer": "乙级防火门，宽 1000mm，定位 3-B 轴 (12000,8000)。",
+      "citations": [
+        {
+          "drawingNo": "A-101",
+          "revision": "R1",
+          "discipline": "建筑",
+          "axis": "3-B",
+          "coord": {
+            "x": 12000,
+            "y": 8000
+          },
+          "textSnippet": "防火门1 乙级，宽 1000mm"
+        }
+      ]
+    },
+    {
+      "id": "QA-02",
+      "projectId": "P-2026-018",
+      "question": "5-C 轴疏散楼梯净宽是多少？",
+      "answer": "疏散楼梯净宽 1400mm，定位 5-C 轴 (24500,16400)。",
+      "citations": [
+        {
+          "drawingNo": "A-101",
+          "revision": "R2",
+          "discipline": "建筑",
+          "axis": "5-C",
+          "coord": {
+            "x": 24500,
+            "y": 16400
+          },
+          "textSnippet": "疏散楼梯2 净宽 1400mm"
+        }
+      ]
+    },
+    {
+      "id": "QA-03",
+      "projectId": "P-2026-018",
+      "question": "2-A 轴框架柱截面尺寸？",
+      "answer": "框架柱截面 600x600，定位 2-A 轴 (6000,4000)。",
+      "citations": [
+        {
+          "drawingNo": "S-202",
+          "revision": "R1",
+          "discipline": "结构",
+          "axis": "2-A",
+          "coord": {
+            "x": 6000,
+            "y": 4000
+          },
+          "textSnippet": "框架柱1 截面 600x600"
+        }
+      ]
+    },
+    {
+      "id": "QA-04",
+      "projectId": "P-2026-018",
+      "question": "1-A 轴配电箱进线规格？",
+      "answer": "进线 63A，定位 1-A 轴 (3000,2000)。",
+      "citations": [
+        {
+          "drawingNo": "E-303",
+          "revision": "R1",
+          "discipline": "电气",
+          "axis": "1-A",
+          "coord": {
+            "x": 3000,
+            "y": 2000
+          },
+          "textSnippet": "配电箱1 进线 63A"
+        }
+      ]
+    },
+    {
+      "id": "QA-05",
+      "projectId": "P-2026-018",
+      "question": "建筑图里 1-A 轴的配电箱体量？",
+      "answer": "参照电气图答复，箱体定位 (3200,2100)。",
+      "citations": [
+        {
+          "drawingNo": "E-303",
+          "revision": "R2",
+          "discipline": "建筑",
+          "axis": "1-A",
+          "coord": {
+            "x": 3200,
+            "y": 2100
+          },
+          "textSnippet": "配电箱1 进线 80A"
+        }
+      ]
+    },
+    {
+      "id": "QA-06",
+      "projectId": "P-2026-018",
+      "question": "3-B 轴防火门当前宽度？",
+      "answer": "宽 1200mm，但仍引用旧坐标 (12000,8000)。",
+      "citations": [
+        {
+          "drawingNo": "A-101",
+          "revision": "R2",
+          "discipline": "建筑",
+          "axis": "3-B",
+          "coord": {
+            "x": 12000,
+            "y": 8000
+          },
+          "textSnippet": "防火门1 乙级，宽 1200mm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "projectId": "P-2026-018",
+  "discipline": "电气",
+  "drawingNo": "E-303",
+  "revision": "R2",
+  "annotations": [
+    {
+      "id": "E303-R2-N01",
+      "projectId": "P-2026-018",
+      "discipline": "电气",
+      "drawingNo": "E-303",
+      "revision": "R2",
+      "axis": "1-A",
+      "coord": {
+        "x": 3200,
+        "y": 2100
+      },
+      "text": "配电箱1 进线 80A",
+      "source": {
+        "file": "annotations/电气_E-303_R2.json",
+        "revision": "R2"
+      }
+    }
+  ]
+}

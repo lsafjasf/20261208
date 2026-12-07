@@ -1,0 +1,54 @@
+{
+  "id": "P-2026-018",
+  "name": "云岸科创中心",
+  "disciplines": [
+    "建筑",
+    "结构",
+    "电气"
+  ],
+  "drawings": [
+    {
+      "drawingNo": "A-101",
+      "discipline": "建筑",
+      "currentRev": "R2",
+      "revisions": [
+        "R1",
+        "R2"
+      ],
+      "replaceEvents": [
+        {
+          "oldRevision": "R1",
+          "newRevision": "R2",
+          "at": "2026-11-20T09:00:00+08:00",
+          "reason": "消防疏散宽度调整，整图替换"
+        }
+      ]
+    },
+    {
+      "drawingNo": "S-202",
+      "discipline": "结构",
+      "currentRev": "R1",
+      "revisions": [
+        "R1"
+      ],
+      "replaceEvents": []
+    },
+    {
+      "drawingNo": "E-303",
+      "discipline": "电气",
+      "currentRev": "R2",
+      "revisions": [
+        "R1",
+        "R2"
+      ],
+      "replaceEvents": [
+        {
+          "oldRevision": "R1",
+          "newRevision": "R2",
+          "at": "2026-11-25T14:30:00+08:00",
+          "reason": "配电箱回路变更，整图替换"
+        }
+      ]
+    }
+  ]
+}

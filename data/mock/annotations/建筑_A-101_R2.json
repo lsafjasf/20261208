@@ -1,0 +1,42 @@
+{
+  "projectId": "P-2026-018",
+  "discipline": "建筑",
+  "drawingNo": "A-101",
+  "revision": "R2",
+  "annotations": [
+    {
+      "id": "A101-R2-N01",
+      "projectId": "P-2026-018",
+      "discipline": "建筑",
+      "drawingNo": "A-101",
+      "revision": "R2",
+      "axis": "3-B",
+      "coord": {
+        "x": 12500,
+        "y": 8200
+      },
+      "text": "防火门1 乙级，宽 1200mm",
+      "source": {
+        "file": "annotations/建筑_A-101_R2.json",
+        "revision": "R2"
+      }
+    },
+    {
+      "id": "A101-R2-N02",
+      "projectId": "P-2026-018",
+      "discipline": "建筑",
+      "drawingNo": "A-101",
+      "revision": "R2",
+      "axis": "5-C",
+      "coord": {
+        "x": 24500,
+        "y": 16400
+      },
+      "text": "疏散楼梯2 净宽 1400mm",
+      "source": {
+        "file": "annotations/建筑_A-101_R2.json",
+        "revision": "R2"
+      }
+    }
+  ]
+}
