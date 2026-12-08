@@ -1,0 +1,6 @@
+/run-data/
+/run-data2/
+/.bench/
+/data/
+*.tmp
+/demo-data/
